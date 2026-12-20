@@ -1,0 +1,17 @@
+{
+  "name": "parts-site",
+  "private": true,
+  "type": "module",
+  "description": "型番パーツ帳 — 本体型番から適合消耗品を逆引きするサイト（Cloudflare Workers Static Assets）",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "dev": "node build.mjs && wrangler dev",
+    "deploy": "node build.mjs && wrangler deploy",
+    "clean": "node -e \"import('node:fs').then(fs=>fs.rmSync('dist',{recursive:true,force:true}))\""
+  },
+  "devDependencies": {
+    "marked": "^15.0.0",
+    "wrangler": "^4.125.0"
+  }
+}

@@ -1,0 +1,9 @@
+# Python のキャッシュ
+__pycache__/
+*.pyc
+
+# サイトの生成物と依存
+site/node_modules/
+site/dist/
+site/.wrangler/
+site/.dev.vars

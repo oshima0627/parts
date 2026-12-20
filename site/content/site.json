@@ -1,0 +1,91 @@
+{
+  "name": "型番パーツ帳",
+  "tagline": "本体の型番から、適合する消耗品を逆引きする",
+  "description": "家電・日用品の本体型番から、適合する純正・互換の消耗品をメーカー公式の一次情報だけで逆引きするサイトです。価格・在庫・未確認の適合は掲載しません。",
+  "lang": "ja",
+
+  "//origin": "本番の公開URL。canonical と sitemap がこの値を使うので、変更したら必ず再ビルドすること。",
+  "origin": "https://parts.nexeed-lab.com",
+
+  "//categories": "記事の front matter の category と、content/data/<slug>.json の category は、この slug のどれかでなければビルドが落ちる。",
+  "categories": [
+    {
+      "slug": "air-purifier-filter",
+      "name": "空気清浄機フィルター",
+      "title": "空気清浄機の本体型番から適合フィルターを調べる",
+      "description": "空気清浄機の本体型番から、メーカー公式が示す適合フィルターを逆引きします。公式一次情報で確認できた対応だけを掲載します。"
+    },
+    {
+      "slug": "water-purifier-cartridge",
+      "name": "浄水器カートリッジ",
+      "title": "浄水器の本体型番から適合カートリッジを調べる",
+      "description": "浄水器の本体型番から、メーカー公式が示す適合カートリッジを逆引きします。公式一次情報で確認できた対応だけを掲載します。"
+    },
+    {
+      "slug": "toothbrush-head",
+      "name": "電動歯ブラシ替えブラシ",
+      "title": "電動歯ブラシの本体型番から適合替えブラシを調べる",
+      "description": "電動歯ブラシの本体型番から、メーカー公式が示す適合替えブラシを逆引きします。公式一次情報で確認できた対応だけを掲載します。"
+    },
+    {
+      "slug": "vacuum-bag",
+      "name": "掃除機紙パック",
+      "title": "掃除機の本体型番から適合紙パックを調べる",
+      "description": "掃除機の本体型番から、メーカー公式が示す適合紙パックを逆引きします。公式一次情報で確認できた対応だけを掲載します。"
+    }
+  ],
+
+  "//nav": "ヘッダーとフッターのナビ。カテゴリは自動で先頭に入るので、ここには固定ページだけ書く。",
+  "nav": [
+    { "path": "/about/", "label": "運営者情報" },
+    { "path": "/privacy/", "label": "プライバシーポリシー" },
+    { "path": "/sitemap/", "label": "サイトマップ" }
+  ],
+
+  "//affiliateDisclosure": "Amazonアソシエイト運営規約が求める開示文言。associateTag を入れてリンクを出すときに使う。",
+  "affiliateDisclosure": "Amazonのアソシエイトとして、型番パーツ帳は適格販売により収入を得ています。",
+
+  "//prLabel": "景品表示法のステマ規制（2023-10-01 施行）向けの表記。広告リンクを出す記事の冒頭に置く。",
+  "prLabel": "この記事には広告（アフィリエイトリンク）が含まれます。",
+
+  "//associateTag": "AmazonアソシエイトのトラッキングID。未設定のあいだは空文字のままにし、推測で埋めない。",
+  "associateTag": "",
+
+  "//rakutenAffiliateId": "楽天アフィリエイトのID。未設定のあいだは空文字。",
+  "rakutenAffiliateId": "",
+
+  "//moshimoAId": "もしもアフィリエイトの a_id。未設定のあいだは空文字。バナーHTMLは管理画面の発行物を転記する。",
+  "moshimoAId": "",
+
+  "//xHandle": "X（旧Twitter）のハンドル。@ は付けない。空にするとフッターのリンクを出力しない。未開設なら空のまま。",
+  "xHandle": "",
+
+  "//affiliateEnabled": "false の間は広告リンクも開示文言も出さない。IDを公式に発行されてから true にする。",
+  "affiliateEnabled": false,
+
+  "//webAnalyticsToken": "Cloudflare Web Analytics のビーコントークン。未発行なら空。空にすると計測タグを出力しない。",
+  "webAnalyticsToken": "",
+
+  "//author": "記事の書き手。Article の構造化データ author に出る。運営者情報ページ（/about/）と同じ名前にすること。",
+  "author": "大島 直孝",
+
+  "//defaultOgImage": "og:image の既定値。SNSのカードはSVGを受け付けないので、ここは必ずPNGにする。",
+  "defaultOgImage": "/img/og/site.png",
+
+  "//robots": "robots.txt のAIクローラ方針。allowAI に入れたものだけ明示的に許可し、denyAI は拒否する。Amazonアソシエイト開始後に Amazonbot を許可するかは判断待ち。",
+  "robots": {
+    "allowAI": [],
+    "denyAI": [
+      "Applebot-Extended",
+      "Bytespider",
+      "CCBot",
+      "ClaudeBot",
+      "Claude-User",
+      "Google-Extended",
+      "GPTBot",
+      "meta-externalagent",
+      "PetalBot",
+      "Timpibot"
+    ]
+  }
+}

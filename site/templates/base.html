@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{canonical}}">
+{{robots}}
+
+<meta property="og:type" content="{{ogType}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:site_name" content="{{siteName}}">
+<meta property="og:image" content="{{ogImage}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{{jsonLd}}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-name" href="/">{{siteName}}</a>
+    <nav class="gnav" aria-label="サイト内メニュー">{{nav}}</nav>
+  </div>
+</header>
+
+<div class="l-wrap">
+  <main class="l-main">
+    {{breadcrumb}}
+    {{content}}
+  </main>
+
+  {{sidebar}}
+</div>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <nav class="fnav" aria-label="フッターメニュー">{{fnav}}</nav>
+    {{sns}}
+    {{disclosure}}
+    <p class="note">
+      掲載している適合情報は、メーカー公式の一次情報で確認できたものだけです。
+      価格・在庫は扱いません。最新の適合は各メーカーの公式ページでご確認ください。
+    </p>
+    <p class="copy">&copy; {{year}} {{siteName}}</p>
+  </div>
+</footer>
+
+<a class="pagetop" href="#" aria-label="ページの先頭へ戻る" hidden>↑</a>
+<script>
+(function () {
+  var b = document.querySelector('.pagetop');
+  if (!b) return;
+  var show = function () { b.hidden = scrollY < 600; };
+  addEventListener('scroll', show, { passive: true });
+  addEventListener('load', show);
+  show();
+})();
+(function () {
+  var mark = function () {
+    document.querySelectorAll('.table-wrap').forEach(function (w) {
+      w.classList.toggle('table-wrap--over', w.scrollWidth - w.clientWidth > 8);
+    });
+  };
+  addEventListener('resize', mark);
+  mark();
+})();
+</script>
+{{lookupScript}}
+{{analytics}}
+</body>
+</html>
