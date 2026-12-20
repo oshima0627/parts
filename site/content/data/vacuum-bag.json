@@ -1,6 +1,1787 @@
 {
   "schemaVersion": 1,
   "category": "vacuum-bag",
-  "updated": "2026-12-20",
-  "records": []
+  "updated": "2026-12-21",
+  "records": [
+    {
+      "id": "panasonic-mc-pj25a-amc-s5",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJ25A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-S5",
+        "name": "交換用　紙パック(M型Vタイプ)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。 本体MC-PJ25Aの公式仕様ページの付属品にも「紙パックAMC-S5（1枚）」と記載。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-S5.html",
+        "title": "AMC-S5 概要 - 交換用　紙パック(M型Vタイプ) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pj25a-amc-hc12",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJ25A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-HC12",
+        "name": "消臭・抗菌加工「逃がさんパック」（Ｍ型Ｖタイプ）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-HC12.html",
+        "title": "AMC-HC12 概要 - 消臭・抗菌加工「逃がさんパック」（Ｍ型Ｖタイプ） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pj25a-amc-nc6",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJ25A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-NC6",
+        "name": "防臭・抗菌加工　紙パック（Ｍ型Ｖタイプ）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-NC6.html",
+        "title": "AMC-NC6 概要 - 防臭・抗菌加工　紙パック（Ｍ型Ｖタイプ） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pj24a-amc-s5",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJ24A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-S5",
+        "name": "交換用　紙パック(M型Vタイプ)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-S5.html",
+        "title": "AMC-S5 概要 - 交換用　紙パック(M型Vタイプ) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pj24a-amc-hc12",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJ24A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-HC12",
+        "name": "消臭・抗菌加工「逃がさんパック」（Ｍ型Ｖタイプ）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-HC12.html",
+        "title": "AMC-HC12 概要 - 消臭・抗菌加工「逃がさんパック」（Ｍ型Ｖタイプ） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pj24a-amc-nc6",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJ24A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-NC6",
+        "name": "防臭・抗菌加工　紙パック（Ｍ型Ｖタイプ）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-NC6.html",
+        "title": "AMC-NC6 概要 - 防臭・抗菌加工　紙パック（Ｍ型Ｖタイプ） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pj23a-amc-s5",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJ23A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-S5",
+        "name": "交換用　紙パック(M型Vタイプ)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-S5.html",
+        "title": "AMC-S5 概要 - 交換用　紙パック(M型Vタイプ) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pj23a-amc-hc12",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJ23A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-HC12",
+        "name": "消臭・抗菌加工「逃がさんパック」（Ｍ型Ｖタイプ）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-HC12.html",
+        "title": "AMC-HC12 概要 - 消臭・抗菌加工「逃がさんパック」（Ｍ型Ｖタイプ） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pj23a-amc-nc6",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJ23A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-NC6",
+        "name": "防臭・抗菌加工　紙パック（Ｍ型Ｖタイプ）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-NC6.html",
+        "title": "AMC-NC6 概要 - 防臭・抗菌加工　紙パック（Ｍ型Ｖタイプ） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pj22a-amc-s5",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJ22A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-S5",
+        "name": "交換用　紙パック(M型Vタイプ)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-S5.html",
+        "title": "AMC-S5 概要 - 交換用　紙パック(M型Vタイプ) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pj22a-amc-hc12",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJ22A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-HC12",
+        "name": "消臭・抗菌加工「逃がさんパック」（Ｍ型Ｖタイプ）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-HC12.html",
+        "title": "AMC-HC12 概要 - 消臭・抗菌加工「逃がさんパック」（Ｍ型Ｖタイプ） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pj22a-amc-nc6",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJ22A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-NC6",
+        "name": "防臭・抗菌加工　紙パック（Ｍ型Ｖタイプ）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-NC6.html",
+        "title": "AMC-NC6 概要 - 防臭・抗菌加工　紙パック（Ｍ型Ｖタイプ） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pj21a-amc-s5",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJ21A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-S5",
+        "name": "交換用　紙パック(M型Vタイプ)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-S5.html",
+        "title": "AMC-S5 概要 - 交換用　紙パック(M型Vタイプ) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pj21a-amc-hc12",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJ21A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-HC12",
+        "name": "消臭・抗菌加工「逃がさんパック」（Ｍ型Ｖタイプ）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-HC12.html",
+        "title": "AMC-HC12 概要 - 消臭・抗菌加工「逃がさんパック」（Ｍ型Ｖタイプ） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pj21a-amc-nc6",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJ21A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-NC6",
+        "name": "防臭・抗菌加工　紙パック（Ｍ型Ｖタイプ）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-NC6.html",
+        "title": "AMC-NC6 概要 - 防臭・抗菌加工　紙パック（Ｍ型Ｖタイプ） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pj20a-amc-s5",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJ20A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-S5",
+        "name": "交換用　紙パック(M型Vタイプ)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-S5.html",
+        "title": "AMC-S5 概要 - 交換用　紙パック(M型Vタイプ) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pj20a-amc-hc12",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJ20A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-HC12",
+        "name": "消臭・抗菌加工「逃がさんパック」（Ｍ型Ｖタイプ）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-HC12.html",
+        "title": "AMC-HC12 概要 - 消臭・抗菌加工「逃がさんパック」（Ｍ型Ｖタイプ） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pj20a-amc-nc6",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJ20A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-NC6",
+        "name": "防臭・抗菌加工　紙パック（Ｍ型Ｖタイプ）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-NC6.html",
+        "title": "AMC-NC6 概要 - 防臭・抗菌加工　紙パック（Ｍ型Ｖタイプ） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pjl25a-amc-s5",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJL25A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-S5",
+        "name": "交換用　紙パック(M型Vタイプ)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-S5.html",
+        "title": "AMC-S5 概要 - 交換用　紙パック(M型Vタイプ) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pjl25a-amc-hc12",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJL25A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-HC12",
+        "name": "消臭・抗菌加工「逃がさんパック」（Ｍ型Ｖタイプ）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-HC12.html",
+        "title": "AMC-HC12 概要 - 消臭・抗菌加工「逃がさんパック」（Ｍ型Ｖタイプ） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pjl25a-amc-nc6",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJL25A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-NC6",
+        "name": "防臭・抗菌加工　紙パック（Ｍ型Ｖタイプ）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-NC6.html",
+        "title": "AMC-NC6 概要 - 防臭・抗菌加工　紙パック（Ｍ型Ｖタイプ） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pjl24a-amc-s5",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJL24A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-S5",
+        "name": "交換用　紙パック(M型Vタイプ)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-S5.html",
+        "title": "AMC-S5 概要 - 交換用　紙パック(M型Vタイプ) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pjl24a-amc-hc12",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJL24A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-HC12",
+        "name": "消臭・抗菌加工「逃がさんパック」（Ｍ型Ｖタイプ）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-HC12.html",
+        "title": "AMC-HC12 概要 - 消臭・抗菌加工「逃がさんパック」（Ｍ型Ｖタイプ） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pjl24a-amc-nc6",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PJL24A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-NC6",
+        "name": "防臭・抗菌加工　紙パック（Ｍ型Ｖタイプ）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-NC6.html",
+        "title": "AMC-NC6 概要 - 防臭・抗菌加工　紙パック（Ｍ型Ｖタイプ） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-nx500k-amc-u2",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-NX500K"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-U2",
+        "name": "交換用　紙パック(S型)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている（S型紙パック）。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。 本体MC-NX500Kの公式仕様ページの付属品にも「紙パックAMC-U2（1枚）」と記載。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-U2.html",
+        "title": "AMC-U2 概要 - 交換用　紙パック(S型) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-nx500k-amc-u3",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-NX500K"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-U3",
+        "name": "交換用　紙パック(S型)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている（S型紙パック）。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-U3.html",
+        "title": "AMC-U3 概要 - 交換用　紙パック(S型) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-nx700k-amc-u2",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-NX700K"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-U2",
+        "name": "交換用　紙パック(S型)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている（S型紙パック）。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-U2.html",
+        "title": "AMC-U2 概要 - 交換用　紙パック(S型) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-nx700k-amc-u3",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-NX700K"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-U3",
+        "name": "交換用　紙パック(S型)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている（S型紙パック）。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-U3.html",
+        "title": "AMC-U3 概要 - 交換用　紙パック(S型) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-nx810km-amc-u2",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-NX810KM"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-U2",
+        "name": "交換用　紙パック(S型)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている（S型紙パック）。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-U2.html",
+        "title": "AMC-U2 概要 - 交換用　紙パック(S型) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-nx810km-amc-u3",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-NX810KM"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-U3",
+        "name": "交換用　紙パック(S型)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている（S型紙パック）。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-U3.html",
+        "title": "AMC-U3 概要 - 交換用　紙パック(S型) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-ns100k-amc-u2",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-NS100K"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-U2",
+        "name": "交換用　紙パック(S型)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている（S型紙パック）。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-U2.html",
+        "title": "AMC-U2 概要 - 交換用　紙パック(S型) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-ns100k-amc-u3",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-NS100K"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-U3",
+        "name": "交換用　紙パック(S型)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている（S型紙パック）。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-U3.html",
+        "title": "AMC-U3 概要 - 交換用　紙パック(S型) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-ns10k-amc-u2",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-NS10K"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-U2",
+        "name": "交換用　紙パック(S型)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている（S型紙パック）。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-U2.html",
+        "title": "AMC-U2 概要 - 交換用　紙パック(S型) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-ns10k-amc-u3",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-NS10K"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-U3",
+        "name": "交換用　紙パック(S型)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている（S型紙パック）。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-U3.html",
+        "title": "AMC-U3 概要 - 交換用　紙パック(S型) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pb60j-amc-u2",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PB60J"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-U2",
+        "name": "交換用　紙パック(S型)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている（S型紙パック）。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-U2.html",
+        "title": "AMC-U2 概要 - 交換用　紙パック(S型) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-pb60j-amc-u3",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-PB60J"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-U3",
+        "name": "交換用　紙パック(S型)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページにある「この消耗品・別売品に対する本体商品」の一覧に、この本体型番が記載されている（S型紙パック）。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/AMC-U3.html",
+        "title": "AMC-U3 概要 - 交換用　紙パック(S型) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-mc-nx600km-amc-nu1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "MC-NX600KM"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "AMC-NU1",
+        "name": "防臭・抗菌加工　紙パック（S型）"
+      },
+      "fit": "compatible",
+      "notes": "本体MC-NX600KMの公式仕様・詳細情報ページの付属品に「紙パックAMC-NU1（1枚）」と記載。AMC-NU1の公式消耗品ページには対応本体の一覧が掲載されていないため、本体側の仕様ページを出典とした。",
+      "source": {
+        "url": "https://panasonic.jp/soji/products/MC-NX600KM/spec.html",
+        "title": "MC-NX600KM 仕様・詳細情報 - セパレート型コードレススティック掃除機 | 掃除機・クリーナー | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kp300r-gp-2000fs",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KP300R",
+        "name": "紙パック式クリーナー CV-KP300R"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-2000FS"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-130FS）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kp300r_a-k.pdf",
+        "title": "日立 クリーナー CV-KP300R 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kp300r-gp-130fs",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KP300R",
+        "name": "紙パック式クリーナー CV-KP300R"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-130FS"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書に「お買い上げ時に本体に取り付けられているパックフィルター」としてGP-130FSが記載されている。同じ取扱説明書に「純正(CV-型用)パックフィルターが使用できます」として、GP-2000FS・GP-130FS・GP-110F・GP-75Fが並記されている。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kp300r_a-k.pdf",
+        "title": "日立 クリーナー CV-KP300R 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kp300r-gp-110f",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KP300R",
+        "name": "紙パック式クリーナー CV-KP300R"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-110F"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-130FS）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kp300r_a-k.pdf",
+        "title": "日立 クリーナー CV-KP300R 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kp300r-gp-75f",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KP300R",
+        "name": "紙パック式クリーナー CV-KP300R"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-75F"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-130FS）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kp300r_a-k.pdf",
+        "title": "日立 クリーナー CV-KP300R 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kp900p-gp-2000fs",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KP900P",
+        "name": "紙パック式クリーナー CV-KP900P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-2000FS"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書に「お買い上げ時に本体に取り付けられているパックフィルター」としてGP-2000FSが記載されている。同じ取扱説明書に「純正(CV-型用)パックフィルターが使用できます」として、GP-2000FS・GP-130FS・GP-110F・GP-75Fが並記されている。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kp900p_b-k.pdf",
+        "title": "日立 クリーナー CV-KP900P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kp900p-gp-130fs",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KP900P",
+        "name": "紙パック式クリーナー CV-KP900P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-130FS"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-2000FS）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kp900p_b-k.pdf",
+        "title": "日立 クリーナー CV-KP900P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kp900p-gp-110f",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KP900P",
+        "name": "紙パック式クリーナー CV-KP900P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-110F"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-2000FS）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kp900p_b-k.pdf",
+        "title": "日立 クリーナー CV-KP900P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kp900p-gp-75f",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KP900P",
+        "name": "紙パック式クリーナー CV-KP900P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-75F"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-2000FS）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kp900p_b-k.pdf",
+        "title": "日立 クリーナー CV-KP900P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kp300p-gp-2000fs",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KP300P",
+        "name": "紙パック式クリーナー CV-KP300P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-2000FS"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-130FS）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kp300p_a-k.pdf",
+        "title": "日立 クリーナー CV-KP300P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kp300p-gp-130fs",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KP300P",
+        "name": "紙パック式クリーナー CV-KP300P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-130FS"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書に「お買い上げ時に本体に取り付けられているパックフィルター」としてGP-130FSが記載されている。同じ取扱説明書に「純正(CV-型用)パックフィルターが使用できます」として、GP-2000FS・GP-130FS・GP-110F・GP-75Fが並記されている。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kp300p_a-k.pdf",
+        "title": "日立 クリーナー CV-KP300P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kp300p-gp-110f",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KP300P",
+        "name": "紙パック式クリーナー CV-KP300P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-110F"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-130FS）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kp300p_a-k.pdf",
+        "title": "日立 クリーナー CV-KP300P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kp300p-gp-75f",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KP300P",
+        "name": "紙パック式クリーナー CV-KP300P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-75F"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-130FS）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kp300p_a-k.pdf",
+        "title": "日立 クリーナー CV-KP300P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kp90p-gp-2000fs",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KP90P",
+        "name": "紙パック式クリーナー CV-KP90P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-2000FS"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-110F）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kp90p_a-k.pdf",
+        "title": "日立 クリーナー CV-KP90P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kp90p-gp-130fs",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KP90P",
+        "name": "紙パック式クリーナー CV-KP90P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-130FS"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-110F）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kp90p_a-k.pdf",
+        "title": "日立 クリーナー CV-KP90P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kp90p-gp-110f",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KP90P",
+        "name": "紙パック式クリーナー CV-KP90P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-110F"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書に「お買い上げ時に本体に取り付けられているパックフィルター」としてGP-110Fが記載されている。同じ取扱説明書に「純正(CV-型用)パックフィルターが使用できます」として、GP-2000FS・GP-130FS・GP-110F・GP-75Fが並記されている。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kp90p_a-k.pdf",
+        "title": "日立 クリーナー CV-KP90P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kp90p-gp-75f",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KP90P",
+        "name": "紙パック式クリーナー CV-KP90P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-75F"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-110F）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kp90p_a-k.pdf",
+        "title": "日立 クリーナー CV-KP90P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kv70p-gp-2000fs",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KV70P",
+        "name": "紙パック式クリーナー CV-KV70P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-2000FS"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-110F）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kv70p_a-k.pdf",
+        "title": "日立 クリーナー CV-KV70P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kv70p-gp-130fs",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KV70P",
+        "name": "紙パック式クリーナー CV-KV70P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-130FS"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-110F）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kv70p_a-k.pdf",
+        "title": "日立 クリーナー CV-KV70P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kv70p-gp-110f",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KV70P",
+        "name": "紙パック式クリーナー CV-KV70P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-110F"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書に「お買い上げ時に本体に取り付けられているパックフィルター」としてGP-110Fが記載されている。同じ取扱説明書に「純正(CV-型用)パックフィルターが使用できます」として、GP-2000FS・GP-130FS・GP-110F・GP-75Fが並記されている。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kv70p_a-k.pdf",
+        "title": "日立 クリーナー CV-KV70P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-kv70p-gp-75f",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-KV70P",
+        "name": "紙パック式クリーナー CV-KV70P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-75F"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-110F）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-kv70p_a-k.pdf",
+        "title": "日立 クリーナー CV-KV70P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-f500-gp-2000fs",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-F500",
+        "name": "紙パック式クリーナー CV-F500"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-2000FS"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-75F）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-f500_a-k.pdf",
+        "title": "日立 クリーナー CV-F500 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-f500-gp-130fs",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-F500",
+        "name": "紙パック式クリーナー CV-F500"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-130FS"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-75F）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-f500_a-k.pdf",
+        "title": "日立 クリーナー CV-F500 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-f500-gp-110f",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-F500",
+        "name": "紙パック式クリーナー CV-F500"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-110F"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-75F）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-f500_a-k.pdf",
+        "title": "日立 クリーナー CV-F500 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-f500-gp-75f",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-F500",
+        "name": "紙パック式クリーナー CV-F500"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-75F"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書に「お買い上げ時に本体に取り付けられているパックフィルター」としてGP-75Fが記載されている。同じ取扱説明書に「純正(CV-型用)パックフィルターが使用できます」として、GP-2000FS・GP-130FS・GP-110F・GP-75Fが並記されている。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-f500_a-k.pdf",
+        "title": "日立 クリーナー CV-F500 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-vp50-gp-2000fs",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-VP50",
+        "name": "紙パック式クリーナー CV-VP50"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-2000FS"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-75F）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-vp50_a-k.pdf",
+        "title": "日立 クリーナー CV-VP50 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-vp50-gp-130fs",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-VP50",
+        "name": "紙パック式クリーナー CV-VP50"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-130FS"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-75F）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-vp50_a-k.pdf",
+        "title": "日立 クリーナー CV-VP50 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-vp50-gp-110f",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-VP50",
+        "name": "紙パック式クリーナー CV-VP50"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-110F"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書の「別売り部品」に「純正(CV-型用)パックフィルターが使用できます」として並記されているパックフィルターの一つ（同取扱説明書では、お買い上げ時に取り付けられているパックフィルターはGP-75F）。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-vp50_a-k.pdf",
+        "title": "日立 クリーナー CV-VP50 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-cv-vp50-gp-75f",
+      "appliance": {
+        "maker": "日立",
+        "model": "CV-VP50",
+        "name": "紙パック式クリーナー CV-VP50"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-75F"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書に「お買い上げ時に本体に取り付けられているパックフィルター」としてGP-75Fが記載されている。同じ取扱説明書に「純正(CV-型用)パックフィルターが使用できます」として、GP-2000FS・GP-130FS・GP-110F・GP-75Fが並記されている。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/cv-vp50_a-k.pdf",
+        "title": "日立 クリーナー CV-VP50 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-pkv-bk50p-gp-s120fs",
+      "appliance": {
+        "maker": "日立",
+        "model": "PKV-BK50P",
+        "name": "コードレススティッククリーナー（紙パック式） PKV-BK50P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-S120FS"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書に「お買い上げ時に本体に取り付けられているパックフィルターは、GP-S120FSまたはGP-S120FSAです」と記載され、交換用として両品番が並記されている。同取扱説明書には「パックフィルターは純正品(PKV-型用)をご使用ください」と記載。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/pkv-bk50p_b-k.pdf",
+        "title": "日立 クリーナー PKV-BK50P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-pkv-bk50p-gp-s120fsa",
+      "appliance": {
+        "maker": "日立",
+        "model": "PKV-BK50P",
+        "name": "コードレススティッククリーナー（紙パック式） PKV-BK50P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-S120FSA"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書に「お買い上げ時に本体に取り付けられているパックフィルターは、GP-S120FSまたはGP-S120FSAです」と記載され、交換用として両品番が並記されている。同取扱説明書には「パックフィルターは純正品(PKV-型用)をご使用ください」と記載。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/pkv-bk50p_b-k.pdf",
+        "title": "日立 クリーナー PKV-BK50P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-pkv-bk3p-gp-s120fs",
+      "appliance": {
+        "maker": "日立",
+        "model": "PKV-BK3P",
+        "name": "コードレススティッククリーナー（紙パック式） PKV-BK3P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-S120FS"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書に「お買い上げ時に本体に取り付けられているパックフィルターは、GP-S120FSまたはGP-S120FSAです」と記載され、交換用として両品番が並記されている。同取扱説明書には「パックフィルターは純正品(PKV-型用)をご使用ください」と記載。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/pkv-bk3p_a-k.pdf",
+        "title": "日立 クリーナー PKV-BK3P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-pkv-bk3p-gp-s120fsa",
+      "appliance": {
+        "maker": "日立",
+        "model": "PKV-BK3P",
+        "name": "コードレススティッククリーナー（紙パック式） PKV-BK3P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-S120FSA"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書に「お買い上げ時に本体に取り付けられているパックフィルターは、GP-S120FSまたはGP-S120FSAです」と記載され、交換用として両品番が並記されている。同取扱説明書には「パックフィルターは純正品(PKV-型用)をご使用ください」と記載。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/pkv-bk3p_a-k.pdf",
+        "title": "日立 クリーナー PKV-BK3P 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-pkv-bk50l-gp-s120fs",
+      "appliance": {
+        "maker": "日立",
+        "model": "PKV-BK50L",
+        "name": "コードレススティッククリーナー（紙パック式） PKV-BK50L"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-S120FS"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書に「お買い上げ時に本体に取り付けられているパックフィルターは、GP-S120FSまたはGP-S120FSAです」と記載され、交換用として両品番が並記されている。同取扱説明書には「パックフィルターは純正品(PKV-型用)をご使用ください」と記載。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/pkv-bk50l_a-k.pdf",
+        "title": "日立 クリーナー PKV-BK50L 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-pkv-bk50l-gp-s120fsa",
+      "appliance": {
+        "maker": "日立",
+        "model": "PKV-BK50L",
+        "name": "コードレススティッククリーナー（紙パック式） PKV-BK50L"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-S120FSA"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書に「お買い上げ時に本体に取り付けられているパックフィルターは、GP-S120FSまたはGP-S120FSAです」と記載され、交換用として両品番が並記されている。同取扱説明書には「パックフィルターは純正品(PKV-型用)をご使用ください」と記載。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/pkv-bk50l_a-k.pdf",
+        "title": "日立 クリーナー PKV-BK50L 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-pkv-bk3l-gp-s120fs",
+      "appliance": {
+        "maker": "日立",
+        "model": "PKV-BK3L",
+        "name": "コードレススティッククリーナー（紙パック式） PKV-BK3L"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-S120FS"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書に「お買い上げ時に本体に取り付けられているパックフィルターは、GP-S120FSまたはGP-S120FSAです」と記載され、交換用として両品番が並記されている。同取扱説明書には「パックフィルターは純正品(PKV-型用)をご使用ください」と記載。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/pkv-bk3l_a-k.pdf",
+        "title": "日立 クリーナー PKV-BK3L 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "hitachi-pkv-bk3l-gp-s120fsa",
+      "appliance": {
+        "maker": "日立",
+        "model": "PKV-BK3L",
+        "name": "コードレススティッククリーナー（紙パック式） PKV-BK3L"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "日立",
+        "partNumber": "GP-S120FSA"
+      },
+      "fit": "compatible",
+      "notes": "日立公式の取扱説明書に「お買い上げ時に本体に取り付けられているパックフィルターは、GP-S120FSまたはGP-S120FSAです」と記載され、交換用として両品番が並記されている。同取扱説明書には「パックフィルターは純正品(PKV-型用)をご使用ください」と記載。",
+      "source": {
+        "url": "https://www.kadenova.global/ja-jp/hitachi/support/clean/item/docs/pkv-bk3l_a-k.pdf",
+        "title": "日立 クリーナー PKV-BK3L 取扱説明書（公式PDF）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "mitsubishi-tc-fd2f-mp-9",
+      "appliance": {
+        "maker": "三菱電機",
+        "model": "TC-FD2F",
+        "name": "Be-Kシリーズ（紙パック式） TC-FD2F"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱電機",
+        "partNumber": "MP-9"
+      },
+      "fit": "compatible",
+      "notes": "三菱電機公式の製品仕様ページの付属品に「紙パック（MP-9）」と記載。",
+      "source": {
+        "url": "https://www.mitsubishielectric.co.jp/home/cleaner/product/be-k/tc-fd2f/spec/index.html",
+        "title": "紙パック式｜TC-FD2F 製品仕様｜掃除機｜三菱電機",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "mitsubishi-tc-fd2f-mp-9a",
+      "appliance": {
+        "maker": "三菱電機",
+        "model": "TC-FD2F",
+        "name": "Be-Kシリーズ（紙パック式） TC-FD2F"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱電機",
+        "partNumber": "MP-9A"
+      },
+      "fit": "compatible",
+      "notes": "三菱電機公式のTC-FD2Fの別売部品ページに「補充用紙パック」として記載。同欄の注記は「横形紙パック式掃除機専用 ※ 但し、TC-NS/AR/970JP/960P/950/951/300/301/310P/311P/350J/355JPは除く。」で、TC-FD2Fは除外対象に含まれていない。同ページに「旧別売部品MP-9と同仕様の紙パックです」と記載。",
+      "source": {
+        "url": "https://www.mitsubishielectric.co.jp/home/cleaner/product/be-k/tc-fd2f/parts/index.html",
+        "title": "紙パック式｜TC-FD2F 別売部品｜掃除機｜三菱電機",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "mitsubishi-tc-fd2f-mp-7a",
+      "appliance": {
+        "maker": "三菱電機",
+        "model": "TC-FD2F",
+        "name": "Be-Kシリーズ（紙パック式） TC-FD2F"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱電機",
+        "partNumber": "MP-7A"
+      },
+      "fit": "compatible",
+      "notes": "三菱電機公式のTC-FD2Fの別売部品ページに「補充用紙パック」として記載。同欄の注記は「横形紙パック式掃除機専用 ※ 但し、TC-NS/AR/970JP/960P/950/951/300/301/310P/311P/350J/355JPは除く。」で、TC-FD2Fは除外対象に含まれていない。同ページに「旧別売部品MP-7と同仕様の紙パックです」と記載。",
+      "source": {
+        "url": "https://www.mitsubishielectric.co.jp/home/cleaner/product/be-k/tc-fd2f/parts/index.html",
+        "title": "紙パック式｜TC-FD2F 別売部品｜掃除機｜三菱電機",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "mitsubishi-tc-fd2f-mp-3a",
+      "appliance": {
+        "maker": "三菱電機",
+        "model": "TC-FD2F",
+        "name": "Be-Kシリーズ（紙パック式） TC-FD2F"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱電機",
+        "partNumber": "MP-3A"
+      },
+      "fit": "compatible",
+      "notes": "三菱電機公式のTC-FD2Fの別売部品ページに「補充用紙パック」として記載。同欄の注記は「横形紙パック式掃除機専用 ※ 但し、TC-NS/AR/970JP/960P/950/951/300/301/310P/311P/350J/355JPは除く。」で、TC-FD2Fは除外対象に含まれていない。同ページに「旧別売部品MP-3と同仕様の紙パックです」と記載。",
+      "source": {
+        "url": "https://www.mitsubishielectric.co.jp/home/cleaner/product/be-k/tc-fd2f/parts/index.html",
+        "title": "紙パック式｜TC-FD2F 別売部品｜掃除機｜三菱電機",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "mitsubishi-tc-fd2f-mp-2",
+      "appliance": {
+        "maker": "三菱電機",
+        "model": "TC-FD2F",
+        "name": "Be-Kシリーズ（紙パック式） TC-FD2F"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱電機",
+        "partNumber": "MP-2"
+      },
+      "fit": "compatible",
+      "notes": "三菱電機公式のTC-FD2Fの別売部品ページに「補充用紙パック」として記載。同欄の注記は「横形紙パック式掃除機専用 ※ 但し、TC-NS/AR/970JP/960P/950/951/300/301/310P/311P/350J/355JPは除く。」で、TC-FD2Fは除外対象に含まれていない。",
+      "source": {
+        "url": "https://www.mitsubishielectric.co.jp/home/cleaner/product/be-k/tc-fd2f/parts/index.html",
+        "title": "紙パック式｜TC-FD2F 別売部品｜掃除機｜三菱電機",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "mitsubishi-tc-fj2f-mp-9",
+      "appliance": {
+        "maker": "三菱電機",
+        "model": "TC-FJ2F",
+        "name": "Be-Kシリーズ（紙パック式） TC-FJ2F"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱電機",
+        "partNumber": "MP-9"
+      },
+      "fit": "compatible",
+      "notes": "三菱電機公式の製品仕様ページの付属品に「紙パック（MP-9）」と記載。",
+      "source": {
+        "url": "https://www.mitsubishielectric.co.jp/home/cleaner/product/be-k/tc-fj2f/spec/index.html",
+        "title": "紙パック式｜TC-FJ2F 製品仕様｜掃除機｜三菱電機",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "mitsubishi-tc-fj2f-mp-9a",
+      "appliance": {
+        "maker": "三菱電機",
+        "model": "TC-FJ2F",
+        "name": "Be-Kシリーズ（紙パック式） TC-FJ2F"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱電機",
+        "partNumber": "MP-9A"
+      },
+      "fit": "compatible",
+      "notes": "三菱電機公式のTC-FJ2Fの別売部品ページに「補充用紙パック」として記載。同欄の注記は「横形紙パック式掃除機専用 ※ 但し、TC-NS/AR/970JP/960P/950/951/300/301/310P/311P/350J/355JPは除く。」で、TC-FJ2Fは除外対象に含まれていない。同ページに「旧別売部品MP-9と同仕様の紙パックです」と記載。",
+      "source": {
+        "url": "https://www.mitsubishielectric.co.jp/home/cleaner/product/be-k/tc-fj2f/parts/index.html",
+        "title": "紙パック式｜TC-FJ2F 別売部品｜掃除機｜三菱電機",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "mitsubishi-tc-fj2f-mp-7a",
+      "appliance": {
+        "maker": "三菱電機",
+        "model": "TC-FJ2F",
+        "name": "Be-Kシリーズ（紙パック式） TC-FJ2F"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱電機",
+        "partNumber": "MP-7A"
+      },
+      "fit": "compatible",
+      "notes": "三菱電機公式のTC-FJ2Fの別売部品ページに「補充用紙パック」として記載。同欄の注記は「横形紙パック式掃除機専用 ※ 但し、TC-NS/AR/970JP/960P/950/951/300/301/310P/311P/350J/355JPは除く。」で、TC-FJ2Fは除外対象に含まれていない。同ページに「旧別売部品MP-7と同仕様の紙パックです」と記載。",
+      "source": {
+        "url": "https://www.mitsubishielectric.co.jp/home/cleaner/product/be-k/tc-fj2f/parts/index.html",
+        "title": "紙パック式｜TC-FJ2F 別売部品｜掃除機｜三菱電機",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "mitsubishi-tc-fj2f-mp-3a",
+      "appliance": {
+        "maker": "三菱電機",
+        "model": "TC-FJ2F",
+        "name": "Be-Kシリーズ（紙パック式） TC-FJ2F"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱電機",
+        "partNumber": "MP-3A"
+      },
+      "fit": "compatible",
+      "notes": "三菱電機公式のTC-FJ2Fの別売部品ページに「補充用紙パック」として記載。同欄の注記は「横形紙パック式掃除機専用 ※ 但し、TC-NS/AR/970JP/960P/950/951/300/301/310P/311P/350J/355JPは除く。」で、TC-FJ2Fは除外対象に含まれていない。同ページに「旧別売部品MP-3と同仕様の紙パックです」と記載。",
+      "source": {
+        "url": "https://www.mitsubishielectric.co.jp/home/cleaner/product/be-k/tc-fj2f/parts/index.html",
+        "title": "紙パック式｜TC-FJ2F 別売部品｜掃除機｜三菱電機",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "mitsubishi-tc-fj2f-mp-2",
+      "appliance": {
+        "maker": "三菱電機",
+        "model": "TC-FJ2F",
+        "name": "Be-Kシリーズ（紙パック式） TC-FJ2F"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱電機",
+        "partNumber": "MP-2"
+      },
+      "fit": "compatible",
+      "notes": "三菱電機公式のTC-FJ2Fの別売部品ページに「補充用紙パック」として記載。同欄の注記は「横形紙パック式掃除機専用 ※ 但し、TC-NS/AR/970JP/960P/950/951/300/301/310P/311P/350J/355JPは除く。」で、TC-FJ2Fは除外対象に含まれていない。",
+      "source": {
+        "url": "https://www.mitsubishielectric.co.jp/home/cleaner/product/be-k/tc-fj2f/parts/index.html",
+        "title": "紙パック式｜TC-FJ2F 別売部品｜掃除機｜三菱電機",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "mitsubishi-tc-fm2f-mp-9",
+      "appliance": {
+        "maker": "三菱電機",
+        "model": "TC-FM2F",
+        "name": "Be-Kシリーズ（紙パック式） TC-FM2F"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱電機",
+        "partNumber": "MP-9"
+      },
+      "fit": "compatible",
+      "notes": "三菱電機公式の製品仕様ページの付属品に「紙パック（MP-9）」と記載。",
+      "source": {
+        "url": "https://www.mitsubishielectric.co.jp/home/cleaner/product/be-k/tc-fm2f/spec/index.html",
+        "title": "紙パック式｜TC-FM2F 製品仕様｜掃除機｜三菱電機",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "mitsubishi-tc-fm2f-mp-9a",
+      "appliance": {
+        "maker": "三菱電機",
+        "model": "TC-FM2F",
+        "name": "Be-Kシリーズ（紙パック式） TC-FM2F"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱電機",
+        "partNumber": "MP-9A"
+      },
+      "fit": "compatible",
+      "notes": "三菱電機公式のTC-FM2Fの別売部品ページに「補充用紙パック」として記載。同欄の注記は「横形紙パック式掃除機専用 ※ 但し、TC-NS/AR/970JP/960P/950/951/300/301/310P/311P/350J/355JPは除く。」で、TC-FM2Fは除外対象に含まれていない。同ページに「旧別売部品MP-9と同仕様の紙パックです」と記載。",
+      "source": {
+        "url": "https://www.mitsubishielectric.co.jp/home/cleaner/product/be-k/tc-fm2f/parts/index.html",
+        "title": "紙パック式｜TC-FM2F 別売部品｜掃除機｜三菱電機",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "mitsubishi-tc-fm2f-mp-7a",
+      "appliance": {
+        "maker": "三菱電機",
+        "model": "TC-FM2F",
+        "name": "Be-Kシリーズ（紙パック式） TC-FM2F"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱電機",
+        "partNumber": "MP-7A"
+      },
+      "fit": "compatible",
+      "notes": "三菱電機公式のTC-FM2Fの別売部品ページに「補充用紙パック」として記載。同欄の注記は「横形紙パック式掃除機専用 ※ 但し、TC-NS/AR/970JP/960P/950/951/300/301/310P/311P/350J/355JPは除く。」で、TC-FM2Fは除外対象に含まれていない。同ページに「旧別売部品MP-7と同仕様の紙パックです」と記載。",
+      "source": {
+        "url": "https://www.mitsubishielectric.co.jp/home/cleaner/product/be-k/tc-fm2f/parts/index.html",
+        "title": "紙パック式｜TC-FM2F 別売部品｜掃除機｜三菱電機",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "mitsubishi-tc-fm2f-mp-3a",
+      "appliance": {
+        "maker": "三菱電機",
+        "model": "TC-FM2F",
+        "name": "Be-Kシリーズ（紙パック式） TC-FM2F"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱電機",
+        "partNumber": "MP-3A"
+      },
+      "fit": "compatible",
+      "notes": "三菱電機公式のTC-FM2Fの別売部品ページに「補充用紙パック」として記載。同欄の注記は「横形紙パック式掃除機専用 ※ 但し、TC-NS/AR/970JP/960P/950/951/300/301/310P/311P/350J/355JPは除く。」で、TC-FM2Fは除外対象に含まれていない。同ページに「旧別売部品MP-3と同仕様の紙パックです」と記載。",
+      "source": {
+        "url": "https://www.mitsubishielectric.co.jp/home/cleaner/product/be-k/tc-fm2f/parts/index.html",
+        "title": "紙パック式｜TC-FM2F 別売部品｜掃除機｜三菱電機",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "mitsubishi-tc-fm2f-mp-2",
+      "appliance": {
+        "maker": "三菱電機",
+        "model": "TC-FM2F",
+        "name": "Be-Kシリーズ（紙パック式） TC-FM2F"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱電機",
+        "partNumber": "MP-2"
+      },
+      "fit": "compatible",
+      "notes": "三菱電機公式のTC-FM2Fの別売部品ページに「補充用紙パック」として記載。同欄の注記は「横形紙パック式掃除機専用 ※ 但し、TC-NS/AR/970JP/960P/950/951/300/301/310P/311P/350J/355JPは除く。」で、TC-FM2Fは除外対象に含まれていない。",
+      "source": {
+        "url": "https://www.mitsubishielectric.co.jp/home/cleaner/product/be-k/tc-fm2f/parts/index.html",
+        "title": "紙パック式｜TC-FM2F 別売部品｜掃除機｜三菱電機",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "mitsubishi-hc-jk2e-mp-stc1",
+      "appliance": {
+        "maker": "三菱電機",
+        "model": "HC-JK2E",
+        "name": "iNSTICKシリーズ（紙パック式） HC-JK2E"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱電機",
+        "partNumber": "MP-STC1"
+      },
+      "fit": "compatible",
+      "notes": "三菱電機公式の製品仕様ページの付属品に「紙パック（MP-STC1）」と記載。同機種の公式別売部品ページでは「コードレススティックタイプ掃除機 HC-JK2E専用」の補充用紙パックとして「MP-STC1-5P」（MP-STC1 5枚入り）が案内されている。",
+      "source": {
+        "url": "https://www.mitsubishielectric.co.jp/home/cleaner/product/instick/hc-jk2e/spec/index.html",
+        "title": "コードレス｜HC-JK2E 製品仕様｜掃除機｜三菱電機",
+        "verifiedOn": "2026-12-21"
+      }
+    }
+  ]
 }
