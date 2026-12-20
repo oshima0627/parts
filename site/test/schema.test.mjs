@@ -12,12 +12,21 @@ function readJson(file) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));
 }
 
-test('公開データセットは空でもスキーマを通る', () => {
+test('公開データセットはスキーマを通る', () => {
   const slugs = ['air-purifier-filter', 'water-purifier-cartridge', 'toothbrush-head', 'vacuum-bag'];
   const datasets = loadAllDatasets(path.join(ROOT, 'content/data'), slugs);
   assert.equal(datasets.length, 4);
-  for (const ds of datasets) {
-    assert.equal(ds.records.length, 0);
+  const byCategory = Object.fromEntries(datasets.map((ds) => [ds.category, ds]));
+  assert.equal(byCategory['water-purifier-cartridge'].records.length, 94);
+  for (const slug of ['air-purifier-filter', 'toothbrush-head', 'vacuum-bag']) {
+    assert.equal(byCategory[slug].records.length, 0);
+  }
+  const discontinued = byCategory['water-purifier-cartridge'].records.filter((rec) =>
+    (rec.notes || '').includes('生産終了品'),
+  );
+  assert.equal(discontinued.length, 12);
+  for (const rec of discontinued) {
+    assert.equal(rec.fit, 'conditional');
   }
 });
 

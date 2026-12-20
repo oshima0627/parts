@@ -1,6 +1,1945 @@
 {
   "schemaVersion": 1,
   "category": "water-purifier-cartridge",
-  "updated": "2026-12-20",
-  "records": []
+  "updated": "2026-12-21",
+  "records": [
+    {
+      "id": "toray-mk206smx-mkc-smx",
+      "appliance": {
+        "maker": "東レ",
+        "model": "MK206SMX",
+        "name": "カセッティ® 206SMX"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "東レ",
+        "partNumber": "MKC.SMX",
+        "name": "MKC.SMX（1個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの商品スペックに「交換用カートリッジ (初期搭載と同じタイプ)」として記載。同じタイプの2個入り MKC.SMX2 も併記。同ページに「カセッティ®シリーズ交換用カートリッジなら初期搭載以外のカートリッジもご使用可能です。」と記載。",
+      "source": {
+        "url": "https://www.torayvino.com/product/cassetty/mk206SMX/",
+        "title": "カセッティ® 206SMX | 蛇口直結型 カセッティ®シリーズ | 浄水器本体 | 浄水器 | 水は東レのトレビーノ®",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "toray-mk207slx-mkc-slx",
+      "appliance": {
+        "maker": "東レ",
+        "model": "MK207SLX",
+        "name": "カセッティ® 207SLX"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "東レ",
+        "partNumber": "MKC.SLX",
+        "name": "MKC.SLX（1個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの商品スペックに「交換用カートリッジ (初期搭載と同じタイプ)」として記載。同ページに「カセッティ®シリーズ交換用カートリッジなら初期搭載以外のカートリッジもご使用可能です。」と記載。",
+      "source": {
+        "url": "https://www.torayvino.com/product/cassetty/mk207SLX/",
+        "title": "カセッティ® 207SLX | 蛇口直結型 カセッティ®シリーズ | 浄水器本体 | 浄水器 | 水は東レのトレビーノ®",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "toray-mk307mx-mkc-mxj",
+      "appliance": {
+        "maker": "東レ",
+        "model": "MK307MX",
+        "name": "カセッティ® 307MX"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "東レ",
+        "partNumber": "MKC.MXJ",
+        "name": "MKC.MXJ（1個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの商品スペックに「交換用カートリッジ (初期搭載と同じタイプ)」として記載。同じタイプの2個入り MKC.MX2J も併記。同ページに「カセッティ®シリーズ交換用カートリッジなら初期搭載以外のカートリッジもご使用可能です。」と記載。",
+      "source": {
+        "url": "https://www.torayvino.com/product/cassetty/mk307MX/",
+        "title": "カセッティ® 307MX | 蛇口直結型 カセッティ®シリーズ | 浄水器本体 | 浄水器 | 水は東レのトレビーノ®",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "toray-mk308t-mkc-tj",
+      "appliance": {
+        "maker": "東レ",
+        "model": "MK308T",
+        "name": "カセッティ® 308T"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "東レ",
+        "partNumber": "MKC.TJ",
+        "name": "MKC.TJ（1個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの商品スペックに「交換用カートリッジ (初期搭載と同じタイプ)」として記載。同じタイプの2個入り MKC.T2J も併記。同ページに「カセッティ®シリーズ交換用カートリッジなら初期搭載以外のカートリッジもご使用可能です。」と記載。",
+      "source": {
+        "url": "https://www.torayvino.com/product/cassetty/mk308T/",
+        "title": "カセッティ® 308T | 蛇口直結型 カセッティ®シリーズ | 浄水器本体 | 浄水器 | 水は東レのトレビーノ®",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "toray-mk309smx-mkc-smx",
+      "appliance": {
+        "maker": "東レ",
+        "model": "MK309SMX",
+        "name": "カセッティ® 309SMX"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "東レ",
+        "partNumber": "MKC.SMX",
+        "name": "MKC.SMX（1個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの商品スペックに「交換用カートリッジ (初期搭載と同じタイプ)」として記載。同じタイプの2個入り MKC.SMX2 も併記。同ページに「カセッティ®シリーズ交換用カートリッジなら初期搭載以外のカートリッジもご使用可能です。」と記載。",
+      "source": {
+        "url": "https://www.torayvino.com/product/cassetty/mk309SMX/",
+        "title": "カセッティ® 309SMX | 蛇口直結型 カセッティ®シリーズ | 浄水器本体 | 浄水器 | 水は東レのトレビーノ®",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "toray-mk310mx-mkc-mxj",
+      "appliance": {
+        "maker": "東レ",
+        "model": "MK310MX",
+        "name": "カセッティ® 310MX"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "東レ",
+        "partNumber": "MKC.MXJ",
+        "name": "MKC.MXJ（1個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの商品スペックに「交換用カートリッジ (初期搭載と同じタイプ)」として記載。同じタイプの2個入り MKC.MX2J も併記。同ページに「カセッティ®シリーズ交換用カートリッジなら初期搭載以外のカートリッジもご使用可能です。」と記載。",
+      "source": {
+        "url": "https://www.torayvino.com/product/cassetty/mk310MX/",
+        "title": "カセッティ® 310MX | 蛇口直結型 カセッティ®シリーズ | 浄水器本体 | 浄水器 | 水は東レのトレビーノ®",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "toray-sx606v-stc-vj",
+      "appliance": {
+        "maker": "東レ",
+        "model": "SX606V",
+        "name": "スーパースリム606V"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "東レ",
+        "partNumber": "STC.VJ",
+        "name": "STC.VJ（1個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの商品スペックに「交換用カートリッジ (初期搭載と同じタイプ)」として記載。同じタイプの2個入り STC.V2J も併記。同ページに「スーパーシリーズ交換用カートリッジなら初期搭載以外のカートリッジもご使用可能です。」と記載。",
+      "source": {
+        "url": "https://www.torayvino.com/product/super/sx606V/",
+        "title": "スーパースリム606V | 蛇口直結型 スーパーシリーズ | 浄水器本体 | 浄水器 | 水は東レのトレビーノ®",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "toray-sx607v-stc-vj",
+      "appliance": {
+        "maker": "東レ",
+        "model": "SX607V",
+        "name": "スーパースリム607V"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "東レ",
+        "partNumber": "STC.VJ",
+        "name": "STC.VJ（1個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの商品スペックに「交換用カートリッジ (初期搭載と同じタイプ)」として記載。同じタイプの2個入り STC.V2J も併記。同ページに「スーパーシリーズ交換用カートリッジなら初期搭載以外のカートリッジもご使用可能です。」と記載。",
+      "source": {
+        "url": "https://www.torayvino.com/product/super/sx607V/",
+        "title": "スーパースリム607V | 蛇口直結型 スーパーシリーズ | 浄水器本体 | 浄水器 | 水は東レのトレビーノ®",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "toray-sx705t-stc-tj",
+      "appliance": {
+        "maker": "東レ",
+        "model": "SX705T",
+        "name": "スーパースリム705T"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "東レ",
+        "partNumber": "STC.TJ",
+        "name": "STC.TJ（1個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの商品スペックに「交換用カートリッジ (初期搭載と同じタイプ)」として記載。同じタイプの2個入り STC.T2J も併記。同ページに「スーパーシリーズ交換用カートリッジなら初期搭載以外のカートリッジもご使用可能です。」と記載。",
+      "source": {
+        "url": "https://www.torayvino.com/product/super/sx705T/",
+        "title": "スーパースリム705T | 蛇口直結型 スーパーシリーズ | 浄水器本体 | 浄水器 | 水は東レのトレビーノ®",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "toray-sx904v-stc-vj",
+      "appliance": {
+        "maker": "東レ",
+        "model": "SX904V",
+        "name": "スーパータッチ904V"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "東レ",
+        "partNumber": "STC.VJ",
+        "name": "STC.VJ（1個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの商品スペックに「交換用カートリッジ (初期搭載と同じタイプ)」として記載。同じタイプの2個入り STC.V2J も併記。同ページに「スーパーシリーズ交換用カートリッジなら初期搭載以外のカートリッジもご使用可能です。」と記載。",
+      "source": {
+        "url": "https://www.torayvino.com/product/super/sx904V/",
+        "title": "スーパータッチ904V | 蛇口直結型 スーパーシリーズ | 浄水器本体 | 浄水器 | 水は東レのトレビーノ®",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "toray-sx904v-bk-stc-vj",
+      "appliance": {
+        "maker": "東レ",
+        "model": "SX904V-BK",
+        "name": "スーパータッチ904V-BK"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "東レ",
+        "partNumber": "STC.VJ",
+        "name": "STC.VJ（1個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの商品スペックに「交換用カートリッジ (初期搭載と同じタイプ)」として記載。同じタイプの2個入り STC.V2J も併記。",
+      "source": {
+        "url": "https://www.torayvino.com/product/super/sx904V-BK/",
+        "title": "スーパータッチ904V-BK | 蛇口直結型 スーパーシリーズ | 浄水器本体 | 浄水器 | 水は東レのトレビーノ®",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "toray-pt302f-ptc-fj",
+      "appliance": {
+        "maker": "東レ",
+        "model": "PT302F",
+        "name": "PT302F"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "東レ",
+        "partNumber": "PTC.FJ",
+        "name": "PTC.FJ（1個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの商品スペックに「交換用カートリッジ (初期搭載と同じタイプ)」として記載。同じタイプの3個入り PTC.F3J も併記。同ページに「PTシリーズ交換用カートリッジなら初期搭載以外のカートリッジもご使用可能です。」と記載。",
+      "source": {
+        "url": "https://www.torayvino.com/product/pt/pt302F/",
+        "title": "PT302F | ポット型 | 浄水器本体 | 浄水器 | 水は東レのトレビーノ®",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "toray-pt302sv-ptc-svj",
+      "appliance": {
+        "maker": "東レ",
+        "model": "PT302SV",
+        "name": "PT302SV"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "東レ",
+        "partNumber": "PTC.SVJ",
+        "name": "PTC.SVJ（1個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの商品スペックに「交換用カートリッジ (初期搭載と同じタイプ)」として記載。同じタイプの2個入り PTC.SV2J も併記。同ページに「PTシリーズ交換用カートリッジなら初期搭載以外のカートリッジもご使用可能です。」と記載。",
+      "source": {
+        "url": "https://www.torayvino.com/product/pt/pt302SV/",
+        "title": "PT302SV | ポット型 | 浄水器本体 | 浄水器 | 水は東レのトレビーノ®",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "toray-pt304sv-ptc-svj",
+      "appliance": {
+        "maker": "東レ",
+        "model": "PT304SV",
+        "name": "PT304SV"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "東レ",
+        "partNumber": "PTC.SVJ",
+        "name": "PTC.SVJ（1個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの商品スペックに「交換用カートリッジ (初期搭載と同じタイプ)」として記載。同じタイプの2個入り PTC.SV2J も併記。同ページに「PTシリーズ交換用カートリッジなら初期搭載以外のカートリッジもご使用可能です。」と記載。",
+      "source": {
+        "url": "https://www.torayvino.com/product/pt/pt304SV/",
+        "title": "PT304SV | ポット型 | 浄水器本体 | 浄水器 | 水は東レのトレビーノ®",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "toray-pt306sv-ptc-svj",
+      "appliance": {
+        "maker": "東レ",
+        "model": "PT306SV",
+        "name": "PT306SV"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "東レ",
+        "partNumber": "PTC.SVJ",
+        "name": "PTC.SVJ（1個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの商品スペックに「交換用カートリッジ (初期搭載と同じタイプ)」として記載。同じタイプの2個入り PTC.SV2J も併記。同ページに「PTシリーズ交換用カートリッジなら初期搭載以外のカートリッジもご使用可能です。」と記載。",
+      "source": {
+        "url": "https://www.torayvino.com/product/pt/pt306SV/",
+        "title": "PT306SV | ポット型 | 浄水器本体 | 浄水器 | 水は東レのトレビーノ®",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "toray-pt502sv-ptc-svj",
+      "appliance": {
+        "maker": "東レ",
+        "model": "PT502SV",
+        "name": "PT502SV"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "東レ",
+        "partNumber": "PTC.SVJ",
+        "name": "PTC.SVJ（1個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの商品スペックに「交換用カートリッジ (初期搭載と同じタイプ)」として記載。同じタイプの2個入り PTC.SV2J も併記。同ページに「PTシリーズ交換用カートリッジなら初期搭載以外のカートリッジもご使用可能です。」と記載。",
+      "source": {
+        "url": "https://www.torayvino.com/product/pt/pt502SV/",
+        "title": "PT502SV | ポット型 | 浄水器本体 | 浄水器 | 水は東レのトレビーノ®",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "toray-pt307slv-ptc-slv",
+      "appliance": {
+        "maker": "東レ",
+        "model": "PT307SLV",
+        "name": "PT307SLV"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "東レ",
+        "partNumber": "PTC.SLV",
+        "name": "PTC.SLV（1個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの商品スペックに「交換用カートリッジ (初期搭載と同じタイプ)」として記載。同ページに「PTシリーズ交換用カートリッジなら初期搭載以外のカートリッジもご使用可能です。」と記載。",
+      "source": {
+        "url": "https://www.torayvino.com/product/pt/pt307SLV/",
+        "title": "PT307SLV | ポット型 | 浄水器本体 | 浄水器 | 水は東レのトレビーノ®",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "toray-rs53-rsc51",
+      "appliance": {
+        "maker": "東レ",
+        "model": "RS53",
+        "name": "トレシャワー® RS53"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "東レ",
+        "partNumber": "RSC51",
+        "name": "RSC51（1個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの商品スペックに「交換用カートリッジ (初期搭載と同じタイプ)」として記載。",
+      "source": {
+        "url": "https://www.torayvino.com/product/shower/rs53/",
+        "title": "トレシャワー® RS53 | 浄水シャワー トレシャワー®シリーズ | 浄水器本体 | 浄水器 | 水は東レのトレビーノ®",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cp012-cpc5w",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CP012",
+        "name": "ポット型 CP012"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CPC5W",
+        "name": "ポット型用浄水カートリッジ（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cp012",
+        "title": "CP012 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cp012-cpc7w",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CP012",
+        "name": "ポット型 CP012"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CPC7W",
+        "name": "アルカリ水が作れるポット型用浄水カートリッジ（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cp012",
+        "title": "CP012 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cp405-cpc5w",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CP405",
+        "name": "ポット型 CP405"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CPC5W",
+        "name": "ポット型用浄水カートリッジ（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式「浄水カートリッジ交換ガイド」のポット型で、対応モデル（CP508・CP504・CP503・CP407・CP405・CP012）の交換用浄水カートリッジとして CPC5W(2個入)・CPC7W(2個入) が記載。CP405 の製品ページにはカートリッジ欄がない。",
+      "source": {
+        "url": "https://cleansui.com/cartridge-guide",
+        "title": "浄水カートリッジ交換ガイド | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cp405-cpc7w",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CP405",
+        "name": "ポット型 CP405"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CPC7W",
+        "name": "アルカリ水が作れるポット型用浄水カートリッジ（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式「浄水カートリッジ交換ガイド」のポット型で、対応モデル（CP508・CP504・CP503・CP407・CP405・CP012）の交換用浄水カートリッジとして CPC5W(2個入)・CPC7W(2個入) が記載。CP405 の製品ページにはカートリッジ欄がない。",
+      "source": {
+        "url": "https://cleansui.com/cartridge-guide",
+        "title": "浄水カートリッジ交換ガイド | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cp407-cpc5w",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CP407",
+        "name": "ポット型 CP407"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CPC5W",
+        "name": "ポット型用浄水カートリッジ（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cp407",
+        "title": "CP407 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cp407-cpc7w",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CP407",
+        "name": "ポット型 CP407"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CPC7W",
+        "name": "アルカリ水が作れるポット型用浄水カートリッジ（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cp407",
+        "title": "CP407 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cp504-bl-cpc5w",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CP504-BL",
+        "name": "ポット型 CP504-BL"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CPC5W",
+        "name": "ポット型用浄水カートリッジ（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cp504-bl",
+        "title": "CP504-BL | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cp504-bl-cpc7w",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CP504-BL",
+        "name": "ポット型 CP504-BL"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CPC7W",
+        "name": "アルカリ水が作れるポット型用浄水カートリッジ（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cp504-bl",
+        "title": "CP504-BL | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cp504-gn-cpc5w",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CP504-GN",
+        "name": "ポット型 CP504-GN"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CPC5W",
+        "name": "ポット型用浄水カートリッジ（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。同ページで本体は「生産終了」と表示。",
+      "source": {
+        "url": "https://cleansui.com/products/cp504-gn",
+        "title": "CP504-GN | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cp504-gn-cpc7w",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CP504-GN",
+        "name": "ポット型 CP504-GN"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CPC7W",
+        "name": "アルカリ水が作れるポット型用浄水カートリッジ（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。同ページで本体は「生産終了」と表示。",
+      "source": {
+        "url": "https://cleansui.com/products/cp504-gn",
+        "title": "CP504-GN | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cp508-cpc5w",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CP508",
+        "name": "ポット型 CP508"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CPC5W",
+        "name": "ポット型用浄水カートリッジ（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cp508",
+        "title": "CP508 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cp508-cpc7w",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CP508",
+        "name": "ポット型 CP508"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CPC7W",
+        "name": "アルカリ水が作れるポット型用浄水カートリッジ（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cp508",
+        "title": "CP508 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-csp501-hgc9s",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CSP501",
+        "name": "蛇口直結型 CSP501"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "HGC9S",
+        "name": "蛇口直結型CSPシリーズ交換カートリッジ(1個入り)"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/csp501",
+        "title": "CSP501 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-csp501-hgc9sw",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CSP501",
+        "name": "蛇口直結型 CSP501"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "HGC9SW",
+        "name": "蛇口直結型CSPシリーズ交換カートリッジ（２個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/csp501",
+        "title": "CSP501 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-csp811-hgc9s",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CSP811",
+        "name": "蛇口直結型 CSP811"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "HGC9S",
+        "name": "蛇口直結型CSPシリーズ交換カートリッジ(1個入り)"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/csp811",
+        "title": "CSP811 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-csp811-hgc9sw",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CSP811",
+        "name": "蛇口直結型 CSP811"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "HGC9SW",
+        "name": "蛇口直結型CSPシリーズ交換カートリッジ（２個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/csp811",
+        "title": "CSP811 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-csp901-hgc9s",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CSP901",
+        "name": "蛇口直結型 CSP901"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "HGC9S",
+        "name": "蛇口直結型CSPシリーズ交換カートリッジ(1個入り)"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/csp901",
+        "title": "CSP901 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-csp901-hgc9sw",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CSP901",
+        "name": "蛇口直結型 CSP901"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "HGC9SW",
+        "name": "蛇口直結型CSPシリーズ交換カートリッジ（２個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/csp901",
+        "title": "CSP901 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-md1-bk-mdc01s",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "MD1-BK",
+        "name": "蛇口直結型 MD1-BK"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "MDC01S",
+        "name": "蛇口直結型MONOシリーズ交換カートリッジ(1個入り)"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/md1-bk",
+        "title": "MD1-BK | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-md1-bk-mdc01sw",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "MD1-BK",
+        "name": "蛇口直結型 MD1-BK"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "MDC01SW",
+        "name": "蛇口直結型MONOシリーズ交換カートリッジ（２個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/md1-bk",
+        "title": "MD1-BK | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-md111-mdc01s",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "MD111",
+        "name": "蛇口直結型 MD111"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "MDC01S",
+        "name": "蛇口直結型MONOシリーズ交換カートリッジ(1個入り)"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/md111",
+        "title": "MD111 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-md111-mdc01sw",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "MD111",
+        "name": "蛇口直結型 MD111"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "MDC01SW",
+        "name": "蛇口直結型MONOシリーズ交換カートリッジ（２個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/md111",
+        "title": "MD111 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-md211-mdc01s",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "MD211",
+        "name": "蛇口直結型 MD211"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "MDC01S",
+        "name": "蛇口直結型MONOシリーズ交換カートリッジ(1個入り)"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/md211",
+        "title": "MD211 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-md211-mdc01sw",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "MD211",
+        "name": "蛇口直結型 MD211"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "MDC01SW",
+        "name": "蛇口直結型MONOシリーズ交換カートリッジ（２個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/md211",
+        "title": "MD211 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-md301-mdc01s",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "MD301",
+        "name": "蛇口直結型 MD301"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "MDC01S",
+        "name": "蛇口直結型MONOシリーズ交換カートリッジ(1個入り)"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/md301",
+        "title": "MD301 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-md301-mdc01sw",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "MD301",
+        "name": "蛇口直結型 MD301"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "MDC01SW",
+        "name": "蛇口直結型MONOシリーズ交換カートリッジ（２個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/md301",
+        "title": "MD301 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cb023-cbc03w",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CB023",
+        "name": "蛇口直結型 CB023"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CBC03W",
+        "name": "蛇口直結型CBシリーズ交換カートリッジ（２個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cb023",
+        "title": "CB023 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cb023-cbc03",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CB023",
+        "name": "蛇口直結型 CB023"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CBC03",
+        "name": "蛇口直結型CBシリーズ交換カートリッジ（１個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cb023",
+        "title": "CB023 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cb023-cbc06",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CB023",
+        "name": "蛇口直結型 CB023"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CBC06",
+        "name": "蛇口直結型CBシリーズ交換カートリッジ（１個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cb023",
+        "title": "CB023 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cb073-cbc03w",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CB073",
+        "name": "蛇口直結型 CB073"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CBC03W",
+        "name": "蛇口直結型CBシリーズ交換カートリッジ（２個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cb073",
+        "title": "CB073 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cb093-cbc03w",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CB093",
+        "name": "蛇口直結型 CB093"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CBC03W",
+        "name": "蛇口直結型CBシリーズ交換カートリッジ（２個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cb093",
+        "title": "CB093 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cb093-cbc03",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CB093",
+        "name": "蛇口直結型 CB093"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CBC03",
+        "name": "蛇口直結型CBシリーズ交換カートリッジ（１個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cb093",
+        "title": "CB093 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cb093-cbc06",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CB093",
+        "name": "蛇口直結型 CB093"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CBC06",
+        "name": "蛇口直結型CBシリーズ交換カートリッジ（１個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cb093",
+        "title": "CB093 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cb026-cbc06",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CB026",
+        "name": "蛇口直結型 CB026"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CBC06",
+        "name": "蛇口直結型CBシリーズ交換カートリッジ（１個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cb026",
+        "title": "CB026 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cb026-cbc03",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CB026",
+        "name": "蛇口直結型 CB026"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CBC03",
+        "name": "蛇口直結型CBシリーズ交換カートリッジ（１個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cb026",
+        "title": "CB026 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cb026-cbc03w",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CB026",
+        "name": "蛇口直結型 CB026"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CBC03W",
+        "name": "蛇口直結型CBシリーズ交換カートリッジ（２個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cb026",
+        "title": "CB026 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cb096-cbc06",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CB096",
+        "name": "蛇口直結型 CB096"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CBC06",
+        "name": "蛇口直結型CBシリーズ交換カートリッジ（１個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cb096",
+        "title": "CB096 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cb096-cbc03",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CB096",
+        "name": "蛇口直結型 CB096"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CBC03",
+        "name": "蛇口直結型CBシリーズ交換カートリッジ（１個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cb096",
+        "title": "CB096 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cb096-cbc03w",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CB096",
+        "name": "蛇口直結型 CB096"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CBC03W",
+        "name": "蛇口直結型CBシリーズ交換カートリッジ（２個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cb096",
+        "title": "CB096 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "cleansui-cg104-cgc4w",
+      "appliance": {
+        "maker": "三菱ケミカル・クリンスイ",
+        "model": "CG104",
+        "name": "蛇口直結型 CG104"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "三菱ケミカル・クリンスイ",
+        "partNumber": "CGC4W",
+        "name": "蛇口直結型CGシリーズ交換カートリッジ（２個入り）"
+      },
+      "fit": "compatible",
+      "notes": "公式製品ページの「この製品で使用できる本体・浄水カートリッジ」に記載。",
+      "source": {
+        "url": "https://cleansui.com/products/cg104",
+        "title": "CG104 | クリンスイの製品 | 家庭用・浄水器の三菱ケミカル・クリンスイ公式企業サイト",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-cj01-tk-cj24c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-CJ01",
+        "name": "浄水器（蛇口直結型） TK-CJ01"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-CJ24C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「交換可能」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-cj11-tk-cj21c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-CJ11",
+        "name": "浄水器（蛇口直結型） TK-CJ11"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-CJ21C1"
+      },
+      "fit": "conditional",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 9物質。一覧表でこのカートリッジ品番は赤字（生産終了品）表記。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-cj11-tk-cj24c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-CJ11",
+        "name": "浄水器（蛇口直結型） TK-CJ11"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-CJ24C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「交換可能」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-cj21-tk-cj21c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-CJ21",
+        "name": "浄水器（蛇口直結型） TK-CJ21"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-CJ21C1"
+      },
+      "fit": "conditional",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 9物質。一覧表でこのカートリッジ品番は赤字（生産終了品）表記。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-cj21-tk-cj24c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-CJ21",
+        "name": "浄水器（蛇口直結型） TK-CJ21"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-CJ24C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「交換可能」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-cj12-tk-cj22c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-CJ12",
+        "name": "浄水器（蛇口直結型） TK-CJ12"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-CJ22C1"
+      },
+      "fit": "conditional",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 17物質。一覧表でこのカートリッジ品番は赤字（生産終了品）表記。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-cj12-tk-cj24c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-CJ12",
+        "name": "浄水器（蛇口直結型） TK-CJ12"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-CJ24C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「交換可能」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-cj22-tk-cj22c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-CJ22",
+        "name": "浄水器（蛇口直結型） TK-CJ22"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-CJ22C1"
+      },
+      "fit": "conditional",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 17物質。一覧表でこのカートリッジ品番は赤字（生産終了品）表記。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-cj22-tk-cj24c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-CJ22",
+        "name": "浄水器（蛇口直結型） TK-CJ22"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-CJ24C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「交換可能」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-cj14-tk-cj24c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-CJ14",
+        "name": "浄水器（蛇口直結型） TK-CJ14"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-CJ24C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-cj24-tk-cj24c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-CJ24",
+        "name": "浄水器（蛇口直結型） TK-CJ24"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-CJ24C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-cj23-tk-cj23c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-CJ23",
+        "name": "浄水器（蛇口直結型） TK-CJ23"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-CJ23C1"
+      },
+      "fit": "conditional",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 19物質。一覧表でこのカートリッジ品番は赤字（生産終了品）表記。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-cj23-tk-cj23c2",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-CJ23",
+        "name": "浄水器（蛇口直結型） TK-CJ23"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-CJ23C2"
+      },
+      "fit": "conditional",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 19物質。一覧表でこのカートリッジ品番は赤字（生産終了品）表記。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-cj23-tk-cj24c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-CJ23",
+        "name": "浄水器（蛇口直結型） TK-CJ23"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-CJ24C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「交換可能」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-aj01-tk-cj24c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-AJ01",
+        "name": "アルカリイオン整水器 TK-AJ01"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-CJ24C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「交換可能」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-aj11-tk-cj21c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-AJ11",
+        "name": "アルカリイオン整水器 TK-AJ11"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-CJ21C1"
+      },
+      "fit": "conditional",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 9物質。一覧表でこのカートリッジ品番は赤字（生産終了品）表記。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-aj11-tk-cj24c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-AJ11",
+        "name": "アルカリイオン整水器 TK-AJ11"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-CJ24C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「交換可能」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-aj21-tk-cj21c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-AJ21",
+        "name": "アルカリイオン整水器 TK-AJ21"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-CJ21C1"
+      },
+      "fit": "conditional",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 9物質。一覧表でこのカートリッジ品番は赤字（生産終了品）表記。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-aj21-tk-cj24c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-AJ21",
+        "name": "アルカリイオン整水器 TK-AJ21"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-CJ24C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「交換可能」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-as30-tk-as30c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-AS30",
+        "name": "アルカリイオン整水器 TK-AS30"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-AS30C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-as31-tk-as30c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-AS31",
+        "name": "アルカリイオン整水器 TK-AS31"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-AS30C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-as32-tk-as30c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-AS32",
+        "name": "アルカリイオン整水器 TK-AS32"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-AS30C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-as43-tk-hs92c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-AS43",
+        "name": "アルカリイオン整水器 TK-AS43"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-HS92C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「交換可能」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-as44-tk-hs90c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-AS44",
+        "name": "アルカリイオン整水器 TK-AS44"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-HS90C1"
+      },
+      "fit": "conditional",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 18物質。一覧表でこのカートリッジ品番は赤字（生産終了品）表記。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-as44-tk-hs92c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-AS44",
+        "name": "アルカリイオン整水器 TK-AS44"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-HS92C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「交換可能」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-as46-tk-hs92c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-AS46",
+        "name": "アルカリイオン整水器 TK-AS46"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-HS92C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-as47-tk-hs92c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-AS47",
+        "name": "アルカリイオン整水器 TK-AS47"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-HS92C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-as48-tk-hs92c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-AS48",
+        "name": "アルカリイオン整水器 TK-AS48"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-HS92C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-hs70-tk-hs90c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-HS70",
+        "name": "還元水素水生成器 TK-HS70"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-HS90C1"
+      },
+      "fit": "conditional",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 18物質。一覧表でこのカートリッジ品番は赤字（生産終了品）表記。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-hs70-tk-hs92c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-HS70",
+        "name": "還元水素水生成器 TK-HS70"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-HS92C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「交換可能」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-hs90-tk-hs90c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-HS90",
+        "name": "還元水素水生成器 TK-HS90"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-HS90C1"
+      },
+      "fit": "conditional",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 18物質。一覧表でこのカートリッジ品番は赤字（生産終了品）表記。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-hs90-tk-hs92c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-HS90",
+        "name": "還元水素水生成器 TK-HS90"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-HS92C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「交換可能」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-hs91-tk-hs90c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-HS91",
+        "name": "還元水素水生成器 TK-HS91"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-HS90C1"
+      },
+      "fit": "conditional",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 18物質。一覧表でこのカートリッジ品番は赤字（生産終了品）表記。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-hs91-tk-hs92c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-HS91",
+        "name": "還元水素水生成器 TK-HS91"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-HS92C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「交換可能」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-hs71-tk-hs92c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-HS71",
+        "name": "還元水素水生成器 TK-HS71"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-HS92C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-tk-hs92-tk-hs92c1",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "TK-HS92",
+        "name": "還元水素水生成器 TK-HS92"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "TK-HS92C1"
+      },
+      "fit": "compatible",
+      "notes": "公式対応一覧表で「標準（装着品）」として記載。除去性能 19物質。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/alkaline/common/pdf/cartridge_list_202606.pdf",
+        "title": "水関連商品 交換用カートリッジ対応一覧表（記載内容は2026年5月現在）",
+        "verifiedOn": "2026-12-21"
+      }
+    }
+  ]
 }
