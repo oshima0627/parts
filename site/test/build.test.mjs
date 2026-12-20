@@ -38,15 +38,21 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
 
   const sitemap = fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8');
   assert.match(sitemap, /https:\/\/parts\.nexeed-lab\.com\//);
-  assert.doesNotMatch(sitemap, /air-purifier-filter/);
   assert.doesNotMatch(sitemap, /vacuum-bag/);
+  assert.doesNotMatch(sitemap, /toothbrush-head/);
   assert.match(sitemap, /water-purifier-cartridge\//);
   assert.match(sitemap, /water-purifier-cartridge\/torayvino-cartridge-lookup\//);
   assert.match(sitemap, /water-purifier-cartridge\/cleansui-panasonic-cartridge-lookup\//);
+  assert.match(sitemap, /air-purifier-filter\//);
+  assert.match(sitemap, /air-purifier-filter\/sharp-filter-lookup\//);
+  assert.match(sitemap, /air-purifier-filter\/panasonic-daikin-filter-lookup\//);
 
   const cat = fs.readFileSync(path.join(DIST, 'air-purifier-filter/index.html'), 'utf8');
-  assert.match(cat, /noindex,follow/);
-  assert.match(cat, /まだ掲載していません/);
+  assert.doesNotMatch(cat, /noindex/);
+  assert.match(cat, /data-lookup-count>81</);
+  assert.match(cat, /KI-TX100/);
+  assert.match(cat, /F-ZXJV90/);
+  assert.match(cat, /KAFP114A4/);
 
   const water = fs.readFileSync(path.join(DIST, 'water-purifier-cartridge/index.html'), 'utf8');
   assert.doesNotMatch(water, /noindex/);
@@ -55,7 +61,7 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
   assert.match(water, /TK-CJ24C1/);
 
   const lookup = JSON.parse(fs.readFileSync(path.join(DIST, 'data/lookup.json'), 'utf8'));
-  assert.equal(lookup.records.length, 94);
+  assert.equal(lookup.records.length, 175);
 });
 
 test('リポジトリの公開コンテンツに捏造の商品識別子や価格を置かない', () => {
