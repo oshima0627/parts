@@ -1,24 +1,25 @@
 # HANDOFF
 
-最終更新: **2026-12-21**（空気清浄機フィルターの初回データ81件と記事2本を追加。このファイルだけ読めば再開できる状態を保つ。**継ぎ足さず書き直す。履歴は git log。**）
+最終更新: **2026-12-21**（掃除機紙パックの初回データ89件と記事2本を追加。このファイルだけ読めば再開できる状態を保つ。**継ぎ足さず書き直す。履歴は git log。**）
 
 ---
 
 ## 1. いま何をしているのか
 
 家電・日用品の本体型番から適合消耗品を逆引きするサイト「**型番パーツ帳**」。
-公式一次情報で確認できた対応だけを載せる。検証済みカテゴリは **浄水器カートリッジ** と **空気清浄機フィルター**。
+公式一次情報で確認できた対応だけを載せる。検証済みカテゴリは **浄水器カートリッジ**、**空気清浄機フィルター**、**掃除機紙パック**。
 
 | | |
 |---|---|
 | 公開URL | **https://parts.nexeed-lab.com/** |
 | リポジトリ | `github.com/oshima0627/parts` |
 | ソース | `site/`（Workers Builds の Root directory は `/site`） |
-| 記事 | **4本**（`water-purifier-cartridge` 2本、`air-purifier-filter` 2本） |
-| 適合データ | **175件**（浄水器 94 / 空気清浄機 81。他2カテゴリは `records: []`） |
+| 記事 | **6本**（`water-purifier-cartridge` 2本、`air-purifier-filter` 2本、`vacuum-bag` 2本） |
+| 適合データ | **264件**（浄水器 94 / 空気清浄機 81 / 掃除機紙パック 89。電動歯ブラシ替えブラシは `records: []`） |
 | 浄水器の内訳 | 東レ トレビーノ 18 / 三菱ケミカル・クリンスイ 40 / パナソニック 36 |
 | 空気清浄機の内訳 | シャープ 33 / パナソニック 29 / ダイキン 19 |
-| 出典 | 浄水器は公式メーカーURL 38件。空気清浄機は公式 HTTP 200 のメーカーURL 14件。確認日はいずれも `2026-12-21` |
+| 掃除機紙パックの内訳 | パナソニック 37 / 日立 36 / 三菱電機 16 |
+| 出典 | 浄水器は公式メーカーURL 38件。空気清浄機は公式 HTTP 200 のメーカーURL 14件。掃除機紙パックは公式 HTTP 200 のメーカーURL 24件。確認日はいずれも `2026-12-21` |
 | 運営者 | 大島 直孝 / info@nexeed-lab.com |
 | アフィリエイト | ID未設定。`affiliateEnabled: false`。広告リンクも開示文言も出していない |
 | X | 未設定（`xHandle` は空） |
@@ -31,12 +32,23 @@
 - ダイキンの脱臭フィルターは公式一覧で任意交換。注記は「脱臭フィルターは交換不要ですが、必要に応じてご購入いただけます。」
 - シャープ KI-TD50 と FU-U40 は集じん・脱臭一体型フィルター。KC-500Y9 はフィルターワク 2801380018 とフィルターオサエ 2802140115 も公式ページに掲載
 
+掃除機紙パックで公式メモに残している注意:
+
+- パナソニックの消耗品ページ注記は「品番末尾に「-K」や「-W」がある場合は、色柄コードです。」
+- パナソニック MC-NX600KM は本体仕様ページの付属品「紙パックAMC-NU1（1枚）」が出典。AMC-NU1 の消耗品ページには対応本体一覧が無い
+- 日立 CVシリーズは取扱説明書に GP-2000FS / GP-130FS / GP-110F / GP-75F が並記。お買い上げ時のパックは本体ごとに異なる
+- 日立 PKVシリーズは GP-S120FS または GP-S120FSA。取扱説明書に「パックフィルターは純正品(PKV-型用)をご使用ください」
+- 三菱電機 Be-K は仕様ページ付属品が MP-9、別売部品の補充用紙パックが MP-9A / MP-7A / MP-3A / MP-2
+- 三菱電機 HC-JK2E は仕様ページ付属品が MP-STC1。確認メモに MP-STC1-5P（5枚入り）の案内がある
+
 記事:
 
 - `/water-purifier-cartridge/torayvino-cartridge-lookup/`
 - `/water-purifier-cartridge/cleansui-panasonic-cartridge-lookup/`
 - `/air-purifier-filter/sharp-filter-lookup/`
 - `/air-purifier-filter/panasonic-daikin-filter-lookup/`
+- `/vacuum-bag/panasonic-vacuum-bag-lookup/`
+- `/vacuum-bag/hitachi-mitsubishi-vacuum-bag-lookup/`
 
 検証済みデータと記事が揃ったカテゴリは index 対象。空のカテゴリは `noindex,follow` のまま、`sitemap.xml` に載せない。
 
@@ -46,13 +58,13 @@
 
 1. **PR をレビューして `main` へマージする**
 2. **本番を確認する**
-   - https://parts.nexeed-lab.com/air-purifier-filter/ に81件の逆引き表が出ること
-   - 上記の空気清浄機フィルター記事2本が開けること
+   - https://parts.nexeed-lab.com/vacuum-bag/ に89件の逆引き表が出ること
+   - 上記の掃除機紙パック記事2本が開けること
    - カテゴリページに `noindex` が無く、`sitemap.xml` にカテゴリと2記事が載ること
-   - 浄水器カートリッジ側（94件と記事2本）も引き続き開けること
+   - 浄水器カートリッジ（94件と記事2本）と空気清浄機フィルター（81件と記事2本）も引き続き開けること
 3. **そのあと、どちらかを進める**
    - `parts.nexeed-lab.com` 向けのアフィリエイトIDを申請する（発行されるまで `associateTag` / `rakutenAffiliateId` / `moshimoAId` は空、`affiliateEnabled` は false）
-   - 次カテゴリ（電動歯ブラシ替えブラシ、掃除機紙パック）のメーカー一次情報リサーチに進む
+   - 次カテゴリ（電動歯ブラシ替えブラシ）のメーカー一次情報リサーチに進む
 4. Cloudflare Workers Builds の Git 連携が未設定なら、リポジトリ `oshima0627/parts`、Root `/site`、Build `npm run build`、Deploy `npx wrangler deploy` を設定する
 5. Cloudflare Web Analytics のトークンが発行されたら `webAnalyticsToken` に入れる
 
@@ -74,6 +86,7 @@
 - 空カテゴリを sitemap に載せない。検証済みデータか記事が揃うまで noindex のまま
 - パナソニックの生産終了品カートリッジは `notes` の表記を消さず、`fit` は `conditional` のままにする
 - パナソニック F-VXS55 の集じんフィルター2品番と、ダイキン脱臭フィルターの任意交換注記は `notes` から消さない
+- 掃除機紙パックの色柄コード注記、MC-NX600KM の AMC-NU1、日立の並記パック、三菱電機の付属品と補充用紙パックの区別は `notes` から消さない
 - ワークツリーを始めたら `cd site && npm install`
 
 ```bash
@@ -90,3 +103,4 @@ cd site && npm install && npm test && npm run build
 | `site/content/data/schema.json` | データセットの JSON Schema |
 | `site/content/data/water-purifier-cartridge.json` | 浄水器カートリッジの適合94件 |
 | `site/content/data/air-purifier-filter.json` | 空気清浄機フィルターの適合81件 |
+| `site/content/data/vacuum-bag.json` | 掃除機紙パックの適合89件 |

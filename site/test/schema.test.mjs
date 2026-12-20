@@ -19,9 +19,8 @@ test('公開データセットはスキーマを通る', () => {
   const byCategory = Object.fromEntries(datasets.map((ds) => [ds.category, ds]));
   assert.equal(byCategory['water-purifier-cartridge'].records.length, 94);
   assert.equal(byCategory['air-purifier-filter'].records.length, 81);
-  for (const slug of ['toothbrush-head', 'vacuum-bag']) {
-    assert.equal(byCategory[slug].records.length, 0);
-  }
+  assert.equal(byCategory['vacuum-bag'].records.length, 89);
+  assert.equal(byCategory['toothbrush-head'].records.length, 0);
   const discontinued = byCategory['water-purifier-cartridge'].records.filter((rec) =>
     (rec.notes || '').includes('生産終了品'),
   );
