@@ -1,6 +1,1627 @@
 {
   "schemaVersion": 1,
   "category": "air-purifier-filter",
-  "updated": "2026-12-20",
-  "records": []
+  "updated": "2026-12-21",
+  "records": [
+    {
+      "id": "sharp-ki-tx100-fz-e100df",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-TX100"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-E100DF",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-TX100 で検索した結果ページ）に「脱臭フィルター」形名 FZ-E100DF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-TX100",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-ki-tx100-fz-e100hf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-TX100"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-E100HF",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-TX100 で検索した結果ページ）に「集じんフィルター」形名 FZ-E100HF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-TX100",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-ki-tx100-fz-l75mf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-TX100"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-L75MF",
+        "name": "加湿フィルター（2枚一組）"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-TX100 で検索した結果ページ）に「加湿フィルター（2枚一組）」形名 FZ-L75MF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-TX100",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-ki-tx75-fz-e75hf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-TX75"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-E75HF",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-TX75 で検索した結果ページ）に「集じんフィルター」形名 FZ-E75HF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-TX75",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-ki-tx75-fz-f70df",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-TX75"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-F70DF",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-TX75 で検索した結果ページ）に「脱臭フィルター」形名 FZ-F70DF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-TX75",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-ki-tx75-fz-l75mf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-TX75"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-L75MF",
+        "name": "加湿フィルター（2枚一組）"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-TX75 で検索した結果ページ）に「加湿フィルター（2枚一組）」形名 FZ-L75MF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-TX75",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-ki-rx100-fz-e100df",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-RX100"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-E100DF",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-RX100 で検索した結果ページ）に「脱臭フィルター」形名 FZ-E100DF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-RX100",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-ki-rx100-fz-e100hf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-RX100"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-E100HF",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-RX100 で検索した結果ページ）に「集じんフィルター」形名 FZ-E100HF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-RX100",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-ki-rx100-fz-l75mf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-RX100"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-L75MF",
+        "name": "加湿フィルター（2枚一組）"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-RX100 で検索した結果ページ）に「加湿フィルター（2枚一組）」形名 FZ-L75MF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-RX100",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-ki-75xe6-fz-e75hf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-75XE6"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-E75HF",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-75XE6 で検索した結果ページ）に「集じんフィルター」形名 FZ-E75HF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-75XE6",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-ki-75xe6-fz-f70df",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-75XE6"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-F70DF",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-75XE6 で検索した結果ページ）に「脱臭フィルター」形名 FZ-F70DF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-75XE6",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-ki-75xe6-fz-l75mf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-75XE6"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-L75MF",
+        "name": "加湿フィルター（2枚一組）"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-75XE6 で検索した結果ページ）に「加湿フィルター（2枚一組）」形名 FZ-L75MF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-75XE6",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-ki-ts50-fz-d50hf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-TS50"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-D50HF",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-TS50 で検索した結果ページ）に「集じんフィルター」形名 FZ-D50HF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-TS50",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-ki-ts50-fz-f50df",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-TS50"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-F50DF",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-TS50 で検索した結果ページ）に「脱臭フィルター」形名 FZ-F50DF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-TS50",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-ki-ts50-fz-l75mf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-TS50"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-L75MF",
+        "name": "加湿フィルター（2枚一組）"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-TS50 で検索した結果ページ）に「加湿フィルター（2枚一組）」形名 FZ-L75MF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-TS50",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-ki-50se6-fz-d50hf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-50SE6"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-D50HF",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-50SE6 で検索した結果ページ）に「集じんフィルター」形名 FZ-D50HF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-50SE6",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-ki-50se6-fz-f50df",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-50SE6"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-F50DF",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-50SE6 で検索した結果ページ）に「脱臭フィルター」形名 FZ-F50DF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-50SE6",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-ki-50se6-fz-l75mf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-50SE6"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-L75MF",
+        "name": "加湿フィルター（2枚一組）"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-50SE6 で検索した結果ページ）に「加湿フィルター（2枚一組）」形名 FZ-L75MF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-50SE6",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-ki-td50-fz-g40sf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-TD50"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-G40SF",
+        "name": "集じん・脱臭一体型フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-TD50 で検索した結果ページ）に「集じん・脱臭一体型フィルター」形名 FZ-G40SF として掲載。集じんと脱臭を1つにした一体型フィルター。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-TD50",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-ki-td50-fz-h40mf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KI-TD50"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-H40MF",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KI-TD50 で検索した結果ページ）に「加湿フィルター」形名 FZ-H40MF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KI-TD50",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-kc-t50-fz-d50hf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KC-T50"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-D50HF",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KC-T50 で検索した結果ページ）に「集じんフィルター」形名 FZ-D50HF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KC-T50",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-kc-t50-fz-f50df",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KC-T50"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-F50DF",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KC-T50 で検索した結果ページ）に「脱臭フィルター」形名 FZ-F50DF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KC-T50",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-kc-t50-fz-y80mf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KC-T50"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-Y80MF",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KC-T50 で検索した結果ページ）に「加湿フィルター」形名 FZ-Y80MF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KC-T50",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-kc-500y9-2801380018",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KC-500Y9"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "2801380018",
+        "name": "フィルターワク"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KC-500Y9 で検索した結果ページ）に「フィルターワク」形名 2801380018 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KC-500Y9",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-kc-500y9-2802140115",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KC-500Y9"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "2802140115",
+        "name": "フィルターオサエ"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KC-500Y9 で検索した結果ページ）に「フィルターオサエ」形名 2802140115 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KC-500Y9",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-kc-500y9-fz-d50hf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KC-500Y9"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-D50HF",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KC-500Y9 で検索した結果ページ）に「集じんフィルター」形名 FZ-D50HF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KC-500Y9",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-kc-500y9-fz-f50df",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KC-500Y9"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-F50DF",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KC-500Y9 で検索した結果ページ）に「脱臭フィルター」形名 FZ-F50DF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KC-500Y9",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-kc-500y9-fz-y80mf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "KC-500Y9"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-Y80MF",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 KC-500Y9 で検索した結果ページ）に「加湿フィルター」形名 FZ-Y80MF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=KC-500Y9",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-fu-s50-fz-gk50df",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "FU-S50"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-GK50DF",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 FU-S50 で検索した結果ページ）に「脱臭フィルター」形名 FZ-GK50DF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=FU-S50",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-fu-s50-fz-gk50hf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "FU-S50"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-GK50HF",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 FU-S50 で検索した結果ページ）に「集じんフィルター」形名 FZ-GK50HF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=FU-S50",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-fu-u40-fz-t40sf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "FU-U40"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-T40SF",
+        "name": "集じん・脱臭一体型フィルター（2個入）"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 FU-U40 で検索した結果ページ）に「集じん・脱臭一体型フィルター（2個入）」形名 FZ-T40SF として掲載。集じんと脱臭を1つにした一体型フィルター。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=FU-U40",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-fu-t51cx-fz-s51af",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "FU-T51CX"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-S51AF",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 FU-T51CX で検索した結果ページ）に「脱臭フィルター」形名 FZ-S51AF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=FU-T51CX",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "sharp-fu-t51cx-fz-s51hf",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "FU-T51CX"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-S51HF",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 FU-T51CX で検索した結果ページ）に「集じんフィルター」形名 FZ-S51HF として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/air_purifier/doc/option_result.html?productId=FU-T51CX",
+        "title": "別売オプション品詳細│空気清浄機 │サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "daikin-mck907a-kafp114a4",
+      "appliance": {
+        "maker": "ダイキン",
+        "model": "MCK907A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイキン",
+        "partNumber": "KAFP114A4",
+        "name": "交換用集塵フィルター（2枚入）"
+      },
+      "fit": "compatible",
+      "notes": "ダイキン公式「仕様一覧・比較」（空気清浄機 家電量販店取扱商品）の型番 MCK907A の列に「交換用集塵フィルター」として KAFP114A4（2枚入(交換・購入の目安 ※21 約10年間)）と記載。",
+      "source": {
+        "url": "https://www.ac.daikin.co.jp/cleanair/ichiran",
+        "title": "仕様一覧・比較 | 空気清浄機（家電量販店取扱商品） | ダイキン工業株式会社",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "daikin-mck707a-kafp102a4",
+      "appliance": {
+        "maker": "ダイキン",
+        "model": "MCK707A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイキン",
+        "partNumber": "KAFP102A4",
+        "name": "交換用集塵フィルター（1枚）"
+      },
+      "fit": "compatible",
+      "notes": "ダイキン公式「仕様一覧・比較」（空気清浄機 家電量販店取扱商品）の型番 MCK707A の列に「交換用集塵フィルター」として KAFP102A4（1枚(交換・購入の目安 ※21 約10年間)）と記載。",
+      "source": {
+        "url": "https://www.ac.daikin.co.jp/cleanair/ichiran",
+        "title": "仕様一覧・比較 | 空気清浄機（家電量販店取扱商品） | ダイキン工業株式会社",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "daikin-mck557a-kafp097a4",
+      "appliance": {
+        "maker": "ダイキン",
+        "model": "MCK557A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイキン",
+        "partNumber": "KAFP097A4",
+        "name": "交換用集塵フィルター（1枚）"
+      },
+      "fit": "compatible",
+      "notes": "ダイキン公式「仕様一覧・比較」（空気清浄機 家電量販店取扱商品）の型番 MCK557A の列に「交換用集塵フィルター」として KAFP097A4（1枚(交換・購入の目安 ※21 約10年間)）と記載。",
+      "source": {
+        "url": "https://www.ac.daikin.co.jp/cleanair/ichiran",
+        "title": "仕様一覧・比較 | 空気清浄機（家電量販店取扱商品） | ダイキン工業株式会社",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "daikin-mck505a-kafp080b4",
+      "appliance": {
+        "maker": "ダイキン",
+        "model": "MCK505A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイキン",
+        "partNumber": "KAFP080B4",
+        "name": "交換用集塵フィルター（1枚）"
+      },
+      "fit": "compatible",
+      "notes": "ダイキン公式「仕様一覧・比較」（空気清浄機 家電量販店取扱商品）の型番 MCK505A の列に「交換用集塵フィルター」として KAFP080B4（1枚(交換・購入の目安 ※21 約10年間)）と記載。",
+      "source": {
+        "url": "https://www.ac.daikin.co.jp/cleanair/ichiran",
+        "title": "仕様一覧・比較 | 空気清浄機（家電量販店取扱商品） | ダイキン工業株式会社",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "daikin-mc757a-kafp122a4",
+      "appliance": {
+        "maker": "ダイキン",
+        "model": "MC757A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイキン",
+        "partNumber": "KAFP122A4",
+        "name": "交換用集塵フィルター（1枚）"
+      },
+      "fit": "compatible",
+      "notes": "ダイキン公式「仕様一覧・比較」（空気清浄機 家電量販店取扱商品）の型番 MC757A の列に「交換用集塵フィルター」として KAFP122A4（1枚(交換・購入の目安 ※21 約10年間)）と記載。",
+      "source": {
+        "url": "https://www.ac.daikin.co.jp/cleanair/ichiran",
+        "title": "仕様一覧・比較 | 空気清浄機（家電量販店取扱商品） | ダイキン工業株式会社",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "daikin-mc557a-kafp097a4",
+      "appliance": {
+        "maker": "ダイキン",
+        "model": "MC557A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイキン",
+        "partNumber": "KAFP097A4",
+        "name": "交換用集塵フィルター（1枚）"
+      },
+      "fit": "compatible",
+      "notes": "ダイキン公式「仕様一覧・比較」（空気清浄機 家電量販店取扱商品）の型番 MC557A の列に「交換用集塵フィルター」として KAFP097A4（1枚(交換・購入の目安 ※21 約10年間)）と記載。",
+      "source": {
+        "url": "https://www.ac.daikin.co.jp/cleanair/ichiran",
+        "title": "仕様一覧・比較 | 空気清浄機（家電量販店取扱商品） | ダイキン工業株式会社",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "daikin-mcz706a-kafp092a4",
+      "appliance": {
+        "maker": "ダイキン",
+        "model": "MCZ706A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイキン",
+        "partNumber": "KAFP092A4",
+        "name": "交換用集塵フィルター（1枚）"
+      },
+      "fit": "compatible",
+      "notes": "ダイキン公式「仕様一覧・比較」（空気清浄機 家電量販店取扱商品）の型番 MCZ706A の列に「交換用集塵フィルター」として KAFP092A4（1枚(交換・購入の目安 ※21 約10年間)）と記載。",
+      "source": {
+        "url": "https://www.ac.daikin.co.jp/cleanair/ichiran",
+        "title": "仕様一覧・比較 | 空気清浄機（家電量販店取扱商品） | ダイキン工業株式会社",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "daikin-mck907a-knme114a4",
+      "appliance": {
+        "maker": "ダイキン",
+        "model": "MCK907A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイキン",
+        "partNumber": "KNME114A4",
+        "name": "加湿フィルター（1枚）"
+      },
+      "fit": "compatible",
+      "notes": "ダイキン公式「仕様一覧・比較」（空気清浄機 家電量販店取扱商品）の型番 MCK907A の列に「加湿フィルター」として KNME114A4（1枚(交換・購入の目安 約10年)）と記載。",
+      "source": {
+        "url": "https://www.ac.daikin.co.jp/cleanair/ichiran",
+        "title": "仕様一覧・比較 | 空気清浄機（家電量販店取扱商品） | ダイキン工業株式会社",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "daikin-mck707a-knme108a4",
+      "appliance": {
+        "maker": "ダイキン",
+        "model": "MCK707A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイキン",
+        "partNumber": "KNME108A4",
+        "name": "加湿フィルター（2枚入）"
+      },
+      "fit": "compatible",
+      "notes": "ダイキン公式「仕様一覧・比較」（空気清浄機 家電量販店取扱商品）の型番 MCK707A の列に「加湿フィルター」として KNME108A4（2枚入(交換・購入の目安 約10年)）と記載。",
+      "source": {
+        "url": "https://www.ac.daikin.co.jp/cleanair/ichiran",
+        "title": "仕様一覧・比較 | 空気清浄機（家電量販店取扱商品） | ダイキン工業株式会社",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "daikin-mck557a-knme109a4",
+      "appliance": {
+        "maker": "ダイキン",
+        "model": "MCK557A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイキン",
+        "partNumber": "KNME109A4",
+        "name": "加湿フィルター（2枚入）"
+      },
+      "fit": "compatible",
+      "notes": "ダイキン公式「仕様一覧・比較」（空気清浄機 家電量販店取扱商品）の型番 MCK557A の列に「加湿フィルター」として KNME109A4（2枚入(交換・購入の目安 約10年)）と記載。",
+      "source": {
+        "url": "https://www.ac.daikin.co.jp/cleanair/ichiran",
+        "title": "仕様一覧・比較 | 空気清浄機（家電量販店取扱商品） | ダイキン工業株式会社",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "daikin-mck505a-knme109a4",
+      "appliance": {
+        "maker": "ダイキン",
+        "model": "MCK505A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイキン",
+        "partNumber": "KNME109A4",
+        "name": "加湿フィルター（2枚入）"
+      },
+      "fit": "compatible",
+      "notes": "ダイキン公式「仕様一覧・比較」（空気清浄機 家電量販店取扱商品）の型番 MCK505A の列に「加湿フィルター」として KNME109A4（2枚入(交換・購入の目安 約10年)）と記載。",
+      "source": {
+        "url": "https://www.ac.daikin.co.jp/cleanair/ichiran",
+        "title": "仕様一覧・比較 | 空気清浄機（家電量販店取扱商品） | ダイキン工業株式会社",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "daikin-mcz706a-knme107a4",
+      "appliance": {
+        "maker": "ダイキン",
+        "model": "MCZ706A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイキン",
+        "partNumber": "KNME107A4",
+        "name": "加湿フィルター（1枚）"
+      },
+      "fit": "compatible",
+      "notes": "ダイキン公式「仕様一覧・比較」（空気清浄機 家電量販店取扱商品）の型番 MCZ706A の列に「加湿フィルター」として KNME107A4（1枚(交換・購入の目安 約10年)）と記載。",
+      "source": {
+        "url": "https://www.ac.daikin.co.jp/cleanair/ichiran",
+        "title": "仕様一覧・比較 | 空気清浄機（家電量販店取扱商品） | ダイキン工業株式会社",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "daikin-mck907a-kad114a4",
+      "appliance": {
+        "maker": "ダイキン",
+        "model": "MCK907A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイキン",
+        "partNumber": "KAD114A4",
+        "name": "脱臭フィルター（2枚入）"
+      },
+      "fit": "compatible",
+      "notes": "ダイキン公式「仕様一覧・比較」（空気清浄機 家電量販店取扱商品）の型番 MCK907A の列に「脱臭フィルター」として KAD114A4（2枚入(任意交換 ※22 )）と記載。同ページ注記に「脱臭フィルターは交換不要ですが、必要に応じてご購入いただけます。」と記載（任意交換）。",
+      "source": {
+        "url": "https://www.ac.daikin.co.jp/cleanair/ichiran",
+        "title": "仕様一覧・比較 | 空気清浄機（家電量販店取扱商品） | ダイキン工業株式会社",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "daikin-mck707a-kad108a4",
+      "appliance": {
+        "maker": "ダイキン",
+        "model": "MCK707A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイキン",
+        "partNumber": "KAD108A4",
+        "name": "脱臭フィルター（1枚）"
+      },
+      "fit": "compatible",
+      "notes": "ダイキン公式「仕様一覧・比較」（空気清浄機 家電量販店取扱商品）の型番 MCK707A の列に「脱臭フィルター」として KAD108A4（1枚(任意交換 ※22 )）と記載。同ページ注記に「脱臭フィルターは交換不要ですが、必要に応じてご購入いただけます。」と記載（任意交換）。",
+      "source": {
+        "url": "https://www.ac.daikin.co.jp/cleanair/ichiran",
+        "title": "仕様一覧・比較 | 空気清浄機（家電量販店取扱商品） | ダイキン工業株式会社",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "daikin-mck557a-kad109a4",
+      "appliance": {
+        "maker": "ダイキン",
+        "model": "MCK557A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイキン",
+        "partNumber": "KAD109A4",
+        "name": "脱臭フィルター（1枚）"
+      },
+      "fit": "compatible",
+      "notes": "ダイキン公式「仕様一覧・比較」（空気清浄機 家電量販店取扱商品）の型番 MCK557A の列に「脱臭フィルター」として KAD109A4（1枚(任意交換 ※22 )）と記載。同ページ注記に「脱臭フィルターは交換不要ですが、必要に応じてご購入いただけます。」と記載（任意交換）。",
+      "source": {
+        "url": "https://www.ac.daikin.co.jp/cleanair/ichiran",
+        "title": "仕様一覧・比較 | 空気清浄機（家電量販店取扱商品） | ダイキン工業株式会社",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "daikin-mck505a-kad109a4",
+      "appliance": {
+        "maker": "ダイキン",
+        "model": "MCK505A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイキン",
+        "partNumber": "KAD109A4",
+        "name": "脱臭フィルター（1枚）"
+      },
+      "fit": "compatible",
+      "notes": "ダイキン公式「仕様一覧・比較」（空気清浄機 家電量販店取扱商品）の型番 MCK505A の列に「脱臭フィルター」として KAD109A4（1枚(任意交換 ※22 )）と記載。同ページ注記に「脱臭フィルターは交換不要ですが、必要に応じてご購入いただけます。」と記載（任意交換）。",
+      "source": {
+        "url": "https://www.ac.daikin.co.jp/cleanair/ichiran",
+        "title": "仕様一覧・比較 | 空気清浄機（家電量販店取扱商品） | ダイキン工業株式会社",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "daikin-mc757a-kad122a4",
+      "appliance": {
+        "maker": "ダイキン",
+        "model": "MC757A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイキン",
+        "partNumber": "KAD122A4",
+        "name": "脱臭フィルター（1枚）"
+      },
+      "fit": "compatible",
+      "notes": "ダイキン公式「仕様一覧・比較」（空気清浄機 家電量販店取扱商品）の型番 MC757A の列に「脱臭フィルター」として KAD122A4（1枚(任意交換 ※22 )）と記載。同ページ注記に「脱臭フィルターは交換不要ですが、必要に応じてご購入いただけます。」と記載（任意交換）。",
+      "source": {
+        "url": "https://www.ac.daikin.co.jp/cleanair/ichiran",
+        "title": "仕様一覧・比較 | 空気清浄機（家電量販店取扱商品） | ダイキン工業株式会社",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "daikin-mc557a-kad109a4",
+      "appliance": {
+        "maker": "ダイキン",
+        "model": "MC557A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイキン",
+        "partNumber": "KAD109A4",
+        "name": "脱臭フィルター（1枚）"
+      },
+      "fit": "compatible",
+      "notes": "ダイキン公式「仕様一覧・比較」（空気清浄機 家電量販店取扱商品）の型番 MC557A の列に「脱臭フィルター」として KAD109A4（1枚(任意交換 ※22 )）と記載。同ページ注記に「脱臭フィルターは交換不要ですが、必要に応じてご購入いただけます。」と記載（任意交換）。",
+      "source": {
+        "url": "https://www.ac.daikin.co.jp/cleanair/ichiran",
+        "title": "仕様一覧・比較 | 空気清浄機（家電量販店取扱商品） | ダイキン工業株式会社",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "daikin-mcz706a-kad107a4",
+      "appliance": {
+        "maker": "ダイキン",
+        "model": "MCZ706A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイキン",
+        "partNumber": "KAD107A4",
+        "name": "脱臭フィルター（1枚）"
+      },
+      "fit": "compatible",
+      "notes": "ダイキン公式「仕様一覧・比較」（空気清浄機 家電量販店取扱商品）の型番 MCZ706A の列に「脱臭フィルター」として KAD107A4（1枚(任意交換 ※22 )）と記載。同ページ注記に「脱臭フィルターは交換不要ですが、必要に応じてご購入いただけます。」と記載（任意交換）。",
+      "source": {
+        "url": "https://www.ac.daikin.co.jp/cleanair/ichiran",
+        "title": "仕様一覧・比較 | 空気清浄機（家電量販店取扱商品） | ダイキン工業株式会社",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxw90-f-zxtp90",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXW90"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXTP90",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-VXW90 が記載された行の「集じんフィルター」品番 F-ZXTP90。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxw90-f-zxld90",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXW90"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXLD90",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-VXW90 が記載された行の「脱臭フィルター」品番 F-ZXLD90。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxw90-f-zxjv90",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXW90"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXJV90",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」2ページ目「加湿空気清浄機 交換用加湿フィルター」の表で、適用機種の欄に F-VXW90 が記載された行の「加湿フィルター」品番 F-ZXJV90。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxv70-f-zxtp90",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXV70"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXTP90",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-VXV70 が記載された行の「集じんフィルター」品番 F-ZXTP90。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxv70-f-zxld90",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXV70"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXLD90",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-VXV70 が記載された行の「脱臭フィルター」品番 F-ZXLD90。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxv70-f-zxjv90",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXV70"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXJV90",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」2ページ目「加湿空気清浄機 交換用加湿フィルター」の表で、適用機種の欄に F-VXV70 が記載された行の「加湿フィルター」品番 F-ZXJV90。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxs90-f-zxlp90",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXS90"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXLP90",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-VXS90 が記載された行の「集じんフィルター」品番 F-ZXLP90。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxs90-f-zxld90",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXS90"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXLD90",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-VXS90 が記載された行の「脱臭フィルター」品番 F-ZXLD90。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxs90-f-zxjv90",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXS90"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXJV90",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」2ページ目「加湿空気清浄機 交換用加湿フィルター」の表で、適用機種の欄に F-VXS90 が記載された行の「加湿フィルター」品番 F-ZXJV90。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxk90-f-zxjp90",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXK90"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXJP90",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-VXK90 が記載された行の「集じんフィルター」品番 F-ZXJP90。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxk90-f-zxfd70",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXK90"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXFD70",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-VXK90 が記載された行の「脱臭フィルター」品番 F-ZXFD70。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxk90-f-zxjv90",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXK90"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXJV90",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」2ページ目「加湿空気清浄機 交換用加湿フィルター」の表で、適用機種の欄に F-VXK90 が記載された行の「加湿フィルター」品番 F-ZXJV90。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxw55-f-zxvp55",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXW55"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXVP55",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-VXW55 が記載された行の「集じんフィルター」品番 F-ZXVP55。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxw55-f-zxfd45",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXW55"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXFD45",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-VXW55 が記載された行の「脱臭フィルター」品番 F-ZXFD45。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxw55-f-zgv08",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXW55"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZGV08",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」2ページ目「加湿空気清浄機 交換用加湿フィルター」の表で、適用機種の欄に F-VXW55 が記載された行の「加湿フィルター」品番 F-ZGV08。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxs55-f-zxvp55",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXS55"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXVP55",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-VXS55 が記載された行の「集じんフィルター」品番 F-ZXVP55。同表では F-VXS55 を含む適用機種の行が2つあり、集じんフィルターとして F-ZXVP55 と F-ZXJP50 がそれぞれ記載されている。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxs55-f-zxjp50",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXS55"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXJP50",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-VXS55 が記載された行の「集じんフィルター」品番 F-ZXJP50。同表では F-VXS55 を含む適用機種の行が2つあり、集じんフィルターとして F-ZXVP55 と F-ZXJP50 がそれぞれ記載されている。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxs55-f-zxfd45",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXS55"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXFD45",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-VXS55 が記載された行の「脱臭フィルター」品番 F-ZXFD45。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxs55-f-zgv08",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXS55"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZGV08",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」2ページ目「加湿空気清浄機 交換用加湿フィルター」の表で、適用機種の欄に F-VXS55 が記載された行の「加湿フィルター」品番 F-ZGV08。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxh70-f-zxgp80",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXH70"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXGP80",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-VXH70 が記載された行の「集じんフィルター」品番 F-ZXGP80。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxh70-f-zxfd70",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXH70"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXFD70",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-VXH70 が記載された行の「脱臭フィルター」品番 F-ZXFD70。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxh70-f-zgv08",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXH70"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZGV08",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」2ページ目「加湿空気清浄機 交換用加湿フィルター」の表で、適用機種の欄に F-VXH70 が記載された行の「加湿フィルター」品番 F-ZGV08。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-pxy60-f-zxup60",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-PXY60"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXUP60",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-PXY60 が記載された行の「集じんフィルター」品番 F-ZXUP60。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-pxy60-f-zxud60",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-PXY60"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXUD60",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-PXY60 が記載された行の「脱臭フィルター」品番 F-ZXUD60。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-pxs55-f-zxgp50",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-PXS55"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXGP50",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-PXS55 が記載された行の「集じんフィルター」品番 F-ZXGP50。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-pxs55-f-zxfd45",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-PXS55"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXFD45",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-PXS55 が記載された行の「脱臭フィルター」品番 F-ZXFD45。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxf70-f-zxfp70",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXF70"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXFP70",
+        "name": "集じんフィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-VXF70 が記載された行の「集じんフィルター」品番 F-ZXFP70。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxf70-f-zxfd70",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXF70"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "F-ZXFD70",
+        "name": "脱臭フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」1ページ目「集じん・脱臭フィルター」の表で、適用機種の欄に F-VXF70 が記載された行の「脱臭フィルター」品番 F-ZXFD70。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-f-vxf70-fe-zev06",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "F-VXF70"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZEV06",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式PDF「空気清浄機 交換フィルター」2ページ目「加湿空気清浄機 交換用加湿フィルター」の表で、適用機種の欄に F-VXF70 が記載された行の「加湿フィルター」品番 FE-ZEV06。",
+      "source": {
+        "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/airrich/contents/pdf/option.pdf",
+        "title": "空気清浄機 交換フィルター（パナソニック）",
+        "verifiedOn": "2026-12-21"
+      }
+    }
+  ]
 }
