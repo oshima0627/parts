@@ -528,7 +528,7 @@ for (const c of site.categories) {
   const catTrail = [{ path: '/', label: 'ホーム' }, { label: c.name }];
   const lead = readCategoryLead(c.slug);
   const state = categoryIndexState(c, articles, allRecords);
-  const noindex = !state.hasVerified || state.thin || indexableCategories.length < 2;
+  const noindex = !state.hasVerified || state.thin;
 
   writeFile(
     `${c.slug}/index.html`,
@@ -660,7 +660,7 @@ const urls = [
   ...indexableCategories
     .filter((c) => {
       const state = categoryIndexState(c, articles, allRecords);
-      return state.hasVerified && !state.thin && indexableCategories.length >= 2;
+      return state.hasVerified && !state.thin;
     })
     .map((c) => ({
       loc: `${ORIGIN}/${c.slug}/`,

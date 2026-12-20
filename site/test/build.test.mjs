@@ -40,13 +40,22 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
   assert.match(sitemap, /https:\/\/parts\.nexeed-lab\.com\//);
   assert.doesNotMatch(sitemap, /air-purifier-filter/);
   assert.doesNotMatch(sitemap, /vacuum-bag/);
+  assert.match(sitemap, /water-purifier-cartridge\//);
+  assert.match(sitemap, /water-purifier-cartridge\/torayvino-cartridge-lookup\//);
+  assert.match(sitemap, /water-purifier-cartridge\/cleansui-panasonic-cartridge-lookup\//);
 
   const cat = fs.readFileSync(path.join(DIST, 'air-purifier-filter/index.html'), 'utf8');
   assert.match(cat, /noindex,follow/);
   assert.match(cat, /まだ掲載していません/);
 
+  const water = fs.readFileSync(path.join(DIST, 'water-purifier-cartridge/index.html'), 'utf8');
+  assert.doesNotMatch(water, /noindex/);
+  assert.match(water, /data-lookup-count>94</);
+  assert.match(water, /MK206SMX/);
+  assert.match(water, /TK-CJ24C1/);
+
   const lookup = JSON.parse(fs.readFileSync(path.join(DIST, 'data/lookup.json'), 'utf8'));
-  assert.deepEqual(lookup.records, []);
+  assert.equal(lookup.records.length, 94);
 });
 
 test('リポジトリの公開コンテンツに捏造の商品識別子や価格を置かない', () => {
