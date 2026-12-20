@@ -1,25 +1,26 @@
 # HANDOFF
 
-最終更新: **2026-12-21**（掃除機紙パックの初回データ89件と記事2本を追加。このファイルだけ読めば再開できる状態を保つ。**継ぎ足さず書き直す。履歴は git log。**）
+最終更新: **2026-12-21**（電動歯ブラシ替えブラシの初回データ85件と記事2本を追加。このファイルだけ読めば再開できる状態を保つ。**継ぎ足さず書き直す。履歴は git log。**）
 
 ---
 
 ## 1. いま何をしているのか
 
 家電・日用品の本体型番から適合消耗品を逆引きするサイト「**型番パーツ帳**」。
-公式一次情報で確認できた対応だけを載せる。検証済みカテゴリは **浄水器カートリッジ**、**空気清浄機フィルター**、**掃除機紙パック**。
+公式一次情報で確認できた対応だけを載せる。検証済みカテゴリは **浄水器カートリッジ**、**空気清浄機フィルター**、**掃除機紙パック**、**電動歯ブラシ替えブラシ**。4カテゴリともデータと記事が揃い、index 対象。
 
 | | |
 |---|---|
 | 公開URL | **https://parts.nexeed-lab.com/** |
 | リポジトリ | `github.com/oshima0627/parts` |
 | ソース | `site/`（Workers Builds の Root directory は `/site`） |
-| 記事 | **6本**（`water-purifier-cartridge` 2本、`air-purifier-filter` 2本、`vacuum-bag` 2本） |
-| 適合データ | **264件**（浄水器 94 / 空気清浄機 81 / 掃除機紙パック 89。電動歯ブラシ替えブラシは `records: []`） |
+| 記事 | **8本**（各カテゴリ2本） |
+| 適合データ | **349件**（浄水器 94 / 空気清浄機 81 / 掃除機紙パック 89 / 電動歯ブラシ替えブラシ 85） |
 | 浄水器の内訳 | 東レ トレビーノ 18 / 三菱ケミカル・クリンスイ 40 / パナソニック 36 |
 | 空気清浄機の内訳 | シャープ 33 / パナソニック 29 / ダイキン 19 |
 | 掃除機紙パックの内訳 | パナソニック 37 / 日立 36 / 三菱電機 16 |
-| 出典 | 浄水器は公式メーカーURL 38件。空気清浄機は公式 HTTP 200 のメーカーURL 14件。掃除機紙パックは公式 HTTP 200 のメーカーURL 24件。確認日はいずれも `2026-12-21` |
+| 電動歯ブラシ替えブラシの内訳 | パナソニック 85（本体15型番、公式消耗品ページ15件） |
+| 出典 | 浄水器は公式メーカーURL 38件。空気清浄機は公式 HTTP 200 のメーカーURL 14件。掃除機紙パックは公式 HTTP 200 のメーカーURL 24件。電動歯ブラシ替えブラシは公式 HTTP 200 のメーカーURL 15件。確認日はいずれも `2026-12-21` |
 | 運営者 | 大島 直孝 / info@nexeed-lab.com |
 | アフィリエイト | ID未設定。`affiliateEnabled: false`。広告リンクも開示文言も出していない |
 | X | 未設定（`xHandle` は空） |
@@ -41,6 +42,14 @@
 - 三菱電機 Be-K は仕様ページ付属品が MP-9、別売部品の補充用紙パックが MP-9A / MP-7A / MP-3A / MP-2
 - 三菱電機 HC-JK2E は仕様ページ付属品が MP-STC1。確認メモに MP-STC1-5P（5枚入り）の案内がある
 
+電動歯ブラシ替えブラシで公式メモに残している注意:
+
+- パナソニックの消耗品ページ注記は「品番末尾に「-K」や「-W」がある場合は、色柄コードです。」
+- EW0830 の行は EW-DT88 / EW-DP58 / EW-DP38 だけ
+- EW0941 の行は EW-DK31 / EW-DT72 / EW-DL58 だけ
+- EW0967 の行は EW-DS29 だけ
+- ブラウン オーラルB とフィリップス ソニッケアーは、本体型番と部品番号を1対1で示す公式一次情報の表だけを載せる方針のため未掲載
+
 記事:
 
 - `/water-purifier-cartridge/torayvino-cartridge-lookup/`
@@ -49,8 +58,10 @@
 - `/air-purifier-filter/panasonic-daikin-filter-lookup/`
 - `/vacuum-bag/panasonic-vacuum-bag-lookup/`
 - `/vacuum-bag/hitachi-mitsubishi-vacuum-bag-lookup/`
+- `/toothbrush-head/doltz-brush-head-lookup/`
+- `/toothbrush-head/pocket-slim-doltz-brush-lookup/`
 
-検証済みデータと記事が揃ったカテゴリは index 対象。空のカテゴリは `noindex,follow` のまま、`sitemap.xml` に載せない。
+検証済みデータと記事が揃ったカテゴリは index 対象。4カテゴリとも `noindex` を外し、`sitemap.xml` に載せる。
 
 この変更は作業ブランチの PR にある。`main` へマージされるまで本番には出ない。
 
@@ -58,13 +69,13 @@
 
 1. **PR をレビューして `main` へマージする**
 2. **本番を確認する**
-   - https://parts.nexeed-lab.com/vacuum-bag/ に89件の逆引き表が出ること
-   - 上記の掃除機紙パック記事2本が開けること
+   - https://parts.nexeed-lab.com/toothbrush-head/ に85件の逆引き表が出ること
+   - 上記の電動歯ブラシ替えブラシ記事2本が開けること
    - カテゴリページに `noindex` が無く、`sitemap.xml` にカテゴリと2記事が載ること
-   - 浄水器カートリッジ（94件と記事2本）と空気清浄機フィルター（81件と記事2本）も引き続き開けること
+   - 浄水器カートリッジ（94件と記事2本）、空気清浄機フィルター（81件と記事2本）、掃除機紙パック（89件と記事2本）も引き続き開けること
 3. **そのあと、どちらかを進める**
    - `parts.nexeed-lab.com` 向けのアフィリエイトIDを申請する（発行されるまで `associateTag` / `rakutenAffiliateId` / `moshimoAId` は空、`affiliateEnabled` は false）
-   - 次カテゴリ（電動歯ブラシ替えブラシ）のメーカー一次情報リサーチに進む
+   - 電動歯ブラシ替えブラシで未掲載のメーカー（ブラウン オーラルB、フィリップス ソニッケアー）について、本体型番と部品番号を1対1で示す公式一次情報があるかを調べる
 4. Cloudflare Workers Builds の Git 連携が未設定なら、リポジトリ `oshima0627/parts`、Root `/site`、Build `npm run build`、Deploy `npx wrangler deploy` を設定する
 5. Cloudflare Web Analytics のトークンが発行されたら `webAnalyticsToken` に入れる
 
@@ -75,7 +86,7 @@
 | 1 | Amazonアソシエイト開始後に Amazonbot を robots.txt で許可するか |
 | 2 | X アカウントを開設するか（開設するまで `xHandle` は空） |
 | 3 | 次に調査するメーカーとカテゴリ |
-| 4 | アフィリエイトID申請と次カテゴリ展開のどちらを先にするか |
+| 4 | アフィリエイトID申請と、未掲載メーカーの一次情報調査のどちらを先にするか |
 
 ## 4. 踏みやすい罠
 
@@ -87,6 +98,7 @@
 - パナソニックの生産終了品カートリッジは `notes` の表記を消さず、`fit` は `conditional` のままにする
 - パナソニック F-VXS55 の集じんフィルター2品番と、ダイキン脱臭フィルターの任意交換注記は `notes` から消さない
 - 掃除機紙パックの色柄コード注記、MC-NX600KM の AMC-NU1、日立の並記パック、三菱電機の付属品と補充用紙パックの区別は `notes` から消さない
+- 電動歯ブラシ替えブラシの色柄コード注記、EW0830 / EW0941 / EW0967 の対象本体の限定は `notes` と記事から消さない
 - ワークツリーを始めたら `cd site && npm install`
 
 ```bash
@@ -104,3 +116,4 @@ cd site && npm install && npm test && npm run build
 | `site/content/data/water-purifier-cartridge.json` | 浄水器カートリッジの適合94件 |
 | `site/content/data/air-purifier-filter.json` | 空気清浄機フィルターの適合81件 |
 | `site/content/data/vacuum-bag.json` | 掃除機紙パックの適合89件 |
+| `site/content/data/toothbrush-head.json` | 電動歯ブラシ替えブラシの適合85件 |

@@ -1,6 +1,1707 @@
 {
   "schemaVersion": 1,
   "category": "toothbrush-head",
-  "updated": "2026-12-20",
-  "records": []
+  "updated": "2026-12-21",
+  "records": [
+    {
+      "id": "panasonic-ew-dt88-ew0800",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT88"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0800",
+        "name": "極細毛ブラシ（コンパクト）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0800 極細毛ブラシ（コンパクト）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT88 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0800.html",
+        "title": "EW0800 概要 - 極細毛ブラシ（コンパクト）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dt88-ew0801",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT88"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0801",
+        "name": "極細毛ブラシ（ラージ）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0801 極細毛ブラシ（ラージ）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT88 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0801.html",
+        "title": "EW0801 概要 - 極細毛ブラシ（ラージ）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dt88-ew0810",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT88"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0810",
+        "name": "トータルケアブラシ（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0810 トータルケアブラシ（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT88 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0810.html",
+        "title": "EW0810 概要 - トータルケアブラシ（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dt88-ew0820",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT88"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0820",
+        "name": "クリーン＆ホワイトブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0820 クリーン＆ホワイトブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT88 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0820.html",
+        "title": "EW0820 概要 - クリーン＆ホワイトブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dt88-ew0830",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT88"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0830",
+        "name": "歯間フィットブラシ（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0830 歯間フィットブラシ（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT88 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0830.html",
+        "title": "EW0830 概要 - 歯間フィットブラシ（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dt88-ew0840",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT88"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0840",
+        "name": "こども用薄ヘッドブラシ"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0840 こども用薄ヘッドブラシ）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT88 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0840.html",
+        "title": "EW0840 概要 - こども用薄ヘッドブラシ | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dt88-ew0860",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT88"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0860",
+        "name": "ポイント磨きブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0860 ポイント磨きブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT88 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0860.html",
+        "title": "EW0860 概要 - ポイント磨きブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp58-ew0800",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP58"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0800",
+        "name": "極細毛ブラシ（コンパクト）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0800 極細毛ブラシ（コンパクト）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP58 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0800.html",
+        "title": "EW0800 概要 - 極細毛ブラシ（コンパクト）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp58-ew0801",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP58"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0801",
+        "name": "極細毛ブラシ（ラージ）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0801 極細毛ブラシ（ラージ）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP58 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0801.html",
+        "title": "EW0801 概要 - 極細毛ブラシ（ラージ）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp58-ew0810",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP58"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0810",
+        "name": "トータルケアブラシ（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0810 トータルケアブラシ（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP58 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0810.html",
+        "title": "EW0810 概要 - トータルケアブラシ（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp58-ew0820",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP58"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0820",
+        "name": "クリーン＆ホワイトブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0820 クリーン＆ホワイトブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP58 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0820.html",
+        "title": "EW0820 概要 - クリーン＆ホワイトブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp58-ew0830",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP58"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0830",
+        "name": "歯間フィットブラシ（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0830 歯間フィットブラシ（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP58 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0830.html",
+        "title": "EW0830 概要 - 歯間フィットブラシ（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp58-ew0840",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP58"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0840",
+        "name": "こども用薄ヘッドブラシ"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0840 こども用薄ヘッドブラシ）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP58 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0840.html",
+        "title": "EW0840 概要 - こども用薄ヘッドブラシ | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp58-ew0860",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP58"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0860",
+        "name": "ポイント磨きブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0860 ポイント磨きブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP58 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0860.html",
+        "title": "EW0860 概要 - ポイント磨きブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp38-ew0800",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP38"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0800",
+        "name": "極細毛ブラシ（コンパクト）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0800 極細毛ブラシ（コンパクト）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP38 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0800.html",
+        "title": "EW0800 概要 - 極細毛ブラシ（コンパクト）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp38-ew0801",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP38"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0801",
+        "name": "極細毛ブラシ（ラージ）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0801 極細毛ブラシ（ラージ）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP38 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0801.html",
+        "title": "EW0801 概要 - 極細毛ブラシ（ラージ）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp38-ew0810",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP38"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0810",
+        "name": "トータルケアブラシ（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0810 トータルケアブラシ（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP38 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0810.html",
+        "title": "EW0810 概要 - トータルケアブラシ（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp38-ew0820",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP38"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0820",
+        "name": "クリーン＆ホワイトブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0820 クリーン＆ホワイトブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP38 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0820.html",
+        "title": "EW0820 概要 - クリーン＆ホワイトブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp38-ew0830",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP38"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0830",
+        "name": "歯間フィットブラシ（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0830 歯間フィットブラシ（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP38 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0830.html",
+        "title": "EW0830 概要 - 歯間フィットブラシ（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp38-ew0840",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP38"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0840",
+        "name": "こども用薄ヘッドブラシ"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0840 こども用薄ヘッドブラシ）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP38 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0840.html",
+        "title": "EW0840 概要 - こども用薄ヘッドブラシ | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp38-ew0860",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP38"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0860",
+        "name": "ポイント磨きブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0860 ポイント磨きブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP38 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0860.html",
+        "title": "EW0860 概要 - ポイント磨きブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-da49-ew0800",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DA49"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0800",
+        "name": "極細毛ブラシ（コンパクト）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0800 極細毛ブラシ（コンパクト）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DA49 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0800.html",
+        "title": "EW0800 概要 - 極細毛ブラシ（コンパクト）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-da49-ew0801",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DA49"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0801",
+        "name": "極細毛ブラシ（ラージ）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0801 極細毛ブラシ（ラージ）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DA49 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0801.html",
+        "title": "EW0801 概要 - 極細毛ブラシ（ラージ）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-da49-ew0810",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DA49"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0810",
+        "name": "トータルケアブラシ（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0810 トータルケアブラシ（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DA49 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0810.html",
+        "title": "EW0810 概要 - トータルケアブラシ（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-da49-ew0820",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DA49"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0820",
+        "name": "クリーン＆ホワイトブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0820 クリーン＆ホワイトブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DA49 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0820.html",
+        "title": "EW0820 概要 - クリーン＆ホワイトブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-da49-ew0840",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DA49"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0840",
+        "name": "こども用薄ヘッドブラシ"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0840 こども用薄ヘッドブラシ）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DA49 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0840.html",
+        "title": "EW0840 概要 - こども用薄ヘッドブラシ | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-da49-ew0860",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DA49"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0860",
+        "name": "ポイント磨きブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0860 ポイント磨きブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DA49 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0860.html",
+        "title": "EW0860 概要 - ポイント磨きブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-da19-ew0800",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DA19"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0800",
+        "name": "極細毛ブラシ（コンパクト）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0800 極細毛ブラシ（コンパクト）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DA19 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0800.html",
+        "title": "EW0800 概要 - 極細毛ブラシ（コンパクト）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-da19-ew0801",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DA19"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0801",
+        "name": "極細毛ブラシ（ラージ）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0801 極細毛ブラシ（ラージ）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DA19 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0801.html",
+        "title": "EW0801 概要 - 極細毛ブラシ（ラージ）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-da19-ew0810",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DA19"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0810",
+        "name": "トータルケアブラシ（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0810 トータルケアブラシ（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DA19 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0810.html",
+        "title": "EW0810 概要 - トータルケアブラシ（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-da19-ew0820",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DA19"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0820",
+        "name": "クリーン＆ホワイトブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0820 クリーン＆ホワイトブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DA19 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0820.html",
+        "title": "EW0820 概要 - クリーン＆ホワイトブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-da19-ew0840",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DA19"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0840",
+        "name": "こども用薄ヘッドブラシ"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0840 こども用薄ヘッドブラシ）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DA19 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0840.html",
+        "title": "EW0840 概要 - こども用薄ヘッドブラシ | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-da19-ew0860",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DA19"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0860",
+        "name": "ポイント磨きブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0860 ポイント磨きブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DA19 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0860.html",
+        "title": "EW0860 概要 - ポイント磨きブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dk31-ew0800",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DK31"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0800",
+        "name": "極細毛ブラシ（コンパクト）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0800 極細毛ブラシ（コンパクト）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DK31 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0800.html",
+        "title": "EW0800 概要 - 極細毛ブラシ（コンパクト）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dk31-ew0801",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DK31"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0801",
+        "name": "極細毛ブラシ（ラージ）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0801 極細毛ブラシ（ラージ）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DK31 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0801.html",
+        "title": "EW0801 概要 - 極細毛ブラシ（ラージ）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dk31-ew0810",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DK31"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0810",
+        "name": "トータルケアブラシ（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0810 トータルケアブラシ（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DK31 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0810.html",
+        "title": "EW0810 概要 - トータルケアブラシ（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dk31-ew0820",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DK31"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0820",
+        "name": "クリーン＆ホワイトブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0820 クリーン＆ホワイトブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DK31 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0820.html",
+        "title": "EW0820 概要 - クリーン＆ホワイトブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dk31-ew0840",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DK31"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0840",
+        "name": "こども用薄ヘッドブラシ"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0840 こども用薄ヘッドブラシ）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DK31 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0840.html",
+        "title": "EW0840 概要 - こども用薄ヘッドブラシ | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dk31-ew0860",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DK31"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0860",
+        "name": "ポイント磨きブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0860 ポイント磨きブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DK31 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0860.html",
+        "title": "EW0860 概要 - ポイント磨きブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dk31-ew0941",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DK31"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0941",
+        "name": "音波振動ハブラシ用 舌クリーニングブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0941 音波振動ハブラシ用 舌クリーニングブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DK31 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0941.html",
+        "title": "EW0941 概要 - 音波振動ハブラシ用 舌クリーニングブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dt73-ew0800",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT73"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0800",
+        "name": "極細毛ブラシ（コンパクト）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0800 極細毛ブラシ（コンパクト）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT73 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0800.html",
+        "title": "EW0800 概要 - 極細毛ブラシ（コンパクト）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dt73-ew0801",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT73"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0801",
+        "name": "極細毛ブラシ（ラージ）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0801 極細毛ブラシ（ラージ）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT73 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0801.html",
+        "title": "EW0801 概要 - 極細毛ブラシ（ラージ）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dt73-ew0810",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT73"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0810",
+        "name": "トータルケアブラシ（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0810 トータルケアブラシ（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT73 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0810.html",
+        "title": "EW0810 概要 - トータルケアブラシ（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dt73-ew0820",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT73"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0820",
+        "name": "クリーン＆ホワイトブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0820 クリーン＆ホワイトブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT73 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0820.html",
+        "title": "EW0820 概要 - クリーン＆ホワイトブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dt73-ew0840",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT73"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0840",
+        "name": "こども用薄ヘッドブラシ"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0840 こども用薄ヘッドブラシ）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT73 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0840.html",
+        "title": "EW0840 概要 - こども用薄ヘッドブラシ | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dt73-ew0860",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT73"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0860",
+        "name": "ポイント磨きブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0860 ポイント磨きブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT73 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0860.html",
+        "title": "EW0860 概要 - ポイント磨きブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dt72-ew0800",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT72"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0800",
+        "name": "極細毛ブラシ（コンパクト）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0800 極細毛ブラシ（コンパクト）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT72 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0800.html",
+        "title": "EW0800 概要 - 極細毛ブラシ（コンパクト）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dt72-ew0801",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT72"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0801",
+        "name": "極細毛ブラシ（ラージ）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0801 極細毛ブラシ（ラージ）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT72 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0801.html",
+        "title": "EW0801 概要 - 極細毛ブラシ（ラージ）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dt72-ew0810",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT72"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0810",
+        "name": "トータルケアブラシ（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0810 トータルケアブラシ（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT72 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0810.html",
+        "title": "EW0810 概要 - トータルケアブラシ（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dt72-ew0820",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT72"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0820",
+        "name": "クリーン＆ホワイトブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0820 クリーン＆ホワイトブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT72 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0820.html",
+        "title": "EW0820 概要 - クリーン＆ホワイトブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dt72-ew0840",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT72"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0840",
+        "name": "こども用薄ヘッドブラシ"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0840 こども用薄ヘッドブラシ）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT72 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0840.html",
+        "title": "EW0840 概要 - こども用薄ヘッドブラシ | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dt72-ew0860",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT72"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0860",
+        "name": "ポイント磨きブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0860 ポイント磨きブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT72 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0860.html",
+        "title": "EW0860 概要 - ポイント磨きブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dt72-ew0941",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DT72"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0941",
+        "name": "音波振動ハブラシ用 舌クリーニングブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0941 音波振動ハブラシ用 舌クリーニングブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DT72 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0941.html",
+        "title": "EW0941 概要 - 音波振動ハブラシ用 舌クリーニングブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp57-ew0800",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP57"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0800",
+        "name": "極細毛ブラシ（コンパクト）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0800 極細毛ブラシ（コンパクト）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP57 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0800.html",
+        "title": "EW0800 概要 - 極細毛ブラシ（コンパクト）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp57-ew0801",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP57"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0801",
+        "name": "極細毛ブラシ（ラージ）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0801 極細毛ブラシ（ラージ）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP57 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0801.html",
+        "title": "EW0801 概要 - 極細毛ブラシ（ラージ）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp57-ew0810",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP57"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0810",
+        "name": "トータルケアブラシ（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0810 トータルケアブラシ（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP57 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0810.html",
+        "title": "EW0810 概要 - トータルケアブラシ（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp57-ew0820",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP57"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0820",
+        "name": "クリーン＆ホワイトブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0820 クリーン＆ホワイトブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP57 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0820.html",
+        "title": "EW0820 概要 - クリーン＆ホワイトブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp57-ew0840",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP57"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0840",
+        "name": "こども用薄ヘッドブラシ"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0840 こども用薄ヘッドブラシ）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP57 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0840.html",
+        "title": "EW0840 概要 - こども用薄ヘッドブラシ | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dp57-ew0860",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DP57"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0860",
+        "name": "ポイント磨きブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0860 ポイント磨きブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DP57 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0860.html",
+        "title": "EW0860 概要 - ポイント磨きブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-da48-ew0800",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DA48"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0800",
+        "name": "極細毛ブラシ（コンパクト）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0800 極細毛ブラシ（コンパクト）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DA48 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0800.html",
+        "title": "EW0800 概要 - 極細毛ブラシ（コンパクト）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-da48-ew0801",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DA48"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0801",
+        "name": "極細毛ブラシ（ラージ）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0801 極細毛ブラシ（ラージ）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DA48 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0801.html",
+        "title": "EW0801 概要 - 極細毛ブラシ（ラージ）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-da48-ew0810",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DA48"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0810",
+        "name": "トータルケアブラシ（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0810 トータルケアブラシ（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DA48 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0810.html",
+        "title": "EW0810 概要 - トータルケアブラシ（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-da48-ew0820",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DA48"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0820",
+        "name": "クリーン＆ホワイトブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0820 クリーン＆ホワイトブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DA48 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0820.html",
+        "title": "EW0820 概要 - クリーン＆ホワイトブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-da48-ew0840",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DA48"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0840",
+        "name": "こども用薄ヘッドブラシ"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0840 こども用薄ヘッドブラシ）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DA48 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0840.html",
+        "title": "EW0840 概要 - こども用薄ヘッドブラシ | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-da48-ew0860",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DA48"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0860",
+        "name": "ポイント磨きブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0860 ポイント磨きブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DA48 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0860.html",
+        "title": "EW0860 概要 - ポイント磨きブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dl58-ew0800",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DL58"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0800",
+        "name": "極細毛ブラシ（コンパクト）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0800 極細毛ブラシ（コンパクト）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DL58 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0800.html",
+        "title": "EW0800 概要 - 極細毛ブラシ（コンパクト）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dl58-ew0801",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DL58"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0801",
+        "name": "極細毛ブラシ（ラージ）（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0801 極細毛ブラシ（ラージ）（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DL58 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0801.html",
+        "title": "EW0801 概要 - 極細毛ブラシ（ラージ）（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dl58-ew0810",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DL58"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0810",
+        "name": "トータルケアブラシ（2本入）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0810 トータルケアブラシ（2本入））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DL58 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0810.html",
+        "title": "EW0810 概要 - トータルケアブラシ（2本入） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dl58-ew0820",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DL58"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0820",
+        "name": "クリーン＆ホワイトブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0820 クリーン＆ホワイトブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DL58 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0820.html",
+        "title": "EW0820 概要 - クリーン＆ホワイトブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dl58-ew0840",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DL58"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0840",
+        "name": "こども用薄ヘッドブラシ"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0840 こども用薄ヘッドブラシ）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DL58 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0840.html",
+        "title": "EW0840 概要 - こども用薄ヘッドブラシ | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dl58-ew0860",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DL58"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0860",
+        "name": "ポイント磨きブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0860 ポイント磨きブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DL58 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0860.html",
+        "title": "EW0860 概要 - ポイント磨きブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dl58-ew0941",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DL58"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0941",
+        "name": "音波振動ハブラシ用 舌クリーニングブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0941 音波振動ハブラシ用 舌クリーニングブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DL58 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0941.html",
+        "title": "EW0941 概要 - 音波振動ハブラシ用 舌クリーニングブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-ds42-ew0958",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DS42"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0958",
+        "name": "ポケットドルツ用 替えブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0958 ポケットドルツ用 替えブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DS42 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0958.html",
+        "title": "EW0958 概要 - ポケットドルツ用 替えブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-ds42-ew0966",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DS42"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0966",
+        "name": "ポケットドルツ用舌ケアプラスブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0966 ポケットドルツ用舌ケアプラスブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DS42 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0966.html",
+        "title": "EW0966 概要 - ポケットドルツ用舌ケアプラスブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-ds42-ew0968",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DS42"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0968",
+        "name": "ポケットドルツ用極細毛ブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0968 ポケットドルツ用極細毛ブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DS42 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0968.html",
+        "title": "EW0968 概要 - ポケットドルツ用極細毛ブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-ds41-ew0958",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DS41"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0958",
+        "name": "ポケットドルツ用 替えブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0958 ポケットドルツ用 替えブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DS41 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0958.html",
+        "title": "EW0958 概要 - ポケットドルツ用 替えブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-ds41-ew0966",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DS41"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0966",
+        "name": "ポケットドルツ用舌ケアプラスブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0966 ポケットドルツ用舌ケアプラスブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DS41 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0966.html",
+        "title": "EW0966 概要 - ポケットドルツ用舌ケアプラスブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-ds41-ew0968",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DS41"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0968",
+        "name": "ポケットドルツ用極細毛ブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0968 ポケットドルツ用極細毛ブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DS41 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0968.html",
+        "title": "EW0968 概要 - ポケットドルツ用極細毛ブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-ds29-ew0958",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DS29"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0958",
+        "name": "ポケットドルツ用 替えブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0958 ポケットドルツ用 替えブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DS29 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0958.html",
+        "title": "EW0958 概要 - ポケットドルツ用 替えブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-ds29-ew0966",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DS29"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0966",
+        "name": "ポケットドルツ用舌ケアプラスブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0966 ポケットドルツ用舌ケアプラスブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DS29 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0966.html",
+        "title": "EW0966 概要 - ポケットドルツ用舌ケアプラスブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-ds29-ew0967",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DS29"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0967",
+        "name": "ポケットドルツ用　歯間ブラシ(10本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0967 ポケットドルツ用　歯間ブラシ(10本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DS29 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0967.html",
+        "title": "EW0967 概要 - ポケットドルツ用　歯間ブラシ(10本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-ds29-ew0968",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DS29"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0968",
+        "name": "ポケットドルツ用極細毛ブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0968 ポケットドルツ用極細毛ブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DS29 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0968.html",
+        "title": "EW0968 概要 - ポケットドルツ用極細毛ブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dm63-ew0961",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DM63"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0961",
+        "name": "スリム用ポイント磨きブラシ(2本入)"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0961 スリム用ポイント磨きブラシ(2本入)）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DM63 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0961.html",
+        "title": "EW0961 概要 - スリム用ポイント磨きブラシ(2本入) | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dm63-ew0971",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DM63"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0971",
+        "name": "スリム用密集極細毛ブラシ（2本入） ※識別シール3色入"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0971 スリム用密集極細毛ブラシ（2本入） ※識別シール3色入）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DM63 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0971.html",
+        "title": "EW0971 概要 - スリム用密集極細毛ブラシ（2本入） ※識別シール3色入 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    },
+    {
+      "id": "panasonic-ew-dm63-ew0973",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "EW-DM63"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "EW0973",
+        "name": "スリム用マルチフィットブラシ（2本入） ※識別シール3色入"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（EW0973 スリム用マルチフィットブラシ（2本入） ※識別シール3色入）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 EW-DM63 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/EW0973.html",
+        "title": "EW0973 概要 - スリム用マルチフィットブラシ（2本入） ※識別シール3色入 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-21"
+      }
+    }
+  ]
 }
