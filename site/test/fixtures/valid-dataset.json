@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "category": "air-purifier-filter",
+  "updated": "2026-12-20",
+  "records": [
+    {
+      "id": "FIXTURE-001",
+      "appliance": { "maker": "FIXTURE-MAKER", "model": "TEST-MODEL-001", "name": "FIXTURE" },
+      "consumable": { "kind": "genuine", "maker": "FIXTURE-MAKER", "partNumber": "TEST-PART-001" },
+      "fit": "compatible",
+      "notes": "テスト専用。公開データではない。",
+      "source": {
+        "url": "https://example.invalid/fixture-source",
+        "title": "FIXTURE official page",
+        "verifiedOn": "2026-12-20"
+      }
+    }
+  ]
+}

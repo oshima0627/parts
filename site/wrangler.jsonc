@@ -1,0 +1,31 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "parts",
+  "compatibility_date": "2026-12-20",
+
+  // 静的アセットが本体。Worker は ASSETS へ渡すだけ。
+  // CSS・画像・JSON はアセット配信のまま返す。
+  "main": "src/index.js",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+
+    // 404 は dist/404.html を返す。SPA ではないので
+    // "single-page-application" にしてはいけない（存在しないURLが200を返し、
+    // Google に重複コンテンツとして拾われる）。
+    "not_found_handling": "404-page",
+
+    // /about → /about/ に正規化。canonical と URL を一致させるため既定のまま使う。
+    "html_handling": "auto-trailing-slash"
+  },
+
+  // カスタムドメイン。custom_domain: true にすると、
+  // DNSレコードと証書は Cloudflare 側で自動作成される（zone は同一アカウント内）。
+  "routes": [
+    { "pattern": "parts.nexeed-lab.com", "custom_domain": true }
+  ],
+
+  "observability": {
+    "enabled": true
+  }
+}

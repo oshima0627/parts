@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "category": "air-purifier-filter",
+  "updated": "2026-12-20",
+  "records": [
+    {
+      "id": "FIXTURE-BAD",
+      "appliance": { "maker": "FIXTURE-MAKER", "model": "TEST-MODEL-001" },
+      "consumable": { "kind": "genuine", "maker": "FIXTURE-MAKER", "partNumber": "TEST-PART-001" },
+      "fit": "compatible"
+    }
+  ]
+}

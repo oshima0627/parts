@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "category": "air-purifier-filter",
+  "updated": "2026-12-20",
+  "records": [
+    {
+      "id": "FIXTURE-BAD-2",
+      "appliance": { "maker": "FIXTURE-MAKER", "model": "TEST-MODEL-001" },
+      "consumable": { "kind": "genuine", "maker": "FIXTURE-MAKER", "partNumber": "TEST-PART-001" },
+      "fit": "compatible",
+      "asin": "FORBIDDEN",
+      "price": "0",
+      "source": {
+        "url": "https://example.invalid/fixture-source",
+        "title": "FIXTURE official page",
+        "verifiedOn": "2026-12-20"
+      }
+    }
+  ]
+}
