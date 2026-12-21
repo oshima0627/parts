@@ -38,7 +38,6 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
 
   const sitemap = fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8');
   assert.match(sitemap, /https:\/\/parts\.nexeed-lab\.com\//);
-  assert.doesNotMatch(sitemap, /toothbrush-head/);
   assert.match(sitemap, /water-purifier-cartridge\//);
   assert.match(sitemap, /water-purifier-cartridge\/torayvino-cartridge-lookup\//);
   assert.match(sitemap, /water-purifier-cartridge\/cleansui-panasonic-cartridge-lookup\//);
@@ -48,6 +47,9 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
   assert.match(sitemap, /vacuum-bag\//);
   assert.match(sitemap, /vacuum-bag\/panasonic-vacuum-bag-lookup\//);
   assert.match(sitemap, /vacuum-bag\/hitachi-mitsubishi-vacuum-bag-lookup\//);
+  assert.match(sitemap, /toothbrush-head\//);
+  assert.match(sitemap, /toothbrush-head\/doltz-brush-head-lookup\//);
+  assert.match(sitemap, /toothbrush-head\/pocket-slim-doltz-brush-lookup\//);
 
   const cat = fs.readFileSync(path.join(DIST, 'air-purifier-filter/index.html'), 'utf8');
   assert.doesNotMatch(cat, /noindex/);
@@ -70,8 +72,16 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
   assert.match(vacuum, /GP-2000FS/);
   assert.match(vacuum, /MP-9A/);
 
+  const brush = fs.readFileSync(path.join(DIST, 'toothbrush-head/index.html'), 'utf8');
+  assert.doesNotMatch(brush, /noindex/);
+  assert.match(brush, /data-lookup-count>85</);
+  assert.match(brush, /EW-DT88/);
+  assert.match(brush, /EW0800/);
+  assert.match(brush, /EW-DS42/);
+  assert.match(brush, /EW-DM63/);
+
   const lookup = JSON.parse(fs.readFileSync(path.join(DIST, 'data/lookup.json'), 'utf8'));
-  assert.equal(lookup.records.length, 264);
+  assert.equal(lookup.records.length, 349);
 });
 
 test('リポジトリの公開コンテンツに捏造の商品識別子や価格を置かない', () => {
