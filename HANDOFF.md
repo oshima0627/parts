@@ -1,6 +1,6 @@
 # HANDOFF
 
-最終更新: **2026-12-21**（電動歯ブラシ替えブラシの初回データ85件と記事2本を追加。このファイルだけ読めば再開できる状態を保つ。**継ぎ足さず書き直す。履歴は git log。**）
+最終更新: **2026-12-22**（Amazonアソシエイトを有効化。このファイルだけ読めば再開できる状態を保つ。**継ぎ足さず書き直す。履歴は git log。**）
 
 ---
 
@@ -22,7 +22,7 @@
 | 電動歯ブラシ替えブラシの内訳 | パナソニック 85（本体15型番、公式消耗品ページ15件） |
 | 出典 | 浄水器は公式メーカーURL 38件。空気清浄機は公式 HTTP 200 のメーカーURL 14件。掃除機紙パックは公式 HTTP 200 のメーカーURL 24件。電動歯ブラシ替えブラシは公式 HTTP 200 のメーカーURL 15件。確認日はいずれも `2026-12-21` |
 | 運営者 | 大島 直孝 / info@nexeed-lab.com |
-| アフィリエイト | ID未設定。`affiliateEnabled: false`。広告リンクも開示文言も出していない |
+| アフィリエイト | `https://parts.nexeed-lab.com` は Amazonアソシエイト（Store ID `sunpou-22`）に登録済み。`site/content/site.json` の `associateTag` は `nexeedparts-22`、`affiliateEnabled: true`。Amazon リンクは部品番号の検索URL（`tag=nexeedparts-22`）で、ASIN 直リンクは置いていない。楽天・もしものIDは空のまま |
 | X | 未設定（`xHandle` は空） |
 
 パナソニック公式一覧で赤字の生産終了品カートリッジ（12行）は、`notes` に生産終了品と残し、`fit: "conditional"` にしている。
@@ -63,18 +63,26 @@
 
 検証済みデータと記事が揃ったカテゴリは index 対象。4カテゴリとも `noindex` を外し、`sitemap.xml` に載せる。
 
+Amazon 広告リンクの出し方:
+
+- 逆引き表の各行に、その行の部品番号で Amazon を検索するリンクを出す
+- 記事ページには、本文に出た同じカテゴリの部品番号の検索リンクを出す
+- 開示文言は全ページのフッター。PR表記は広告リンクがあるトップ・カテゴリ・記事に出す
+- `/about/` と `/privacy/` は Amazonアソシエイト参加中であることと、楽天・もしもが未設定であることを書く
+
 この変更は作業ブランチの PR にある。`main` へマージされるまで本番には出ない。
 
 ## 2. 次にやること
 
 1. **PR をレビューして `main` へマージする**
 2. **本番を確認する**
-   - https://parts.nexeed-lab.com/toothbrush-head/ に85件の逆引き表が出ること
-   - 上記の電動歯ブラシ替えブラシ記事2本が開けること
-   - カテゴリページに `noindex` が無く、`sitemap.xml` にカテゴリと2記事が載ること
-   - 浄水器カートリッジ（94件と記事2本）、空気清浄機フィルター（81件と記事2本）、掃除機紙パック（89件と記事2本）も引き続き開けること
+   - https://parts.nexeed-lab.com/ と各カテゴリページの逆引き表に `tag=nexeedparts-22` の Amazon 検索リンクが出ること
+   - 記事ページに PR 表記と部品番号の Amazon 検索リンクが出ること
+   - 全ページのフッターと `/about/` に「Amazonのアソシエイトとして、型番パーツ帳は適格販売により収入を得ています。」が出ること
+   - 楽天・もしもの空リンクが出ていないこと
+   - 浄水器カートリッジ（94件と記事2本）、空気清浄機フィルター（81件と記事2本）、掃除機紙パック（89件と記事2本）、電動歯ブラシ替えブラシ（85件と記事2本）が引き続き開けること
 3. **そのあと、どちらかを進める**
-   - `parts.nexeed-lab.com` 向けのアフィリエイトIDを申請する（発行されるまで `associateTag` / `rakutenAffiliateId` / `moshimoAId` は空、`affiliateEnabled` は false）
+   - 楽天アフィリエイト / もしもアフィリエイトのIDを申請する（発行されるまで `rakutenAffiliateId` / `moshimoAId` は空）
    - 電動歯ブラシ替えブラシで未掲載のメーカー（ブラウン オーラルB、フィリップス ソニッケアー）について、本体型番と部品番号を1対1で示す公式一次情報があるかを調べる
 4. Cloudflare Workers Builds の Git 連携が未設定なら、リポジトリ `oshima0627/parts`、Root `/site`、Build `npm run build`、Deploy `npx wrangler deploy` を設定する
 5. Cloudflare Web Analytics のトークンが発行されたら `webAnalyticsToken` に入れる
@@ -86,11 +94,13 @@
 | 1 | Amazonアソシエイト開始後に Amazonbot を robots.txt で許可するか |
 | 2 | X アカウントを開設するか（開設するまで `xHandle` は空） |
 | 3 | 次に調査するメーカーとカテゴリ |
-| 4 | アフィリエイトID申請と、未掲載メーカーの一次情報調査のどちらを先にするか |
+| 4 | 楽天・もしものID申請と、未掲載メーカーの一次情報調査のどちらを先にするか |
 
 ## 4. 踏みやすい罠
 
 - 型番・適合・販売情報・ASIN・アフィリエイトIDを推測で書かない
+- Amazon リンクは部品番号の検索URLだけにする。未確認の ASIN 直リンクは置かない
+- 楽天・もしものIDが空のあいだ、それらのボタンやURLを出さない
 - テスト用フィクスチャ（`site/test/fixtures/`）を `content/data/` や記事に移さない
 - 日本語の太字は、閉じの `**` を約物の直後に置いて後ろに文字を続けない
 - `site/public/` を直しても、配信は `node site/build.mjs` の `dist/`
@@ -117,3 +127,4 @@ cd site && npm install && npm test && npm run build
 | `site/content/data/air-purifier-filter.json` | 空気清浄機フィルターの適合81件 |
 | `site/content/data/vacuum-bag.json` | 掃除機紙パックの適合89件 |
 | `site/content/data/toothbrush-head.json` | 電動歯ブラシ替えブラシの適合85件 |
+| `site/lib/affiliate.mjs` | Amazon 検索URLと広告リンクの組み立て |

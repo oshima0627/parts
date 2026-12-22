@@ -9,7 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { marked } from 'marked';
 import { flattenRecords, loadAllDatasets } from './lib/schema.mjs';
-import { affiliateReady, resolveLinks } from './lib/affiliate.mjs';
+import { affiliateReady, resolveAmazonLink, resolveLinks } from './lib/affiliate.mjs';
 
 const ROOT = import.meta.dirname;
 const DIST = path.join(ROOT, 'dist');
@@ -40,6 +40,7 @@ function parseFrontMatter(raw) {
 const render = (tpl, vars) => tpl.replace(/\{\{(\w+)\}\}/g, (_, k) => (k in vars ? vars[k] : ''));
 
 const adsOn = affiliateReady(site);
+const amazonOn = adsOn && Boolean(site.associateTag);
 
 const disclosureHtml = adsOn ? `<p class="disclosure">${esc(site.affiliateDisclosure)}</p>` : '';
 
@@ -234,6 +235,7 @@ function lookupTableHtml(records, { categorySlug = '' } = {}) {
         `<td>${esc(FIT_LABEL[r.fit] || r.fit)}</td>` +
         `<td><a href="${esc(r.sourceUrl)}" rel="noopener" target="_blank">${esc(r.sourceTitle)}</a></td>` +
         `<td>${esc(r.verifiedOn)}</td>` +
+        (amazonOn ? `<td>${resolveAmazonLink(r.partNumber, 'Amazonで見る', site, esc)}</td>` : '') +
         `</tr>`,
     )
     .join('');
@@ -244,10 +246,53 @@ function lookupTableHtml(records, { categorySlug = '' } = {}) {
     `<p class="lookup__meta">表示 <span data-lookup-count>${records.length}</span> / ${records.length} 件</p>` +
     `<p class="lookup__empty" data-lookup-empty hidden>一致する型番はありません。</p>` +
     `<div class="table-wrap"><table class="compat-table">` +
-    `<thead><tr><th>本体メーカー</th><th>本体型番</th><th>区分</th><th>消耗品メーカー</th><th>部品番号</th><th>判定</th><th>出典</th><th>確認日</th></tr></thead>` +
+    `<thead><tr><th>本体メーカー</th><th>本体型番</th><th>区分</th><th>消耗品メーカー</th><th>部品番号</th><th>判定</th><th>出典</th><th>確認日</th>${
+      amazonOn ? '<th>Amazon</th>' : ''
+    }</tr></thead>` +
     `<tbody>${rows}</tbody></table></div>` +
     `</div>`
   );
+}
+
+function escapeRegExp(value) {
+  return String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function mentionedPartNumbers(body, records) {
+  const unique = [...new Set(records.map((r) => r.partNumber).filter(Boolean))].sort(
+    (a, b) => b.length - a.length || (a < b ? -1 : 1),
+  );
+  const found = [];
+  for (const part of unique) {
+    const re = new RegExp(`(^|[^A-Za-z0-9])${escapeRegExp(part)}(?![A-Za-z0-9])`);
+    if (re.test(body)) found.push(part);
+  }
+  return found.sort((a, b) => (a < b ? -1 : 1));
+}
+
+function articleAmazonSearchHtml(article) {
+  if (!amazonOn) return '';
+  const parts = mentionedPartNumbers(
+    article.body,
+    allRecords.filter((r) => r.category === article.category),
+  );
+  if (!parts.length) return '';
+  const items = parts
+    .map((part) => `<li>${resolveAmazonLink(part, `${part}をAmazonで見る`, site, esc)}</li>`)
+    .join('');
+  return (
+    `<section class="affiliate-search">` +
+    `<h2>部品番号でAmazonを探す</h2>` +
+    `<p>適合の根拠は上の公式ページです。下のリンクは、この記事に出した部品番号でのAmazon検索です。商品ページへの直リンクは置いていません。</p>` +
+    `<ul class="link-list">${items}</ul>` +
+    `</section>`
+  );
+}
+
+function prNoticeHtml() {
+  return adsOn
+    ? `<p class="pr-notice">${esc(site.prLabel)}</p>`
+    : `<p class="pr-notice pr-notice--pending">現在このページに広告リンクはありません（アフィリエイトID未設定）。</p>`;
 }
 
 function categoryIndexState(category, articles, records) {
@@ -427,9 +472,7 @@ for (const a of articles) {
     ...byRecent.filter((x) => x.category !== a.category),
   ].slice(0, 5);
 
-  const prNotice = adsOn
-    ? `<p class="pr-notice">${esc(site.prLabel)}</p>`
-    : `<p class="pr-notice pr-notice--pending">現在このページに広告リンクはありません（アフィリエイトID未設定）。</p>`;
+  const prNotice = prNoticeHtml();
 
   writeFile(
     `${a.slug}/index.html`,
@@ -475,6 +518,7 @@ for (const a of articles) {
         (hasToc(parsed.headings) ? `<nav class="toc toc--inline"><p class="toc__title">目次</p>${tocList(parsed.headings)}</nav>` : '') +
         html +
         citationBlock(a.sourceUrls, a.verified) +
+        articleAmazonSearchHtml(a) +
         shareButtons(a.title, a.url) +
         (related.length
           ? `<section class="related"><h2 class="related__title">関連記事</h2>${postListHtml(related, 'related__list')}</section>`
@@ -556,6 +600,7 @@ for (const c of site.categories) {
           ? `<div class="post cat-lead">${lead}</div>`
           : `<h1>${esc(c.name)}の適合を調べる</h1>` +
             `<p class="lead">${esc(c.name)}について、メーカー公式の一次情報で確認した適合です。</p>`) +
+        (adsOn ? prNoticeHtml() : '') +
         `<h2 class="section-title">本体型番から逆引き</h2>` +
         lookupTableHtml(records, { categorySlug: c.slug }) +
         `<h2 class="section-title">${esc(c.name)}の記事（${list.length}本）</h2>` +
@@ -587,6 +632,7 @@ writeFile(
     sidebar: side(''),
     content:
       `<h1>${esc(site.tagline)}</h1><p class="lead">${esc(site.description)}</p>` +
+      (adsOn ? prNoticeHtml() : '') +
       `<h2 class="section-title">本体型番から探す</h2>` +
       `<p class="lead lead--tight">カテゴリを選ぶと、公式一次情報で確認した適合表を型番で絞り込めます。</p>` +
       lookupTableHtml(allRecords, { categorySlug: 'all' }) +

@@ -40,7 +40,7 @@ export function resolveAmazonLink(term, label, site, esc) {
   }
   const url = amazonSearchUrl(term, site.associateTag);
   const aria = label ? ` aria-label="${esc(`${term}をAmazonで見る`)}"` : '';
-  return `<a class="buy" href="${url}"${aria} rel="nofollow sponsored noopener" target="_blank">${esc(label || `${term}をAmazonで見る`)}</a>`;
+  return `<a class="buy" href="${esc(url)}"${aria} rel="nofollow sponsored noopener noreferrer" target="_blank">${esc(label || `${term}をAmazonで見る`)}</a>`;
 }
 
 export function resolveLinks(html, site, esc) {

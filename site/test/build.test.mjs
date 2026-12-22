@@ -82,6 +82,53 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
 
   const lookup = JSON.parse(fs.readFileSync(path.join(DIST, 'data/lookup.json'), 'utf8'));
   assert.equal(lookup.records.length, 349);
+
+  const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/site.json'), 'utf8'));
+  assert.equal(site.associateTag, 'nexeedparts-22');
+  assert.equal(site.affiliateEnabled, true);
+  assert.equal(site.rakutenAffiliateId, '');
+  assert.equal(site.moshimoAId, '');
+
+  const disclosure = 'Amazonのアソシエイトとして、型番パーツ帳は適格販売により収入を得ています。';
+  const prLabel = 'この記事には広告（アフィリエイトリンク）が含まれます。';
+  const pagesWithAmazon = [
+    'index.html',
+    'about/index.html',
+    'water-purifier-cartridge/index.html',
+    'air-purifier-filter/index.html',
+    'vacuum-bag/index.html',
+    'toothbrush-head/index.html',
+    'water-purifier-cartridge/torayvino-cartridge-lookup/index.html',
+  ];
+  for (const rel of pagesWithAmazon) {
+    const html = fs.readFileSync(path.join(DIST, rel), 'utf8');
+    assert.match(html, new RegExp(disclosure), `${rel} に Amazonアソシエイト開示がない`);
+  }
+
+  for (const rel of [
+    'index.html',
+    'water-purifier-cartridge/index.html',
+    'air-purifier-filter/index.html',
+    'vacuum-bag/index.html',
+    'toothbrush-head/index.html',
+    'water-purifier-cartridge/torayvino-cartridge-lookup/index.html',
+  ]) {
+    const html = fs.readFileSync(path.join(DIST, rel), 'utf8');
+    assert.match(html, /tag=nexeedparts-22/, `${rel} に nexeedparts-22 の Amazon リンクがない`);
+    assert.match(html, /rel="nofollow sponsored noopener noreferrer"/, `${rel} の広告リンク属性が不足`);
+    assert.match(html, new RegExp(prLabel), `${rel} に PR 表記がない`);
+    assert.doesNotMatch(html, /amazon\.co\.jp\/dp\//, `${rel} に ASIN 直リンクがある`);
+    assert.doesNotMatch(html, /hb\.afl\.rakuten\.co\.jp|moshimo\.com|af\.moshimo/i, `${rel} に楽天・もしものリンクがある`);
+    assert.doesNotMatch(html, /href=""/, `${rel} に空の href がある`);
+    assert.doesNotMatch(html, /tag=(?:&|"|')/, `${rel} に空の Amazon tag がある`);
+  }
+
+  const waterHtml = fs.readFileSync(path.join(DIST, 'water-purifier-cartridge/index.html'), 'utf8');
+  assert.match(waterHtml, /k=MKC\.SMX&(?:amp;)?tag=nexeedparts-22/);
+  const about = fs.readFileSync(path.join(DIST, 'about/index.html'), 'utf8');
+  assert.match(about, /Amazonアソシエイト・プログラムに参加しています/);
+  assert.doesNotMatch(about, /現時点では各プログラムの識別子が未設定のため、広告リンクは出していません/);
+  assert.match(about, /楽天アフィリエイトともしもアフィリエイトの識別子は未設定/);
 });
 
 test('リポジトリの公開コンテンツに捏造の商品識別子や価格を置かない', () => {
