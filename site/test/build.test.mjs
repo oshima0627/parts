@@ -125,6 +125,24 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
 
   const waterHtml = fs.readFileSync(path.join(DIST, 'water-purifier-cartridge/index.html'), 'utf8');
   assert.match(waterHtml, /k=MKC\.SMX&(?:amp;)?tag=nexeedparts-22/);
+  assert.match(waterHtml, /class="compat-card"/);
+  assert.match(waterHtml, /buy buy--block/);
+  assert.match(waterHtml, /本体型番/);
+  assert.match(waterHtml, /class="compat-table__notes"/);
+
+  const topHtml = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
+  assert.equal([...topHtml.matchAll(/data-lookup-id="/g)].length, 698);
+
+  const articleHtml = fs.readFileSync(
+    path.join(DIST, 'water-purifier-cartridge/torayvino-cartridge-lookup/index.html'),
+    'utf8',
+  );
+  assert.match(articleHtml, /id="amazon-parts"/);
+  assert.match(articleHtml, /data-amazon-parts-input/);
+  assert.match(articleHtml, /href="#amazon-parts"/);
+  assert.match(articleHtml, /class="amazon-part-card"/);
+  assert.match(articleHtml, /data-models="[^"]*MK206SMX/);
+  assert.match(articleHtml, /buy buy--block/);
   const about = fs.readFileSync(path.join(DIST, 'about/index.html'), 'utf8');
   assert.match(about, /Amazonアソシエイト・プログラムに参加しています/);
   assert.doesNotMatch(about, /現時点では各プログラムの識別子が未設定のため、広告リンクは出していません/);

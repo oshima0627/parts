@@ -57,6 +57,18 @@ test('有効時の Amazon リンクは検索URLと sponsored 属性を持つ', (
   assert.match(html, /target="_blank"/);
   assert.doesNotMatch(html, /\/dp\//);
   assert.doesNotMatch(html, /rakuten|moshimo|hb\.afl/i);
+  assert.match(html, /class="buy"/);
+});
+
+test('Amazon リンクの class を呼び出し側で足せる', () => {
+  const html = resolveAmazonLink(
+    'AMC-S5',
+    'Amazonで見る',
+    { affiliateEnabled: true, associateTag: 'nexeedparts-22' },
+    esc,
+    'buy buy--block',
+  );
+  assert.match(html, /class="buy buy--block"/);
 });
 
 test('楽天・もしものIDが空ならリンクHTMLを組み立てる材料が無い', () => {

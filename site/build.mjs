@@ -215,6 +215,44 @@ const KIND_LABEL = {
   compatible: '互換',
 };
 
+function lookupAttrs(r) {
+  return (
+    `data-lookup-row data-lookup-id="${esc(r.id)}" data-model="${esc(r.model)}" ` +
+    `data-part="${esc(r.partNumber)}" data-maker="${esc(r.maker)}" data-name="${esc(r.consumableName || '')}"`
+  );
+}
+
+function consumableLabel(r) {
+  const name = r.consumableName ? `${esc(r.consumableName)} ` : '';
+  return `${name}<span class="compat-part">${esc(r.partNumber)}</span>`;
+}
+
+function lookupCardsHtml(records) {
+  return `<div class="compat-cards">${records
+    .map((r) => {
+      const notes = r.notes ? `<p class="compat-card__notes">${esc(r.notes)}</p>` : '';
+      const cta = amazonOn
+        ? `<p class="compat-card__cta">${resolveAmazonLink(r.partNumber, 'Amazonで見る', site, esc, 'buy buy--block')}</p>`
+        : '';
+      return (
+        `<article class="compat-card" ${lookupAttrs(r)}>` +
+        `<header class="compat-card__head">` +
+        `<p class="compat-card__maker">${esc(r.maker)}</p>` +
+        `<p class="compat-card__fit">${esc(FIT_LABEL[r.fit] || r.fit)}</p>` +
+        `</header>` +
+        `<p class="compat-card__model"><span class="compat-card__k">本体型番</span> ${esc(r.model)}</p>` +
+        `<p class="compat-card__part"><span class="compat-card__k">品番</span> ${consumableLabel(r)}</p>` +
+        `<p class="compat-card__kind">${esc(KIND_LABEL[r.kind] || r.kind)} ／ ${esc(r.consumableMaker)}</p>` +
+        notes +
+        `<p class="compat-card__source"><a href="${esc(r.sourceUrl)}" rel="noopener" target="_blank">${esc(r.sourceTitle)}</a>` +
+        ` <time datetime="${esc(r.verifiedOn)}">確認日 ${esc(r.verifiedOn)}</time></p>` +
+        cta +
+        `</article>`
+      );
+    })
+    .join('')}</div>`;
+}
+
 function lookupTableHtml(records, { categorySlug = '' } = {}) {
   if (!records.length) {
     return (
@@ -226,16 +264,16 @@ function lookupTableHtml(records, { categorySlug = '' } = {}) {
   const rows = records
     .map(
       (r) =>
-        `<tr data-lookup-row data-model="${esc(r.model)}" data-part="${esc(r.partNumber)}" data-maker="${esc(r.maker)}">` +
-        `<td>${esc(r.maker)}</td>` +
-        `<td>${esc(r.model)}</td>` +
-        `<td>${esc(KIND_LABEL[r.kind] || r.kind)}</td>` +
-        `<td>${esc(r.consumableMaker)}</td>` +
-        `<td>${esc(r.partNumber)}</td>` +
+        `<tr ${lookupAttrs(r)}>` +
+        `<td><span class="compat-table__maker">${esc(r.maker)}</span><span class="compat-table__model">${esc(r.model)}</span></td>` +
+        `<td>${consumableLabel(r)}<span class="compat-table__meta">${esc(KIND_LABEL[r.kind] || r.kind)} ／ ${esc(r.consumableMaker)}</span></td>` +
         `<td>${esc(FIT_LABEL[r.fit] || r.fit)}</td>` +
-        `<td><a href="${esc(r.sourceUrl)}" rel="noopener" target="_blank">${esc(r.sourceTitle)}</a></td>` +
-        `<td>${esc(r.verifiedOn)}</td>` +
-        (amazonOn ? `<td>${resolveAmazonLink(r.partNumber, 'Amazonで見る', site, esc)}</td>` : '') +
+        `<td class="compat-table__notes">${r.notes ? esc(r.notes) : '—'}</td>` +
+        `<td><a href="${esc(r.sourceUrl)}" rel="noopener" target="_blank">${esc(r.sourceTitle)}</a>` +
+        `<span class="compat-table__date">${esc(r.verifiedOn)}</span></td>` +
+        (amazonOn
+          ? `<td class="compat-table__cta">${resolveAmazonLink(r.partNumber, 'Amazonで見る', site, esc, 'buy buy--table')}</td>`
+          : '') +
         `</tr>`,
     )
     .join('');
@@ -245,9 +283,10 @@ function lookupTableHtml(records, { categorySlug = '' } = {}) {
     `<input class="lookup__input" id="lookup-${esc(categorySlug || 'all')}" data-lookup-input type="search" inputmode="text" autocomplete="off" placeholder="本体型番・メーカー・部品番号">` +
     `<p class="lookup__meta">表示 <span data-lookup-count>${records.length}</span> / ${records.length} 件</p>` +
     `<p class="lookup__empty" data-lookup-empty hidden>一致する型番はありません。</p>` +
-    `<div class="table-wrap"><table class="compat-table">` +
-    `<thead><tr><th>本体メーカー</th><th>本体型番</th><th>区分</th><th>消耗品メーカー</th><th>部品番号</th><th>判定</th><th>出典</th><th>確認日</th>${
-      amazonOn ? '<th>Amazon</th>' : ''
+    lookupCardsHtml(records) +
+    `<div class="table-wrap table-wrap--lookup"><table class="compat-table">` +
+    `<thead><tr><th>本体</th><th>消耗品・品番</th><th>判定</th><th>備考</th><th>出典</th>${
+      amazonOn ? '<th class="compat-table__cta">Amazon</th>' : ''
     }</tr></thead>` +
     `<tbody>${rows}</tbody></table></div>` +
     `</div>`
@@ -270,23 +309,54 @@ function mentionedPartNumbers(body, records) {
   return found.sort((a, b) => (a < b ? -1 : 1));
 }
 
+function modelsForPart(part, records) {
+  return [...new Set(records.filter((r) => r.partNumber === part).map((r) => r.model).filter(Boolean))];
+}
+
 function articleAmazonSearchHtml(article) {
   if (!amazonOn) return '';
-  const parts = mentionedPartNumbers(
-    article.body,
-    allRecords.filter((r) => r.category === article.category),
-  );
+  const records = allRecords.filter((r) => r.category === article.category);
+  const parts = mentionedPartNumbers(article.body, records);
   if (!parts.length) return '';
   const items = parts
-    .map((part) => `<li>${resolveAmazonLink(part, `${part}をAmazonで見る`, site, esc)}</li>`)
+    .map((part) => {
+      const models = modelsForPart(part, records);
+      const modelText = models.length ? models.join(' / ') : '';
+      return (
+        `<li class="amazon-part-card" data-amazon-part data-part="${esc(part)}" data-models="${esc(models.join(' '))}">` +
+        `<p class="amazon-part-card__id">${esc(part)}</p>` +
+        (modelText ? `<p class="amazon-part-card__models">本体型番 ${esc(modelText)}</p>` : '') +
+        resolveAmazonLink(part, 'Amazonで見る', site, esc, 'buy buy--block') +
+        `</li>`
+      );
+    })
     .join('');
   return (
-    `<section class="affiliate-search">` +
+    `<section class="affiliate-search" id="amazon-parts" data-amazon-parts>` +
     `<h2>部品番号でAmazonを探す</h2>` +
     `<p>適合の根拠は上の公式ページです。下のリンクは、この記事に出した部品番号でのAmazon検索です。商品ページへの直リンクは置いていません。</p>` +
-    `<ul class="link-list">${items}</ul>` +
+    `<label class="lookup__label" for="amazon-parts-filter">本体型番・部品番号で絞り込む</label>` +
+    `<input class="lookup__input" id="amazon-parts-filter" data-amazon-parts-input type="search" inputmode="text" autocomplete="off" placeholder="本体型番・部品番号">` +
+    `<p class="lookup__meta">表示 <span data-amazon-parts-count>${parts.length}</span> / ${parts.length} 件</p>` +
+    `<p class="lookup__empty" data-amazon-parts-empty hidden>一致する部品はありません。</p>` +
+    `<ul class="amazon-part-list">${items}</ul>` +
     `</section>`
   );
+}
+
+function insertAmazonJump(html, enabled) {
+  if (!enabled) return html;
+  const jump =
+    `<p class="amazon-jump"><a href="#amazon-parts">部品番号でAmazonを探す</a> — 本体型番か部品番号で絞り込めます。</p>`;
+  const marker = '</table></div>';
+  const idx = html.indexOf(marker);
+  if (idx >= 0) {
+    const at = idx + marker.length;
+    return html.slice(0, at) + jump + html.slice(at);
+  }
+  const p = html.indexOf('</p>');
+  if (p >= 0) return html.slice(0, p + 4) + jump + html.slice(p + 4);
+  return jump + html;
 }
 
 function prNoticeHtml() {
@@ -473,6 +543,7 @@ for (const a of articles) {
   ].slice(0, 5);
 
   const prNotice = prNoticeHtml();
+  const amazonSearch = articleAmazonSearchHtml(a);
 
   writeFile(
     `${a.slug}/index.html`,
@@ -516,9 +587,9 @@ for (const a of articles) {
         }</p>` +
         prNotice +
         (hasToc(parsed.headings) ? `<nav class="toc toc--inline"><p class="toc__title">目次</p>${tocList(parsed.headings)}</nav>` : '') +
-        html +
+        insertAmazonJump(html, Boolean(amazonSearch)) +
         citationBlock(a.sourceUrls, a.verified) +
-        articleAmazonSearchHtml(a) +
+        amazonSearch +
         shareButtons(a.title, a.url) +
         (related.length
           ? `<section class="related"><h2 class="related__title">関連記事</h2>${postListHtml(related, 'related__list')}</section>`
