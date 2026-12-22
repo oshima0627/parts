@@ -364,6 +364,9 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
 
 .sns { font-size: .82rem; margin: 0 0 .7rem; }
 .disclosure { font-size: .82rem; margin: 0 0 .7rem; }
+.affiliate-search { margin: 2rem 0; }
+.affiliate-search .link-list { padding-left: 1.2rem; }
+.affiliate-search .buy { margin: .15rem 0; }
 .note, .copy { font-size: .78rem; color: var(--muted); margin: 0 0 .5rem; }
 
 .gnav {

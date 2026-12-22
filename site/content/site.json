@@ -48,8 +48,8 @@
   "//prLabel": "景品表示法のステマ規制（2023-10-01 施行）向けの表記。広告リンクを出す記事の冒頭に置く。",
   "prLabel": "この記事には広告（アフィリエイトリンク）が含まれます。",
 
-  "//associateTag": "AmazonアソシエイトのトラッキングID。未設定のあいだは空文字のままにし、推測で埋めない。",
-  "associateTag": "",
+  "//associateTag": "AmazonアソシエイトのトラッキングID。parts.nexeed-lab.com は Store ID sunpou-22 に登録済み。推測で別IDを入れない。",
+  "associateTag": "nexeedparts-22",
 
   "//rakutenAffiliateId": "楽天アフィリエイトのID。未設定のあいだは空文字。",
   "rakutenAffiliateId": "",
@@ -60,8 +60,8 @@
   "//xHandle": "X（旧Twitter）のハンドル。@ は付けない。空にするとフッターのリンクを出力しない。未開設なら空のまま。",
   "xHandle": "",
 
-  "//affiliateEnabled": "false の間は広告リンクも開示文言も出さない。IDを公式に発行されてから true にする。",
-  "affiliateEnabled": false,
+  "//affiliateEnabled": "true のとき、発行済みIDがあるプログラムの広告リンクと開示文言を出す。楽天・もしもはID未発行のため空のまま。",
+  "affiliateEnabled": true,
 
   "//webAnalyticsToken": "Cloudflare Web Analytics のビーコントークン。未発行なら空。空にすると計測タグを出力しない。",
   "webAnalyticsToken": "",

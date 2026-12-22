@@ -111,19 +111,22 @@ verified: 2026-12-20
 - 引用の直後に空行がなく本文が飲み込まれる
 
 広告リンクを置きたい位置には `[[LINK:商品名]]` と書く。ID未設定のあいだはプレースホルダになる。
+`affiliateEnabled` かつ `associateTag` があるときは、逆引き表の各行と、記事に出た部品番号の検索リンクも自動で出す。検索語は公式データまたは記事本文の部品番号だけを使い、ASIN は推測しない。
 
 ## アフィリエイト
 
-`content/site.json` にプレースホルダだけがある。
+`content/site.json` の設定。
 
-| キー | 初期値 |
+| キー | 現在値 |
 |---|---|
-| `affiliateEnabled` | `false` |
-| `associateTag` | 空 |
+| `affiliateEnabled` | `true` |
+| `associateTag` | `nexeedparts-22` |
 | `rakutenAffiliateId` | 空 |
 | `moshimoAId` | 空 |
 
 組み立ては `lib/affiliate.mjs`。IDが空、または `affiliateEnabled` が false のときはリンクを出さない。
+Amazon リンクは `https://www.amazon.co.jp/s?k=<部品番号>&tag=nexeedparts-22` の検索URLにする。
+楽天・もしもは ID が空のあいだボタンもURLも出さない。
 もしもの実URLは管理画面の発行物を転記する。推測で組み立てない。
 
 ## 生成物の確認
