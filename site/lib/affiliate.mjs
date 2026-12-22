@@ -33,14 +33,15 @@ export function affiliateReady(site) {
   return Boolean(site.associateTag || site.rakutenAffiliateId || site.moshimoAId);
 }
 
-export function resolveAmazonLink(term, label, site, esc) {
+export function resolveAmazonLink(term, label, site, esc, className = 'buy') {
   const text = label || term;
   if (!affiliateReady(site) || !site.associateTag) {
     return `<span class="link-todo" title="アフィリエイトID設定後にリンクへ差し替え">${esc(text)}</span>`;
   }
   const url = amazonSearchUrl(term, site.associateTag);
   const aria = label ? ` aria-label="${esc(`${term}をAmazonで見る`)}"` : '';
-  return `<a class="buy" href="${esc(url)}"${aria} rel="nofollow sponsored noopener noreferrer" target="_blank">${esc(label || `${term}をAmazonで見る`)}</a>`;
+  const cls = className || 'buy';
+  return `<a class="${esc(cls)}" href="${esc(url)}"${aria} rel="nofollow sponsored noopener noreferrer" target="_blank">${esc(label || `${term}をAmazonで見る`)}</a>`;
 }
 
 export function resolveLinks(html, site, esc) {

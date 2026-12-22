@@ -3,7 +3,7 @@
  * 姉妹サイト sunpou（寸法帳）と同じ SWELL 由来の設計値を使う。
  *   - 背景 #fcfcfc / 本文 #434347 / 紺アクセント #213555
  *   - 追従ヘッダー、記事は2カラム、トップと404は1カラム
- *   - 適合表は横スクロール＋先頭列固定
+ *   - 適合表はデスクトップで折り返し、モバイルはカード
  */
 
 :root {
@@ -230,8 +230,13 @@ h1 {
   border-bottom: 1px solid var(--cell-line);
   border-right: 1px solid var(--cell-line);
   text-align: left;
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: break-word;
   vertical-align: top;
+}
+.compat-table th, .compat-table td {
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 .post th:last-child, .post td:last-child,
 .compat-table th:last-child, .compat-table td:last-child { border-right: 0; }
@@ -299,15 +304,20 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
 .link-todo { color: var(--muted); border-bottom: 1px dotted var(--muted); }
 
 .buy {
-  display: inline-block;
-  padding: .08em .5em;
-  border: 1px solid var(--warn-line);
-  border-radius: 3px;
-  background: var(--warn-bg);
-  color: #7a4a00;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: .55rem 1rem;
+  border: 1px solid #8a5a00;
+  border-radius: 4px;
+  background: #f0b429;
+  color: #2b1a00;
   font-weight: 700;
   text-decoration: none;
-  line-height: 1.5;
+  line-height: 1.3;
+  white-space: nowrap;
+  box-sizing: border-box;
 }
 .buy::after { content: "\2197"; margin-left: .25em; font-weight: 400; }
 .buy:hover, .buy:focus-visible {
@@ -364,9 +374,56 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
 
 .sns { font-size: .82rem; margin: 0 0 .7rem; }
 .disclosure { font-size: .82rem; margin: 0 0 .7rem; }
-.affiliate-search { margin: 2rem 0; }
-.affiliate-search .link-list { padding-left: 1.2rem; }
-.affiliate-search .buy { margin: .15rem 0; }
+.affiliate-search { margin: 2rem 0; scroll-margin-top: 5.5rem; }
+.affiliate-search .lookup__input { width: min(100%, 28rem); min-height: 44px; }
+.amazon-jump {
+  margin: 1.2rem 0 1.6rem;
+  padding: .75rem .9rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--navy);
+  font-size: .95rem;
+}
+.amazon-part-list {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .85rem;
+}
+.amazon-part-card {
+  margin: 0;
+  padding: .9rem 1rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #fff;
+}
+.amazon-part-card[hidden] { display: none !important; }
+.amazon-part-card__id {
+  margin: 0 0 .25rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--fg-strong);
+}
+.amazon-part-card__models {
+  margin: 0 0 .75rem;
+  font-size: .86rem;
+  color: var(--muted-on-surface);
+  overflow-wrap: anywhere;
+}
+.buy--block { display: flex; width: 100%; }
+.buy--table {
+  display: flex;
+  width: 100%;
+  max-width: 100%;
+  min-height: 40px;
+  padding: .4rem .3rem;
+  font-size: .78rem;
+}
+@media (min-width: 720px) {
+  .amazon-part-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 .note, .copy { font-size: .78rem; color: var(--muted); margin: 0 0 .5rem; }
 
 .gnav {
@@ -579,6 +636,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
 }
 .lookup__input {
   width: min(100%, 28rem);
+  min-height: 44px;
   padding: .55rem .7rem;
   border: 1px solid var(--line);
   border-radius: 3px;
@@ -607,3 +665,85 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
 }
 .sources ul { margin: 0; padding-left: 1.2rem; }
 .sources a { word-break: break-all; }
+
+.compat-cards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .9rem;
+  margin: 1rem 0 0;
+  min-width: 0;
+  max-width: 100%;
+}
+.compat-card {
+  display: grid;
+  gap: .4rem;
+  min-width: 0;
+  max-width: 100%;
+  padding: .95rem 1rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #fff;
+}
+.compat-card > * { min-width: 0; max-width: 100%; }
+.compat-card[hidden],
+.compat-table tr[hidden] { display: none !important; }
+.compat-card__head {
+  display: flex;
+  justify-content: space-between;
+  gap: .75rem;
+  align-items: baseline;
+}
+.compat-card__maker { margin: 0; font-weight: 700; color: var(--fg-strong); }
+.compat-card__fit {
+  margin: 0;
+  font-size: .82rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+.compat-card__model,
+.compat-card__part,
+.compat-card__kind,
+.compat-card__notes,
+.compat-card__source,
+.compat-card__cta { margin: 0; }
+.compat-card__k {
+  display: inline-block;
+  min-width: 4.5em;
+  color: var(--muted-on-surface);
+  font-size: .82rem;
+  font-weight: 700;
+}
+.compat-card__model { font-size: 1.12rem; font-weight: 700; color: var(--fg-strong); }
+.compat-card__part { font-size: 1rem; }
+.compat-part { font-weight: 700; }
+.compat-card__kind, .compat-card__notes, .compat-card__source { font-size: .86rem; color: var(--muted-on-surface); }
+.compat-card__notes { line-height: 1.55; }
+.compat-card__source a { font-weight: 700; }
+.compat-card__cta { margin-top: .35rem; }
+.compat-table__notes { min-width: 0; }
+.compat-table__maker,
+.compat-table__model,
+.compat-table__meta,
+.compat-table__date { display: block; }
+.compat-table__model { font-weight: 700; margin-top: .15rem; }
+.compat-table__meta,
+.compat-table__date { margin-top: .25rem; color: var(--muted); font-size: .78rem; }
+.table-wrap--lookup { overflow-x: hidden; max-width: 100%; }
+.amazon-part-list, .amazon-part-card { min-width: 0; max-width: 100%; }
+
+@media (max-width: 899px) {
+  .table-wrap--lookup { display: none; }
+}
+
+@media (min-width: 900px) {
+  .compat-cards { display: none; }
+  .compat-table { table-layout: fixed; width: 100%; max-width: 100%; }
+  .compat-table th, .compat-table td { padding: .55rem .5rem; }
+  .compat-table th:nth-child(1), .compat-table td:nth-child(1) { width: 14%; }
+  .compat-table th:nth-child(2), .compat-table td:nth-child(2) { width: 18%; }
+  .compat-table th:nth-child(3), .compat-table td:nth-child(3) { width: 8%; }
+  .compat-table th:nth-child(4), .compat-table td:nth-child(4) { width: 24%; }
+  .compat-table th:nth-child(5), .compat-table td:nth-child(5) { width: 22%; }
+  .compat-table th:nth-child(6), .compat-table td:nth-child(6) { width: 14%; }
+  .compat-table .compat-table__cta { white-space: nowrap; }
+}
