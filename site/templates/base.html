@@ -23,13 +23,22 @@
 <link rel="stylesheet" href="/styles.css">
 <script type="application/ld+json">{{jsonLd}}</script>
 </head>
-<body>
+<body class="{{bodyClass}}" data-amazon-id="{{associateTag}}" data-affiliate="{{affiliateOn}}">
 <header class="site-header">
   <div class="site-header__inner">
-    <a class="site-name" href="/">{{siteName}}</a>
-    <nav class="gnav" aria-label="サイト内メニュー">{{nav}}</nav>
+    <a class="logo" href="/">
+      <span class="logo__mark" aria-hidden="true">{{logoMark}}</span>
+      <span class="logo__name">{{siteName}}</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+      <span class="nav-toggle__bars" aria-hidden="true">{{menuIcon}}</span>
+      <span class="visually-hidden">メニュー</span>
+    </button>
+    <nav class="gnav" id="site-nav" aria-label="サイト内メニュー">{{nav}}</nav>
   </div>
 </header>
+
+{{hero}}
 
 <div class="l-wrap">
   <main class="l-main">
@@ -47,7 +56,7 @@
     {{disclosure}}
     <p class="note">
       掲載している適合情報は、メーカー公式の一次情報で確認できたものだけです。
-      価格・在庫は扱いません。最新の適合は各メーカーの公式ページでご確認ください。
+      最新の適合は各メーカーの公式ページでご確認ください。
     </p>
     <p class="copy">&copy; {{year}} {{siteName}}</p>
   </div>
@@ -71,6 +80,15 @@
   };
   addEventListener('resize', mark);
   mark();
+})();
+(function () {
+  var btn = document.querySelector('[data-nav-toggle]');
+  var nav = document.getElementById('site-nav');
+  if (!btn || !nav) return;
+  btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
 })();
 </script>
 {{lookupScript}}
