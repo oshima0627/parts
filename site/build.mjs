@@ -27,6 +27,7 @@ const CAT_UI = {
   'toothbrush-head': { short: '電動歯ブラシ', icon: 'brush', makers: 'パナソニック ドルツ' },
   'vacuum-bag': { short: '掃除機', icon: 'vacuum', makers: 'パナソニック・日立・三菱電機' },
   'humidifier-filter': { short: '加湿器', icon: 'humidifier', makers: 'ダイニチ・パナソニック・シャープ' },
+  'robot-vacuum-parts': { short: 'ロボット掃除機', icon: 'robot', makers: 'アイロボット・Roborock・Anker Eufy' },
 };
 
 const PICKUP_IDS = [
@@ -57,6 +58,7 @@ function icon(name, size = 18, color = 'currentColor', sw = 2) {
     brush: '<path d="M6 21 15 12"/><path d="M14 6 18 10"/><path d="m15 5 3-2 3 3-2 3"/><path d="M13 7 17 11"/>',
     vacuum: '<rect x="5" y="5" width="14" height="15" rx="2"/><circle cx="12" cy="12" r="3.5"/><path d="M9 5V3h6v2"/>',
     humidifier: '<path d="M8 20h8a3 3 0 0 0 3-3v-5H5v5a3 3 0 0 0 3 3z"/><path d="M9 12V8.5A3 3 0 0 1 12 5.5 3 3 0 0 1 15 8.5V12"/><path d="M8 3.5c.6.7.6 1.6 0 2.3M12 2.8c.6.7.6 1.6 0 2.3M16 3.5c.6.7.6 1.6 0 2.3"/>',
+    robot: '<circle cx="12" cy="13" r="7.5"/><circle cx="12" cy="13" r="2.4"/><path d="M12 5.5V3.8"/><circle cx="12" cy="3.2" r=".7" fill="CUR"/><path d="M7.2 18.8 5.8 21M16.8 18.8 18.2 21"/>',
     check: '<path d="m5 12 4.5 4.5L19 7"/>',
     shield: '<path d="M12 3 5 6v6c0 4.5 3 7.8 7 9 4-1.2 7-4.5 7-9V6l-7-3z"/><path d="m9 12 2 2 4-4"/>',
     arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
