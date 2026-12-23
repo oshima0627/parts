@@ -32,6 +32,7 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
     'styles.css',
     'lookup.js',
     'data/lookup.json',
+    'parts-index.json',
   ]) {
     assert.ok(fs.existsSync(path.join(DIST, rel)), `missing ${rel}`);
   }
@@ -82,6 +83,11 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
 
   const lookup = JSON.parse(fs.readFileSync(path.join(DIST, 'data/lookup.json'), 'utf8'));
   assert.equal(lookup.records.length, 349);
+  const partsIndex = JSON.parse(fs.readFileSync(path.join(DIST, 'parts-index.json'), 'utf8'));
+  assert.equal(partsIndex.records.length, 349);
+  assert.ok(partsIndex.records.some((r) => r.model === 'KI-TX100'));
+  assert.ok(partsIndex.records.some((r) => r.model === 'MK206SMX'));
+  assert.ok(partsIndex.records.some((r) => r.model === 'MC-PJ25A'));
 
   const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/site.json'), 'utf8'));
   assert.equal(site.associateTag, 'nexeedparts-22');
@@ -125,13 +131,50 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
 
   const waterHtml = fs.readFileSync(path.join(DIST, 'water-purifier-cartridge/index.html'), 'utf8');
   assert.match(waterHtml, /k=MKC\.SMX&(?:amp;)?tag=nexeedparts-22/);
-  assert.match(waterHtml, /class="compat-card"/);
-  assert.match(waterHtml, /buy buy--block/);
+  assert.match(waterHtml, /compat-card/);
+  assert.match(waterHtml, /buy amz/);
   assert.match(waterHtml, /本体型番/);
   assert.match(waterHtml, /class="compat-table__notes"/);
 
   const topHtml = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
-  assert.equal([...topHtml.matchAll(/data-lookup-id="/g)].length, 698);
+  const topIds = [...topHtml.matchAll(/data-lookup-id="/g)];
+  assert.ok(topIds.length >= 8 && topIds.length <= 12, `トップの初期表示件数 ${topIds.length}`);
+  assert.ok(topIds.length < 349, 'トップに全349件の生テーブルを出してはいけない');
+  assert.match(topHtml, /data-dash/);
+  assert.match(topHtml, /data-index="\/parts-index.json"/);
+  assert.match(topHtml, /適合パーツを調べる/);
+  assert.match(topHtml, /data-quick-model="KI-TX100"/);
+  assert.match(topHtml, /data-quick-model="MCK907A"/);
+  assert.match(topHtml, /data-quick-model="MK206SMX"/);
+  assert.match(topHtml, /data-quick-model="EW-DT88"/);
+  assert.match(topHtml, /data-quick-model="MC-PJ25A"/);
+  assert.match(topHtml, /id="model-guide"/);
+  assert.match(topHtml, /全349件収録/);
+  assert.match(topHtml, /94件/);
+  assert.match(topHtml, /81件/);
+  assert.match(topHtml, /89件/);
+  assert.match(topHtml, /85件/);
+  assert.match(topHtml, /品番指定で買い間違い防止/);
+  assert.doesNotMatch(topHtml, /最大10%/);
+  assert.match(topHtml, /&copy; 2026 型番パーツ帳/);
+  assert.doesNotMatch(topHtml, /Nexeed Lab/);
+  assert.match(topHtml, /<p class="copy">&copy; 2026 型番パーツ帳<\/p>/);
+
+  for (const rel of [
+    'index.html',
+    'about/index.html',
+    'privacy/index.html',
+    'sitemap/index.html',
+    'water-purifier-cartridge/index.html',
+    'water-purifier-cartridge/torayvino-cartridge-lookup/index.html',
+  ]) {
+    const html = fs.readFileSync(path.join(DIST, rel), 'utf8');
+    assert.match(html, /class="logo"/, `${rel} に Plan A ロゴがない`);
+    assert.match(html, /型番の確認方法/, `${rel} に型番確認リンクがない`);
+    assert.match(html, /<p class="copy">&copy; 2026 型番パーツ帳<\/p>/, `${rel} のコピーライトが不正`);
+    const footer = html.slice(html.indexOf('<footer'));
+    assert.doesNotMatch(footer, /Nexeed Lab|大島 直孝/, `${rel} のフッタに運営者名がある`);
+  }
 
   const articleHtml = fs.readFileSync(
     path.join(DIST, 'water-purifier-cartridge/torayvino-cartridge-lookup/index.html'),
@@ -147,6 +190,28 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
   assert.match(about, /Amazonアソシエイト・プログラムに参加しています/);
   assert.doesNotMatch(about, /現時点では各プログラムの識別子が未設定のため、広告リンクは出していません/);
   assert.match(about, /楽天アフィリエイトともしもアフィリエイトの識別子は未設定/);
+});
+
+test('契約A3の禁止語を公開UIと記事・データ周辺に置かない', () => {
+  const built = spawnSync(process.execPath, ['build.mjs'], { cwd: ROOT, encoding: 'utf8' });
+  assert.equal(built.status, 0, built.stderr || built.stdout);
+  const prohibited = ['価格', '在庫', '送料', 'セール', '割引', '安い', '¥', '最大10%', '送料無料'];
+  const files = [
+    ...walk(path.join(DIST)).filter((f) => /\.(html|css|js|json|txt|xml)$/.test(f)),
+    ...walk(path.join(ROOT, 'content/articles')),
+    ...walk(path.join(ROOT, 'content/pages')),
+    ...walk(path.join(ROOT, 'content/categories')),
+    path.join(ROOT, 'content/site.json'),
+    path.join(ROOT, 'templates/base.html'),
+  ];
+  for (const file of files) {
+    const text = fs.readFileSync(file, 'utf8');
+    for (const word of prohibited) {
+      assert.equal(text.includes(word), false, `${file} に禁止語「${word}」がある`);
+    }
+    const yenHits = [...text.matchAll(/円/g)];
+    assert.equal(yenHits.length, 0, `${file} に「円」がある`);
+  }
 });
 
 test('リポジトリの公開コンテンツに捏造の商品識別子や価格を置かない', () => {
