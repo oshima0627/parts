@@ -1,0 +1,1727 @@
+{
+  "schemaVersion": 1,
+  "category": "humidifier-filter",
+  "updated": "2026-12-23",
+  "records": [
+    {
+      "id": "dainichi-hd-rx326-h060517",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-RX326"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060517",
+        "name": "抗菌気化フィルター"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-RX326）に、抗菌気化フィルターの商品コード H060517 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/rx2026/",
+        "title": "RX TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-rx326-h060523",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-RX326"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060523",
+        "name": "カンタン取替えフィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-RX326）に、カンタン取替えフィルター（2個入り）の商品コード H060523 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/rx2026/",
+        "title": "RX TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-n326-h060517",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-N326"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060517",
+        "name": "抗菌気化フィルター"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-N326）に、抗菌気化フィルターの商品コード H060517 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/n2026/",
+        "title": "N TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-n326-h060523",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-N326"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060523",
+        "name": "カンタン取替えフィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-N326）に、カンタン取替えフィルター（2個入り）の商品コード H060523 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/n2026/",
+        "title": "N TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-n526-h060518",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-N526"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060518",
+        "name": "抗菌気化フィルター"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-N526・HD-N726・HD-N926）に、抗菌気化フィルターの商品コード H060518 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/n2026/",
+        "title": "N TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-n526-h060524",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-N526"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060524",
+        "name": "カンタン取替えフィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-N526・HD-N726・HD-N926）に、カンタン取替えフィルター（2個入り）の商品コード H060524 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/n2026/",
+        "title": "N TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-n726-h060518",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-N726"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060518",
+        "name": "抗菌気化フィルター"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-N526・HD-N726・HD-N926）に、抗菌気化フィルターの商品コード H060518 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/n2026/",
+        "title": "N TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-n726-h060524",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-N726"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060524",
+        "name": "カンタン取替えフィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-N526・HD-N726・HD-N926）に、カンタン取替えフィルター（2個入り）の商品コード H060524 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/n2026/",
+        "title": "N TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-n926-h060518",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-N926"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060518",
+        "name": "抗菌気化フィルター"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-N526・HD-N726・HD-N926）に、抗菌気化フィルターの商品コード H060518 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/n2026/",
+        "title": "N TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-n926-h060524",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-N926"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060524",
+        "name": "カンタン取替えフィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-N526・HD-N726・HD-N926）に、カンタン取替えフィルター（2個入り）の商品コード H060524 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/n2026/",
+        "title": "N TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-rxt526-h060518",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-RXT526"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060518",
+        "name": "抗菌気化フィルター"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-RXT526・HD-RXC500C）に、抗菌気化フィルターの商品コード H060518 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/rxt2026/",
+        "title": "RXT・RXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-rxt526-h060524",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-RXT526"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060524",
+        "name": "カンタン取替えフィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-RXT526・HD-RXC500C）に、カンタン取替えフィルター（2個入り）の商品コード H060524 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/rxt2026/",
+        "title": "RXT・RXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-rxc500c-h060518",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-RXC500C"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060518",
+        "name": "抗菌気化フィルター"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-RXT526・HD-RXC500C）に、抗菌気化フィルターの商品コード H060518 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/rxt2026/",
+        "title": "RXT・RXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-rxc500c-h060524",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-RXC500C"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060524",
+        "name": "カンタン取替えフィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-RXT526・HD-RXC500C）に、カンタン取替えフィルター（2個入り）の商品コード H060524 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/rxt2026/",
+        "title": "RXT・RXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-rxt726-h060518",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-RXT726"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060518",
+        "name": "抗菌気化フィルター"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-RXT726・HD-RXT926・HD-RXC700C・HD-RXC900C）に、抗菌気化フィルターの商品コード H060518 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/rxt2026/",
+        "title": "RXT・RXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-rxt726-h060524",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-RXT726"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060524",
+        "name": "カンタン取替えフィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-RXT726・HD-RXT926・HD-RXC700C・HD-RXC900C）に、カンタン取替えフィルター（2個入り）の商品コード H060524 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/rxt2026/",
+        "title": "RXT・RXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-rxt926-h060518",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-RXT926"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060518",
+        "name": "抗菌気化フィルター"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-RXT726・HD-RXT926・HD-RXC700C・HD-RXC900C）に、抗菌気化フィルターの商品コード H060518 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/rxt2026/",
+        "title": "RXT・RXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-rxt926-h060524",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-RXT926"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060524",
+        "name": "カンタン取替えフィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-RXT726・HD-RXT926・HD-RXC700C・HD-RXC900C）に、カンタン取替えフィルター（2個入り）の商品コード H060524 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/rxt2026/",
+        "title": "RXT・RXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-rxc700c-h060518",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-RXC700C"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060518",
+        "name": "抗菌気化フィルター"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-RXT726・HD-RXT926・HD-RXC700C・HD-RXC900C）に、抗菌気化フィルターの商品コード H060518 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/rxt2026/",
+        "title": "RXT・RXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-rxc700c-h060524",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-RXC700C"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060524",
+        "name": "カンタン取替えフィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-RXT726・HD-RXT926・HD-RXC700C・HD-RXC900C）に、カンタン取替えフィルター（2個入り）の商品コード H060524 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/rxt2026/",
+        "title": "RXT・RXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-rxc900c-h060518",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-RXC900C"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060518",
+        "name": "抗菌気化フィルター"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-RXT726・HD-RXT926・HD-RXC700C・HD-RXC900C）に、抗菌気化フィルターの商品コード H060518 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/rxt2026/",
+        "title": "RXT・RXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-rxc900c-h060524",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-RXC900C"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060524",
+        "name": "カンタン取替えフィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（HD-RXT726・HD-RXT926・HD-RXC700C・HD-RXC900C）に、カンタン取替えフィルター（2個入り）の商品コード H060524 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/rxt2026/",
+        "title": "RXT・RXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-lx1026-h060520",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-LX1026"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060520",
+        "name": "抗菌気化フィルター"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（LX・LXC TYPE【2026年モデル】）に、抗菌気化フィルターの商品コード H060520 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/lx2026/",
+        "title": "LX・LXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-lx1026-h060522",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-LX1026"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060522",
+        "name": "カンタン取替えフィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（LX・LXC TYPE【2026年モデル】）に、カンタン取替えフィルター（2個入り）の商品コード H060522 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/lx2026/",
+        "title": "LX・LXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-lx1226-h060520",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-LX1226"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060520",
+        "name": "抗菌気化フィルター"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（LX・LXC TYPE【2026年モデル】）に、抗菌気化フィルターの商品コード H060520 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/lx2026/",
+        "title": "LX・LXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-lx1226-h060522",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-LX1226"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060522",
+        "name": "カンタン取替えフィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（LX・LXC TYPE【2026年モデル】）に、カンタン取替えフィルター（2個入り）の商品コード H060522 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/lx2026/",
+        "title": "LX・LXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-lxc1000e-h060520",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-LXC1000E"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060520",
+        "name": "抗菌気化フィルター"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（LX・LXC TYPE【2026年モデル】）に、抗菌気化フィルターの商品コード H060520 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/lx2026/",
+        "title": "LX・LXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-lxc1000e-h060522",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-LXC1000E"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060522",
+        "name": "カンタン取替えフィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（LX・LXC TYPE【2026年モデル】）に、カンタン取替えフィルター（2個入り）の商品コード H060522 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/lx2026/",
+        "title": "LX・LXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-lxc1200e-h060520",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-LXC1200E"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060520",
+        "name": "抗菌気化フィルター"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（LX・LXC TYPE【2026年モデル】）に、抗菌気化フィルターの商品コード H060520 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/lx2026/",
+        "title": "LX・LXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-lxc1200e-h060522",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-LXC1200E"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060522",
+        "name": "カンタン取替えフィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（LX・LXC TYPE【2026年モデル】）に、カンタン取替えフィルター（2個入り）の商品コード H060522 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/lx2026/",
+        "title": "LX・LXC TYPE【2026年モデル】 | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-pn156-h060519",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-PN156"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060519",
+        "name": "抗菌気化フィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（PN・PC TYPE パワフルモデル）に、抗菌気化フィルター（2個入り）の商品コード H060519 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/pn2026/",
+        "title": "PN・PC TYPE パワフルモデル | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-pn156-h060525",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-PN156"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060525",
+        "name": "カンタン取替えフィルター（4個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（PN・PC TYPE パワフルモデル）に、カンタン取替えフィルター（4個入り）の商品コード H060525 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/pn2026/",
+        "title": "PN・PC TYPE パワフルモデル | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-pn186-h060519",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-PN186"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060519",
+        "name": "抗菌気化フィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（PN・PC TYPE パワフルモデル）に、抗菌気化フィルター（2個入り）の商品コード H060519 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/pn2026/",
+        "title": "PN・PC TYPE パワフルモデル | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-pn186-h060525",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-PN186"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060525",
+        "name": "カンタン取替えフィルター（4個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（PN・PC TYPE パワフルモデル）に、カンタン取替えフィルター（4個入り）の商品コード H060525 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/pn2026/",
+        "title": "PN・PC TYPE パワフルモデル | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-pn246-h060519",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-PN246"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060519",
+        "name": "抗菌気化フィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（PN・PC TYPE パワフルモデル）に、抗菌気化フィルター（2個入り）の商品コード H060519 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/pn2026/",
+        "title": "PN・PC TYPE パワフルモデル | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-pn246-h060525",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-PN246"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060525",
+        "name": "カンタン取替えフィルター（4個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（PN・PC TYPE パワフルモデル）に、カンタン取替えフィルター（4個入り）の商品コード H060525 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/pn2026/",
+        "title": "PN・PC TYPE パワフルモデル | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-pc1500h-h060519",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-PC1500H"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060519",
+        "name": "抗菌気化フィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（PN・PC TYPE パワフルモデル）に、抗菌気化フィルター（2個入り）の商品コード H060519 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/pn2026/",
+        "title": "PN・PC TYPE パワフルモデル | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-pc1500h-h060525",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-PC1500H"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060525",
+        "name": "カンタン取替えフィルター（4個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（PN・PC TYPE パワフルモデル）に、カンタン取替えフィルター（4個入り）の商品コード H060525 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/pn2026/",
+        "title": "PN・PC TYPE パワフルモデル | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-pc1800h-h060519",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-PC1800H"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060519",
+        "name": "抗菌気化フィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（PN・PC TYPE パワフルモデル）に、抗菌気化フィルター（2個入り）の商品コード H060519 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/pn2026/",
+        "title": "PN・PC TYPE パワフルモデル | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-pc1800h-h060525",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-PC1800H"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060525",
+        "name": "カンタン取替えフィルター（4個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（PN・PC TYPE パワフルモデル）に、カンタン取替えフィルター（4個入り）の商品コード H060525 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/pn2026/",
+        "title": "PN・PC TYPE パワフルモデル | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-pc2400h-h060519",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-PC2400H"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060519",
+        "name": "抗菌気化フィルター（2個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（PN・PC TYPE パワフルモデル）に、抗菌気化フィルター（2個入り）の商品コード H060519 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/pn2026/",
+        "title": "PN・PC TYPE パワフルモデル | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "dainichi-hd-pc2400h-h060525",
+      "appliance": {
+        "maker": "ダイニチ工業",
+        "model": "HD-PC2400H"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ダイニチ工業",
+        "partNumber": "H060525",
+        "name": "カンタン取替えフィルター（4個入り）"
+      },
+      "fit": "compatible",
+      "notes": "ダイニチ工業公式の製品紹介ページの別売部品表（PN・PC TYPE パワフルモデル）に、カンタン取替えフィルター（4個入り）の商品コード H060525 が記載されている。",
+      "source": {
+        "url": "https://www.dainichi-net.co.jp/products/humidifier/lineup/pn2026/",
+        "title": "PN・PC TYPE パワフルモデル | 加湿器 | 製品紹介 | ダイニチ工業株式会社 - Dainichi",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kx07d-fe-zke07",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KX07D"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZKE07",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZKE07 加湿フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KX07D が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZKE07.html",
+        "title": "FE-ZKE07 概要 - 加湿フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kx05d-fe-zke07",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KX05D"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZKE07",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZKE07 加湿フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KX05D が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZKE07.html",
+        "title": "FE-ZKE07 概要 - 加湿フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kf07d-fe-zke07",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KF07D"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZKE07",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZKE07 加湿フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KF07D が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZKE07.html",
+        "title": "FE-ZKE07 概要 - 加湿フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kxy07-fe-zke07",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KXY07"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZKE07",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZKE07 加湿フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KXY07 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZKE07.html",
+        "title": "FE-ZKE07 概要 - 加湿フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kxy05-fe-zke07",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KXY05"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZKE07",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZKE07 加湿フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KXY05 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZKE07.html",
+        "title": "FE-ZKE07 概要 - 加湿フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kxy07y-fe-zke07",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KXY07Y"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZKE07",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZKE07 加湿フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KXY07Y が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZKE07.html",
+        "title": "FE-ZKE07 概要 - 加湿フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kx07c-fe-zke07",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KX07C"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZKE07",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZKE07 加湿フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KX07C が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZKE07.html",
+        "title": "FE-ZKE07 概要 - 加湿フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kx05c-fe-zke07",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KX05C"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZKE07",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZKE07 加湿フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KX05C が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZKE07.html",
+        "title": "FE-ZKE07 概要 - 加湿フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kf07c-fe-zke07",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KF07C"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZKE07",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZKE07 加湿フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KF07C が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZKE07.html",
+        "title": "FE-ZKE07 概要 - 加湿フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kxf15-fe-zee10",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KXF15"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZEE10",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZEE10 加湿フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KXF15 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZEE10.html",
+        "title": "FE-ZEE10 概要 - 加湿フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kfe15-fe-zee10",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KFE15"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZEE10",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZEE10 加湿フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KFE15 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZEE10.html",
+        "title": "FE-ZEE10 概要 - 加湿フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kfe10-fe-zee10",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KFE10"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZEE10",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZEE10 加湿フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KFE10 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZEE10.html",
+        "title": "FE-ZEE10 概要 - 加湿フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kxp23-fe-zpe23",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KXP23"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZPE23",
+        "name": "加湿フィルター（白）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZPE23 加湿フィルター（白））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KXP23 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZPE23.html",
+        "title": "FE-ZPE23 概要 - 加湿フィルター（白） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kxp20-fe-zpe23",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KXP20"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZPE23",
+        "name": "加湿フィルター（白）"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZPE23 加湿フィルター（白））にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KXP20 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZPE23.html",
+        "title": "FE-ZPE23 概要 - 加湿フィルター（白） | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kxf07-fe-zde05",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KXF07"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZDE05",
+        "name": "加湿機交換フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZDE05 加湿機交換フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KXF07 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZDE05.html",
+        "title": "FE-ZDE05 概要 - 加湿機交換フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kxf05-fe-zde05",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KXF05"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZDE05",
+        "name": "加湿機交換フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZDE05 加湿機交換フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KXF05 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZDE05.html",
+        "title": "FE-ZDE05 概要 - 加湿機交換フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kxj07-fe-zge07",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KXJ07"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZGE07",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZGE07 加湿フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KXJ07 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZGE07.html",
+        "title": "FE-ZGE07 概要 - 加湿フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kxh07-fe-zge07",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KXH07"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZGE07",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZGE07 加湿フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KXH07 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZGE07.html",
+        "title": "FE-ZGE07 概要 - 加湿フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kxg07-fe-zge07",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KXG07"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZGE07",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZGE07 加湿フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KXG07 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZGE07.html",
+        "title": "FE-ZGE07 概要 - 加湿フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kxj05-fe-zge05",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KXJ05"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZGE05",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZGE05 加湿フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KXJ05 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZGE05.html",
+        "title": "FE-ZGE05 概要 - 加湿フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kxh05-fe-zge05",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KXH05"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZGE05",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZGE05 加湿フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KXH05 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZGE05.html",
+        "title": "FE-ZGE05 概要 - 加湿フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "panasonic-fe-kxg05-fe-zge05",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "FE-KXG05"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "FE-ZGE05",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（FE-ZGE05 加湿フィルター）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 FE-KXG05 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/FE-ZGE05.html",
+        "title": "FE-ZGE05 概要 - 加湿フィルター | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-t55-hv-fh7",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-T55"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "HV-FH7",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-T55 で検索した結果ページ）に「加湿フィルター」形名 HV-FH7 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-T55",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-t75-hv-fh7",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-T75"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "HV-FH7",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-T75 で検索した結果ページ）に「加湿フィルター」形名 HV-FH7 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-T75",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-s55-hv-fh7",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-S55"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "HV-FH7",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-S55 で検索した結果ページ）に「加湿フィルター」形名 HV-FH7 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-S55",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-s75-hv-fh7",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-S75"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "HV-FH7",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-S75 で検索した結果ページ）に「加湿フィルター」形名 HV-FH7 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-S75",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-r55-hv-fh7",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-R55"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "HV-FH7",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-R55 で検索した結果ページ）に「加湿フィルター」形名 HV-FH7 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-R55",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-r75-hv-fh7",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-R75"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "HV-FH7",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-R75 で検索した結果ページ）に「加湿フィルター」形名 HV-FH7 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-R75",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-p55-hv-fh7",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-P55"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "HV-FH7",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-P55 で検索した結果ページ）に「加湿フィルター」形名 HV-FH7 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-P55",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-p75-hv-fh7",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-P75"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "HV-FH7",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-P75 で検索した結果ページ）に「加湿フィルター」形名 HV-FH7 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-P75",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-l55-hv-fh7",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-L55"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "HV-FH7",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-L55 で検索した結果ページ）に「加湿フィルター」形名 HV-FH7 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-L55",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-l75-hv-fh7",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-L75"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "HV-FH7",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-L75 で検索した結果ページ）に「加湿フィルター」形名 HV-FH7 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-L75",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-h55-hv-fh7",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-H55"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "HV-FH7",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-H55 で検索した結果ページ）に「加湿フィルター」形名 HV-FH7 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-H55",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-h75-hv-fh7",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-H75"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "HV-FH7",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-H75 で検索した結果ページ）に「加湿フィルター」形名 HV-FH7 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-H75",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-r120-hv-fr12",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-R120"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "HV-FR12",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-R120 で検索した結果ページ）に「加湿フィルター」形名 HV-FR12 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-R120",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-p30-hv-fy3",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-P30"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "HV-FY3",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-P30 で検索した結果ページ）に「加湿フィルター」形名 HV-FY3 として掲載。同ページの備考：交換目安：8シーズン（約48ヵ月）※HV-FS3の代用品。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-P30",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-l30-hv-fy3",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-L30"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "HV-FY3",
+        "name": "加湿フィルター"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-L30 で検索した結果ページ）に「加湿フィルター」形名 HV-FY3 として掲載。同ページの備考：交換目安：8シーズン（約48ヵ月）※HV-FS3の代用品。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-L30",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-t55-fz-ag01k1",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-T55"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-AG01K1",
+        "name": "Ag+イオンカートリッジ（1個）"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-T55 で検索した結果ページ）に「Ag+イオンカートリッジ（1個）」形名 FZ-AG01K1 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-T55",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-t75-fz-ag01k1",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-T75"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-AG01K1",
+        "name": "Ag+イオンカートリッジ（1個）"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-T75 で検索した結果ページ）に「Ag+イオンカートリッジ（1個）」形名 FZ-AG01K1 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-T75",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-s55-fz-ag01k1",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-S55"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-AG01K1",
+        "name": "Ag+イオンカートリッジ（1個）"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-S55 で検索した結果ページ）に「Ag+イオンカートリッジ（1個）」形名 FZ-AG01K1 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-S55",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-s75-fz-ag01k1",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-S75"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-AG01K1",
+        "name": "Ag+イオンカートリッジ（1個）"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-S75 で検索した結果ページ）に「Ag+イオンカートリッジ（1個）」形名 FZ-AG01K1 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-S75",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-r120-fz-ag01k1",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-R120"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-AG01K1",
+        "name": "Ag+イオンカートリッジ（1個）"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-R120 で検索した結果ページ）に「Ag+イオンカートリッジ（1個）」形名 FZ-AG01K1 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-R120",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-p55-fz-ag01k1",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-P55"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-AG01K1",
+        "name": "Ag+イオンカートリッジ（1個）"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-P55 で検索した結果ページ）に「Ag+イオンカートリッジ（1個）」形名 FZ-AG01K1 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-P55",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    },
+    {
+      "id": "sharp-hv-p75-fz-ag01k1",
+      "appliance": {
+        "maker": "シャープ",
+        "model": "HV-P75"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "シャープ",
+        "partNumber": "FZ-AG01K1",
+        "name": "Ag+イオンカートリッジ（1個）"
+      },
+      "fit": "compatible",
+      "notes": "シャープ公式サポート「別売オプション品詳細」（本体形名 HV-P75 で検索した結果ページ）に「Ag+イオンカートリッジ（1個）」形名 FZ-AG01K1 として掲載。",
+      "source": {
+        "url": "https://jp.sharp/support/humid_con/option_result.html?productId=HV-P75",
+        "title": "別売オプション品詳細│加湿器│サポート・お問い合わせ：シャープ",
+        "verifiedOn": "2026-12-23"
+      }
+    }
+  ]
+}

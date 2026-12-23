@@ -51,6 +51,9 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
   assert.match(sitemap, /toothbrush-head\//);
   assert.match(sitemap, /toothbrush-head\/doltz-brush-head-lookup\//);
   assert.match(sitemap, /toothbrush-head\/pocket-slim-doltz-brush-lookup\//);
+  assert.match(sitemap, /humidifier-filter\//);
+  assert.match(sitemap, /humidifier-filter\/humidifier-filter-dainichi-lookup\//);
+  assert.match(sitemap, /humidifier-filter\/humidifier-filter-panasonic-sharp-lookup\//);
 
   const cat = fs.readFileSync(path.join(DIST, 'air-purifier-filter/index.html'), 'utf8');
   assert.doesNotMatch(cat, /noindex/);
@@ -81,13 +84,25 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
   assert.match(brush, /EW-DS42/);
   assert.match(brush, /EW-DM63/);
 
+  const humidifier = fs.readFileSync(path.join(DIST, 'humidifier-filter/index.html'), 'utf8');
+  assert.doesNotMatch(humidifier, /noindex/);
+  assert.match(humidifier, /data-lookup-count>86</);
+  assert.match(humidifier, /HD-RXT526/);
+  assert.match(humidifier, /H060518/);
+  assert.match(humidifier, /FE-KX07D/);
+  assert.match(humidifier, /FE-ZKE07/);
+  assert.match(humidifier, /HV-T55/);
+  assert.match(humidifier, /HV-FH7/);
+
   const lookup = JSON.parse(fs.readFileSync(path.join(DIST, 'data/lookup.json'), 'utf8'));
-  assert.equal(lookup.records.length, 349);
+  assert.equal(lookup.records.length, 435);
   const partsIndex = JSON.parse(fs.readFileSync(path.join(DIST, 'parts-index.json'), 'utf8'));
-  assert.equal(partsIndex.records.length, 349);
+  assert.equal(partsIndex.records.length, 435);
   assert.ok(partsIndex.records.some((r) => r.model === 'KI-TX100'));
   assert.ok(partsIndex.records.some((r) => r.model === 'MK206SMX'));
   assert.ok(partsIndex.records.some((r) => r.model === 'MC-PJ25A'));
+  assert.ok(partsIndex.records.some((r) => r.model === 'HD-RXT526'));
+  assert.ok(partsIndex.records.some((r) => r.model === 'HV-T55'));
 
   const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/site.json'), 'utf8'));
   assert.equal(site.associateTag, 'nexeedparts-22');
@@ -104,7 +119,9 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
     'air-purifier-filter/index.html',
     'vacuum-bag/index.html',
     'toothbrush-head/index.html',
+    'humidifier-filter/index.html',
     'water-purifier-cartridge/torayvino-cartridge-lookup/index.html',
+    'humidifier-filter/humidifier-filter-dainichi-lookup/index.html',
   ];
   for (const rel of pagesWithAmazon) {
     const html = fs.readFileSync(path.join(DIST, rel), 'utf8');
@@ -117,7 +134,10 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
     'air-purifier-filter/index.html',
     'vacuum-bag/index.html',
     'toothbrush-head/index.html',
+    'humidifier-filter/index.html',
     'water-purifier-cartridge/torayvino-cartridge-lookup/index.html',
+    'humidifier-filter/humidifier-filter-dainichi-lookup/index.html',
+    'humidifier-filter/humidifier-filter-panasonic-sharp-lookup/index.html',
   ]) {
     const html = fs.readFileSync(path.join(DIST, rel), 'utf8');
     assert.match(html, /tag=nexeedparts-22/, `${rel} に nexeedparts-22 の Amazon リンクがない`);
@@ -139,7 +159,7 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
   const topHtml = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
   const topIds = [...topHtml.matchAll(/data-lookup-id="/g)];
   assert.ok(topIds.length >= 8 && topIds.length <= 12, `トップの初期表示件数 ${topIds.length}`);
-  assert.ok(topIds.length < 349, 'トップに全349件の生テーブルを出してはいけない');
+  assert.ok(topIds.length < 435, 'トップに全435件の生テーブルを出してはいけない');
   assert.match(topHtml, /data-dash/);
   assert.match(topHtml, /data-index="\/parts-index.json"/);
   assert.match(topHtml, /適合パーツを調べる/);
@@ -149,11 +169,15 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
   assert.match(topHtml, /data-quick-model="EW-DT88"/);
   assert.match(topHtml, /data-quick-model="MC-PJ25A"/);
   assert.match(topHtml, /id="model-guide"/);
-  assert.match(topHtml, /全349件収録/);
+  assert.match(topHtml, /全435件収録/);
+  assert.match(topHtml, /5カテゴリ・主要メーカー対応/);
   assert.match(topHtml, /94件/);
   assert.match(topHtml, /81件/);
   assert.match(topHtml, /89件/);
   assert.match(topHtml, /85件/);
+  assert.match(topHtml, /86件/);
+  assert.match(topHtml, /加湿器フィルター/);
+  assert.match(topHtml, /href="\/humidifier-filter\/"/);
   assert.match(topHtml, /品番指定で買い間違い防止/);
   assert.doesNotMatch(topHtml, /最大10%/);
   assert.match(topHtml, /&copy; 2026 型番パーツ帳/);
