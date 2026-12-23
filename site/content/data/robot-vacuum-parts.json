@@ -1,0 +1,1579 @@
+{
+  "schemaVersion": 1,
+  "category": "robot-vacuum-parts",
+  "updated": "2026-12-24",
+  "records": [
+    {
+      "id": "irobot-combo-j9plus-4648034",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "combo j9+",
+        "name": "ルンバ コンボ j9+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4648034",
+        "name": "交換用紙パック（3枚）"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ コンボ j9シリーズ用アクセサリー」一覧で、4648034 交換用紙パック（3枚） の「対応機種」欄に機種表記「combo j9+」が表示されている（同欄の表示：combo j5+ / combo i5+ / combo j9+ / combo j9+SD / j9+ / s9+ / j7+ / i7+ / i5+ / i3+ / combo j7+ / 10 Max / 2 Essential）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_COMBO_J9_S/",
+        "title": "ルンバ コンボ j9シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-combo-j9plus-4787032",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "combo j9+",
+        "name": "ルンバ コンボ j9+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4787032",
+        "name": "ダストカットフィルター（3個）"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ コンボ j9シリーズ用アクセサリー」一覧で、4787032 ダストカットフィルター（3個） の「対応機種」欄に機種表記「combo j9+」が表示されている（同欄の表示：combo j9+ / combo j9+SD / combo j7+ / 10 Max）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_COMBO_J9_S/",
+        "title": "ルンバ コンボ j9シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-combo-j9plus-4787036",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "combo j9+",
+        "name": "ルンバ コンボ j9+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4787036",
+        "name": "マイクロファイバーモップパッド(2個) (HYPB)"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ コンボ j9シリーズ用アクセサリー」一覧で、4787036 マイクロファイバーモップパッド(2個) (HYPB) の「対応機種」欄に機種表記「combo j9+」が表示されている（同欄の表示：combo j9+ / combo j9+SD / combo j7+ / 10 Max）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_COMBO_J9_S/",
+        "title": "ルンバ コンボ j9シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-combo-j9plus-4812263",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "combo j9+",
+        "name": "ルンバ コンボ j9+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4812263",
+        "name": "交換パーツキット"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ コンボ j9シリーズ用アクセサリー」一覧で、4812263 交換パーツキット の「対応機種」欄に機種表記「combo j9+」が表示されている（同欄の表示：combo j9+ / combo j9+SD / combo j7+ / 10 Max）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_COMBO_J9_S/",
+        "title": "ルンバ コンボ j9シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-combo-j7plus-4648034",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "combo j7+",
+        "name": "ルンバ コンボ j7+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4648034",
+        "name": "交換用紙パック（3枚）"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ コンボ j7シリーズ用アクセサリー」一覧で、4648034 交換用紙パック（3枚） の「対応機種」欄に機種表記「combo j7+」が表示されている（同欄の表示：combo j5+ / combo i5+ / combo j9+ / combo j9+SD / j9+ / s9+ / j7+ / i7+ / i5+ / i3+ / combo j7+ / 10 Max / 2 Essential）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_COMBO_J7_S/",
+        "title": "ルンバ コンボ j7シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-combo-j7plus-4787032",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "combo j7+",
+        "name": "ルンバ コンボ j7+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4787032",
+        "name": "ダストカットフィルター（3個）"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ コンボ j7シリーズ用アクセサリー」一覧で、4787032 ダストカットフィルター（3個） の「対応機種」欄に機種表記「combo j7+」が表示されている（同欄の表示：combo j9+ / combo j9+SD / combo j7+ / 10 Max）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_COMBO_J7_S/",
+        "title": "ルンバ コンボ j7シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-combo-j7plus-4812263",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "combo j7+",
+        "name": "ルンバ コンボ j7+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4812263",
+        "name": "交換パーツキット"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ コンボ j7シリーズ用アクセサリー」一覧で、4812263 交換パーツキット の「対応機種」欄に機種表記「combo j7+」が表示されている（同欄の表示：combo j9+ / combo j9+SD / combo j7+ / 10 Max）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_COMBO_J7_S/",
+        "title": "ルンバ コンボ j7シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-combo-i5plus-4648034",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "combo i5+",
+        "name": "ルンバ コンボ i5+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4648034",
+        "name": "交換用紙パック（3枚）"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ コンボ i5シリーズ用アクセサリー」一覧で、4648034 交換用紙パック（3枚） の「対応機種」欄に機種表記「combo i5+」が表示されている（同欄の表示：combo j5+ / combo i5+ / combo j9+ / combo j9+SD / j9+ / s9+ / j7+ / i7+ / i5+ / i3+ / combo j7+ / 10 Max / 2 Essential）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_COMBO_I5_S/",
+        "title": "ルンバ コンボ i5シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-combo-i5plus-4651374",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "combo i5+",
+        "name": "ルンバ コンボ i5+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4651374",
+        "name": "ダストカットフィルター（3個）"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ コンボ i5シリーズ用アクセサリー」一覧で、4651374 ダストカットフィルター（3個） の「対応機種」欄に機種表記「combo i5+」が表示されている（同欄の表示：combo j5+ / combo i5+ / j9+ / j9 / j7+ / i7+ / i5+ / i3+ / combo j5 / j7 / i7 / i5 / i3 / i2 / e5）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_COMBO_I5_S/",
+        "title": "ルンバ コンボ i5シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-combo-i5plus-4747486",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "combo i5+",
+        "name": "ルンバ コンボ i5+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4747486",
+        "name": "交換パーツキット"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ コンボ i5シリーズ用アクセサリー」一覧で、4747486 交換パーツキット の「対応機種」欄に機種表記「combo i5+」が表示されている（同欄の表示：combo j5+ / combo i5+ / j9+ / j9 / j7+ / i7+ / i5+ / i3+ / combo j5 / j7 / i7 / i5 / i3 / i2 / e5）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_COMBO_I5_S/",
+        "title": "ルンバ コンボ i5シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-combo-i5plus-4822643",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "combo i5+",
+        "name": "ルンバ コンボ i5+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4822643",
+        "name": "床拭き用交換パーツキット"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ コンボ i5シリーズ用アクセサリー」一覧で、4822643 床拭き用交換パーツキット の「対応機種」欄に機種表記「combo i5+」が表示されている（同欄の表示：combo j5+ / combo i5+ / combo j5）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_COMBO_I5_S/",
+        "title": "ルンバ コンボ i5シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-i5plus-4648034",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "i5+",
+        "name": "ルンバ i5+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4648034",
+        "name": "交換用紙パック（3枚）"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ i シリーズ用アクセサリー」一覧で、4648034 交換用紙パック（3枚） の「対応機種」欄に機種表記「i5+」が表示されている（同欄の表示：combo j5+ / combo i5+ / combo j9+ / combo j9+SD / j9+ / s9+ / j7+ / i7+ / i5+ / i3+ / combo j7+ / 10 Max / 2 Essential）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_I_SERIES/",
+        "title": "ルンバ i シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-i5plus-4651374",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "i5+",
+        "name": "ルンバ i5+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4651374",
+        "name": "ダストカットフィルター（3個）"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ i シリーズ用アクセサリー」一覧で、4651374 ダストカットフィルター（3個） の「対応機種」欄に機種表記「i5+」が表示されている（同欄の表示：combo j5+ / combo i5+ / j9+ / j9 / j7+ / i7+ / i5+ / i3+ / combo j5 / j7 / i7 / i5 / i3 / i2 / e5）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_I_SERIES/",
+        "title": "ルンバ i シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-i3plus-4648034",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "i3+",
+        "name": "ルンバ i3+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4648034",
+        "name": "交換用紙パック（3枚）"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ i シリーズ用アクセサリー」一覧で、4648034 交換用紙パック（3枚） の「対応機種」欄に機種表記「i3+」が表示されている（同欄の表示：combo j5+ / combo i5+ / combo j9+ / combo j9+SD / j9+ / s9+ / j7+ / i7+ / i5+ / i3+ / combo j7+ / 10 Max / 2 Essential）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_I_SERIES/",
+        "title": "ルンバ i シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-i3plus-4651374",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "i3+",
+        "name": "ルンバ i3+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4651374",
+        "name": "ダストカットフィルター（3個）"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ i シリーズ用アクセサリー」一覧で、4651374 ダストカットフィルター（3個） の「対応機種」欄に機種表記「i3+」が表示されている（同欄の表示：combo j5+ / combo i5+ / j9+ / j9 / j7+ / i7+ / i5+ / i3+ / combo j5 / j7 / i7 / i5 / i3 / i2 / e5）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_I_SERIES/",
+        "title": "ルンバ i シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-e5-4651374",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "e5",
+        "name": "ルンバ e5"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4651374",
+        "name": "ダストカットフィルター（3個）"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ e シリーズ用アクセサリー」一覧で、4651374 ダストカットフィルター（3個） の「対応機種」欄に機種表記「e5」が表示されている（同欄の表示：combo j5+ / combo i5+ / j9+ / j9 / j7+ / i7+ / i5+ / i3+ / combo j5 / j7 / i7 / i5 / i3 / i2 / e5）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_E_SERIES/",
+        "title": "ルンバ e シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-e5-4747486",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "e5",
+        "name": "ルンバ e5"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4747486",
+        "name": "交換パーツキット"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ e シリーズ用アクセサリー」一覧で、4747486 交換パーツキット の「対応機種」欄に機種表記「e5」が表示されている（同欄の表示：combo j5+ / combo i5+ / j9+ / j9 / j7+ / i7+ / i5+ / i3+ / combo j5 / j7 / i7 / i5 / i3 / i2 / e5）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_E_SERIES/",
+        "title": "ルンバ e シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-e5-4747487",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "e5",
+        "name": "ルンバ e5"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4747487",
+        "name": "エッジクリーニングブラシ（3個）"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ e シリーズ用アクセサリー」一覧で、4747487 エッジクリーニングブラシ（3個） の「対応機種」欄に機種表記「e5」が表示されている（同欄の表示：combo j5+ / combo i5+ / combo j9+ / combo j9+SD / j9+ / j9 / j7+ / i7+ / i5+ / i3+ / combo j7+ / 10 Max / combo j5 / j7 / i7 / i5 / i3 / i2 / e5 / 985 / 980 / 960 / 961 / 893 / 892 / 891 / 890 / 885 / 880 / 878 / 876 / 875 / 871 / 870 / 694 / 693 / 692 / 691 / 690 / 680 / 671 / 654 / 643 / 642 / 641 / 631 / 630 / 629 / 628 / 627 / 626 / 625 / 624 / 623 / 622 / 621 / 620）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_E_SERIES/",
+        "title": "ルンバ e シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-s9plus-4648034",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "s9+",
+        "name": "ルンバ s9+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4648034",
+        "name": "交換用紙パック（3枚）"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ s シリーズ用アクセサリー」一覧で、4648034 交換用紙パック（3枚） の「対応機種」欄に機種表記「s9+」が表示されている（同欄の表示：combo j5+ / combo i5+ / combo j9+ / combo j9+SD / j9+ / s9+ / j7+ / i7+ / i5+ / i3+ / combo j7+ / 10 Max / 2 Essential）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_S_SERIES/",
+        "title": "ルンバ s シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-s9plus-4655993",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "s9+",
+        "name": "ルンバ s9+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4655993",
+        "name": "ダストカットフィルター（3個）"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ s シリーズ用アクセサリー」一覧で、4655993 ダストカットフィルター（3個） の「対応機種」欄に機種表記「s9+」が表示されている（同欄の表示：s9+）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_S_SERIES/",
+        "title": "ルンバ s シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-s9plus-4655991",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "s9+",
+        "name": "ルンバ s9+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4655991",
+        "name": "コーナーブラシ（3個）"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ s シリーズ用アクセサリー」一覧で、4655991 コーナーブラシ（3個） の「対応機種」欄に機種表記「s9+」が表示されている（同欄の表示：s9+）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_S_SERIES/",
+        "title": "ルンバ s シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-s9plus-4655997",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "s9+",
+        "name": "ルンバ s9+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4655997",
+        "name": "デュアルアクションブラシ"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ s シリーズ用アクセサリー」一覧で、4655997 デュアルアクションブラシ の「対応機種」欄に機種表記「s9+」が表示されている（同欄の表示：s9+）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_S_SERIES/",
+        "title": "ルンバ s シリーズ用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-105-combo-4849960",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "105 Combo",
+        "name": "ルンバ 105 Combo"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4849960",
+        "name": "メインブラシ"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ 105/115 Combo用アクセサリー」一覧で、4849960 メインブラシ の「対応機種」欄に機種表記「105 Combo」が表示されている（同欄の表示：105 Combo＋AE / 105 Combo）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_COMBO_105/",
+        "title": "ルンバ 105/115 Combo用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-105-combo-4837321",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "105 Combo",
+        "name": "ルンバ 105 Combo"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4837321",
+        "name": "ダストカットフィルター（3個）"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ 105/115 Combo用アクセサリー」一覧で、4837321 ダストカットフィルター（3個） の「対応機種」欄に機種表記「105 Combo」が表示されている（同欄の表示：105 Combo＋AE / 105 Combo / 2 Essential / Essential robot）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_COMBO_105/",
+        "title": "ルンバ 105/115 Combo用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-105-combo-plus-ae-4849916",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "105 Combo＋AE",
+        "name": "ルンバ 105 Combo + AutoEmpty 充電ステーション"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4849916",
+        "name": "交換用紙パック（３枚）"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ 105/115 Combo用アクセサリー」一覧で、4849916 交換用紙パック（３枚） の「対応機種」欄に機種表記「105 Combo＋AE」が表示されている（同欄の表示：705 Combo / 705 Vac / 505 Combo / 405 Combo / 105 Combo＋AE / Mini / 115 Combo＋AE / 415 Combo / 515 Combo / 575 Combo / 715 Vac / 775 Combo）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_COMBO_105/",
+        "title": "ルンバ 105/115 Combo用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-105-combo-plus-ae-4849966",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "105 Combo＋AE",
+        "name": "ルンバ 105 Combo + AutoEmpty 充電ステーション"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4849966",
+        "name": "交換パーツキット"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「ルンバ 105/115 Combo用アクセサリー」一覧で、4849966 交換パーツキット の「対応機種」欄に機種表記「105 Combo＋AE」が表示されている（同欄の表示：105 Combo＋AE / 105 Combo）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_COMBO_105/",
+        "title": "ルンバ 105/115 Combo用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-205-combo-4849957",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "205 Combo",
+        "name": "Roomba 205 DustCompactor Combo"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4849957",
+        "name": "フィルター（3枚）"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「Roomba 205 DustCompactor Combo用アクセサリー」一覧で、4849957 フィルター（3枚） の「対応機種」欄に機種表記「205 Combo」が表示されている（同欄の表示：205 Combo）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_COMBO_205/",
+        "title": "Roomba 205 DustCompactor Combo用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-205-combo-4849958",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "205 Combo",
+        "name": "Roomba 205 DustCompactor Combo"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4849958",
+        "name": "マイクロファイバーモップパッド（3枚）"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「Roomba 205 DustCompactor Combo用アクセサリー」一覧で、4849958 マイクロファイバーモップパッド（3枚） の「対応機種」欄に機種表記「205 Combo」が表示されている（同欄の表示：205 Combo）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_COMBO_205/",
+        "title": "Roomba 205 DustCompactor Combo用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "irobot-205-combo-4849965",
+      "appliance": {
+        "maker": "アイロボット",
+        "model": "205 Combo",
+        "name": "Roomba 205 DustCompactor Combo"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "アイロボット",
+        "partNumber": "4849965",
+        "name": "交換パーツキット"
+      },
+      "fit": "compatible",
+      "notes": "アイロボット公式オンラインストアの「Roomba 205 DustCompactor Combo用アクセサリー」一覧で、4849965 交換パーツキット の「対応機種」欄に機種表記「205 Combo」が表示されている（同欄の表示：205 Combo）。",
+      "source": {
+        "url": "https://store.irobot-jp.com/category/ROOMBA_COMBO_205/",
+        "title": "Roomba 205 DustCompactor Combo用アクセサリー | アイロボット公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-s8-maxv-ultra-sdcd05rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "S8 MaxV Ultra"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SDCD05RR",
+        "name": "収集ドック用使い捨て紙パックC"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「収集ドック用使い捨て紙パックC」（型番：SDCD05RR）の対応機種欄に「S8 MaxV Ultra」が記載されている（同欄の記載：Saros 20 / Qrevo Curv 2 Flow / Saros 20 Sonic / Qrevo L Pro / Qrevo Edge 2 / Saros 10R / Saros 10 / Qrevo L / Qrevo C / S8 MaxV Ultra / S8 Max Ultra / Qrevo Curv / Q Revo / Qrevo CurvC / Qrevo Curv 2 Pro /Qrevo 2 pro / Saros 20 Flow / Qrevo Edge 2 Flow）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-s8-maxv-ultra-sdlw09rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "S8 MaxV Ultra"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SDLW09RR",
+        "name": "エアフィルターE"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「エアフィルターE」（型番：SDLW09RR）の対応機種欄に「S8 MaxV Ultra」が記載されている（同欄の記載：S8 MaxV Ultra / S8 Max Ultra）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-s8-maxv-ultra-sdzs09rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "S8 MaxV Ultra"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SDZS09RR",
+        "name": "デュアルメインブラシB"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「デュアルメインブラシB」（型番：SDZS09RR）の対応機種欄に「S8 MaxV Ultra」が記載されている（同欄の記載：S8 MaxV Ultra / S8 Max Ultra）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-s8-maxv-ultra-sdbs02rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "S8 MaxV Ultra"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SDBS02RR",
+        "name": "サイドブラシN（ブラック）"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「サイドブラシN（ブラック）」（型番：SDBS02RR）の対応機種欄に「S8 MaxV Ultra」が記載されている（同欄の記載：S8 MaxV Ultra / S8 Max Ultra / S8 Pro Ultra / Q Revo / S7 MaxV Ultra / S7 Max Ultra / S7 MaxV Plus / S7 MaxV /S7（黒）/ Q8 Max+ / Q8 Max / Q7 Max+（黒）/ Q7 Max（黒）/ Q5 Pro+ / Q5 Pro / Q5+ / Q5 / S6 MaxV / S5 Max（黒）/ E5（黒）/E4）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-s8-maxv-ultra-sxtb08rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "S8 MaxV Ultra"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SXTB08RR",
+        "name": "高速デュアル振動モップクロスB"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「高速デュアル振動モップクロスB」（型番：SXTB08RR）の対応機種欄に「S8 MaxV Ultra」が記載されている（同欄の記載：S8 MaxV Ultra / S8 Max Ultra）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-s8-maxv-ultra-ybtb01rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "S8 MaxV Ultra"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "YBTB01RR",
+        "name": "壁キワ用モップクロス"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「壁キワ用モップクロス」（型番：YBTB01RR）の対応機種欄に「S8 MaxV Ultra」が記載されている（同欄の記載：S8 MaxV Ultra / S8 Max Ultra）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-q-revo-sdcd05rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "Q Revo"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SDCD05RR",
+        "name": "収集ドック用使い捨て紙パックC"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「収集ドック用使い捨て紙パックC」（型番：SDCD05RR）の対応機種欄に「Q Revo」が記載されている（同欄の記載：Saros 20 / Qrevo Curv 2 Flow / Saros 20 Sonic / Qrevo L Pro / Qrevo Edge 2 / Saros 10R / Saros 10 / Qrevo L / Qrevo C / S8 MaxV Ultra / S8 Max Ultra / Qrevo Curv / Q Revo / Qrevo CurvC / Qrevo Curv 2 Pro /Qrevo 2 pro / Saros 20 Flow / Qrevo Edge 2 Flow）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-q-revo-sdlw07rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "Q Revo"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SDLW07RR",
+        "name": "エアフィルターD"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「エアフィルターD」（型番：SDLW07RR）の対応機種欄に「Q Revo」が記載されている（同欄の記載：Q Revo）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-q-revo-sdzs05rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "Q Revo"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SDZS05RR",
+        "name": "メインブラシ（ラバータイプ）"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「メインブラシ（ラバータイプ）」（型番：SDZS05RR）の対応機種欄に「Q Revo」が記載されている（同欄の記載：Qrevo L Pro / Qrevo L / Q Revo / S7 MaxV Ultra / S7 MaxV Plus / S7 MaxV / S7 / S7+ / Q7 Max+ / Q7 Max / Q7 / Q7+）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-q-revo-sxtb07rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "Q Revo"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SXTB07RR",
+        "name": "丸形モップクロス"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「丸形モップクロス」（型番：SXTB07RR）の対応機種欄に「Q Revo」が記載されている（同欄の記載：Qrevo CurvC / Qrevo C / Q Revo）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-q-revo-sdbs02rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "Q Revo"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SDBS02RR",
+        "name": "サイドブラシN（ブラック）"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「サイドブラシN（ブラック）」（型番：SDBS02RR）の対応機種欄に「Q Revo」が記載されている（同欄の記載：S8 MaxV Ultra / S8 Max Ultra / S8 Pro Ultra / Q Revo / S7 MaxV Ultra / S7 Max Ultra / S7 MaxV Plus / S7 MaxV /S7（黒）/ Q8 Max+ / Q8 Max / Q7 Max+（黒）/ Q7 Max（黒）/ Q5 Pro+ / Q5 Pro / Q5+ / Q5 / S6 MaxV / S5 Max（黒）/ E5（黒）/E4）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-qrevo-curv-sdcd05rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "Qrevo Curv"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SDCD05RR",
+        "name": "収集ドック用使い捨て紙パックC"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「収集ドック用使い捨て紙パックC」（型番：SDCD05RR）の対応機種欄に「Qrevo Curv」が記載されている（同欄の記載：Saros 20 / Qrevo Curv 2 Flow / Saros 20 Sonic / Qrevo L Pro / Qrevo Edge 2 / Saros 10R / Saros 10 / Qrevo L / Qrevo C / S8 MaxV Ultra / S8 Max Ultra / Qrevo Curv / Q Revo / Qrevo CurvC / Qrevo Curv 2 Pro /Qrevo 2 pro / Saros 20 Flow / Qrevo Edge 2 Flow）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-qrevo-curv-sdlw08rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "Qrevo Curv"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SDLW08RR",
+        "name": "エアフィルターF"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「エアフィルターF」（型番：SDLW08RR）の対応機種欄に「Qrevo Curv」が記載されている（同欄の記載：Qrevo L / Qrevo C / Qrevo Curv /Qrevo CurvC / Qrevo L Pro）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-qrevo-curv-sdbs04rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "Qrevo Curv"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SDBS04RR",
+        "name": "サイドブラシN2"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「サイドブラシN2」（型番：SDBS04RR）の対応機種欄に「Qrevo Curv」が記載されている（同欄の記載：Saros 20 / Saros 20 Sonic / Qrevo L Pro / Qrevo Edge 2 / Saros 10R / Saros 10 / Qrevo Curv 2 Pro / Qrevo CurvC / Qrevo L / Qrevo C / Roborock Q10V+ / Roborock Q10V / Roborock Q10P＋ / Roborock Q7B / Roborock Q7B＋ /Roborock Q7T / Roborock Q7T＋ / Qrevo Curv / Qrevo 2 pro）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-qrevo-curv-sxtb09rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "Qrevo Curv"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SXTB09RR",
+        "name": "丸形モップクロスB"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「丸形モップクロスB」（型番：SXTB09RR）の対応機種欄に「Qrevo Curv」が記載されている（同欄の記載：Qrevo Curv / Qrevo CurvC）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-q7-maxplus-sdcd03rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "Q7 Max+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SDCD03RR",
+        "name": "収集ドック用使い捨て紙パックB"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「収集ドック用使い捨て紙パックB」（型番：SDCD03RR）の対応機種欄に「Q7 Max+」が記載されている（同欄の記載：Roborock Q10V+ / Roborock Q10P＋ / Roborock Q7B＋ / Roborock Q7T＋ / Q8 Max+ / Q5 Pro+ / S8 Pro Ultra / S7 MaxV Ultra / Q7 Max+ / Q7+ / S7 Max Ultra）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-q7-maxplus-sdlw06rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "Q7 Max+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SDLW06RR",
+        "name": "エアフィルターC"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「エアフィルターC」（型番：SDLW06RR）の対応機種欄に「Q7 Max+」が記載されている（同欄の記載：Q8 Max+ / Q5 Pro+ / Q7 Max+ / Q7 Max / Q7 / Q7+/ Q8 Max / Q5 Pro）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-q7-maxplus-sdzs05rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "Q7 Max+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SDZS05RR",
+        "name": "メインブラシ（ラバータイプ）"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「メインブラシ（ラバータイプ）」（型番：SDZS05RR）の対応機種欄に「Q7 Max+」が記載されている（同欄の記載：Qrevo L Pro / Qrevo L / Q Revo / S7 MaxV Ultra / S7 MaxV Plus / S7 MaxV / S7 / S7+ / Q7 Max+ / Q7 Max / Q7 / Q7+）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-q7-maxplus-rhc0004cn",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "Q7 Max+"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "RHC0004CN",
+        "name": "モップクロス"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「モップクロス」（型番：RHC0004CN）の対応機種欄に「Q7 Max+」が記載されている（同欄の記載：Q8 Max+ / Q8 Max / Q7 Max+ / Q7 Max / Q5 Pro+ / Q5 Pro / Q7+ /Q7 / S6 MaxV / S6 Pure / S5 Max / E5 / E4）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-s7-maxv-sxtb03rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "S7 MaxV"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SXTB03RR",
+        "name": "高速振動対応モップクロスN"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「高速振動対応モップクロスN」（型番：SXTB03RR）の対応機種欄に「S7 MaxV」が記載されている（同欄の記載：S7 MaxV Ultra / S7 Max Ultra / S7 MaxV Plus / S7 MaxV /S7+ / S7）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-s7-maxv-sdbs02rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "S7 MaxV"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SDBS02RR",
+        "name": "サイドブラシN（ブラック）"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「サイドブラシN（ブラック）」（型番：SDBS02RR）の対応機種欄に「S7 MaxV」が記載されている（同欄の記載：S8 MaxV Ultra / S8 Max Ultra / S8 Pro Ultra / Q Revo / S7 MaxV Ultra / S7 Max Ultra / S7 MaxV Plus / S7 MaxV /S7（黒）/ Q8 Max+ / Q8 Max / Q7 Max+（黒）/ Q7 Max（黒）/ Q5 Pro+ / Q5 Pro / Q5+ / Q5 / S6 MaxV / S5 Max（黒）/ E5（黒）/E4）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-s7-maxv-sdzs05rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "S7 MaxV"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SDZS05RR",
+        "name": "メインブラシ（ラバータイプ）"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「メインブラシ（ラバータイプ）」（型番：SDZS05RR）の対応機種欄に「S7 MaxV」が記載されている（同欄の記載：Qrevo L Pro / Qrevo L / Q Revo / S7 MaxV Ultra / S7 MaxV Plus / S7 MaxV / S7 / S7+ / Q7 Max+ / Q7 Max / Q7 / Q7+）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-s7-maxv-ultra-sdcd03rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "S7 MaxV Ultra"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SDCD03RR",
+        "name": "収集ドック用使い捨て紙パックB"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「収集ドック用使い捨て紙パックB」（型番：SDCD03RR）の対応機種欄に「S7 MaxV Ultra」が記載されている（同欄の記載：Roborock Q10V+ / Roborock Q10P＋ / Roborock Q7B＋ / Roborock Q7T＋ / Q8 Max+ / Q5 Pro+ / S8 Pro Ultra / S7 MaxV Ultra / Q7 Max+ / Q7+ / S7 Max Ultra）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "roborock-s7-maxv-ultra-sxtb03rr",
+      "appliance": {
+        "maker": "Roborock",
+        "model": "S7 MaxV Ultra"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Roborock",
+        "partNumber": "SXTB03RR",
+        "name": "高速振動対応モップクロスN"
+      },
+      "fit": "compatible",
+      "notes": "Roborock公式サイトのアクセサリー一覧で、「高速振動対応モップクロスN」（型番：SXTB03RR）の対応機種欄に「S7 MaxV Ultra」が記載されている（同欄の記載：S7 MaxV Ultra / S7 Max Ultra / S7 MaxV Plus / S7 MaxV /S7+ / S7）。",
+      "source": {
+        "url": "https://jp.roborock.com/pages/accessories",
+        "title": "Roborock (ロボロック) 公式アクセサリー一覧 | Roborock ロボロック公式サイト",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-x10-pro-omni-t29e80w1",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "X10 Pro Omni",
+        "name": "Eufy X10 Pro Omni"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T29E80W1",
+        "name": "交換用フィルター"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページの製品仕様「対応機種」欄に「Eufy X10 Pro Omni」と記載されている。製品型番は T29E80W1 (交換用フィルター)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t29e8",
+        "title": "交換用フィルター Eufy X10 Pro Omni | 掃除機アクセサリーの製品情報 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-x10-pro-omni-t29e90j1",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "X10 Pro Omni",
+        "name": "Eufy X10 Pro Omni"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T29E90J1",
+        "name": "交換用回転ブラシ/ ブラシガードセット"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページの製品仕様「対応機種」欄に「Eufy X10 Pro Omni」と記載されている。製品型番は T29E90J1 (交換用回転ブラシ/ ブラシガードセット)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t29e9",
+        "title": "交換用回転ブラシ/ ブラシガードセット Eufy X10 Pro Omni | 掃除機アクセサリーの製品情報 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-x10-pro-omni-t29e7031",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "X10 Pro Omni",
+        "name": "Eufy X10 Pro Omni"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T29E7031",
+        "name": "交換用モップパッド"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページの製品仕様「対応機種」欄に「Anker Eufy Robot Vacuum Omni C30 Edge / Eufy X10 Pro Omni」と記載されている。製品型番は T29E7031 (交換用モップパッド)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t29e7",
+        "title": "交換用モップパッド Eufy X10 Pro Omni | 掃除機アクセサリーの製品情報 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-x10-pro-omni-t29f70a2",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "X10 Pro Omni",
+        "name": "Eufy X10 Pro Omni"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T29F70A2",
+        "name": "交換用ダストバッグ"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページの製品仕様「対応機種」欄に「Eufy Clean X8 Pro with Self-Empty Station / X10 Pro Omni」と記載されている。製品型番は T29F70A2(交換用ダストバッグ)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t29f7",
+        "title": "交換用ダストバッグ Eufy (X8 Pro / X10 Pro Omni 対応) | 掃除機アクセサリーの製品情報 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-x10-pro-omni-t29a1031",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "X10 Pro Omni",
+        "name": "Eufy X10 Pro Omni"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T29A1031",
+        "name": "交換用サイドブラシ"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページの製品仕様「対応機種」欄に「Eufy Clean X9 Pro / X10 Pro Omni」と記載されている。製品型番は T29A1031 (交換用サイドブラシ)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t29a1",
+        "title": "交換用サイドブラシ 2個入り Eufy (X9 Pro / X10 Pro Omni 対応) | 掃除機アクセサリーの製品情報 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-x8-pro-t29f0011",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "X8 Pro",
+        "name": "Eufy Clean X8 Proシリーズ"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T29F0011",
+        "name": "交換用フィルター"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページの製品仕様「対応機種」欄に「Eufy Clean X8 Proシリーズ」と記載されている。製品型番は T29F0011 (交換用フィルター)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t29f0",
+        "title": "交換用フィルター Eufy Clean X8 Pro | 掃除機アクセサリーの製品情報 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-x8-pro-t29f4011",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "X8 Pro",
+        "name": "Eufy Clean X8 Proシリーズ"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T29F4011",
+        "name": "交換用回転ブラシ"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページの製品仕様「対応機種」欄に「Eufy Clean X8 Proシリーズ」と記載されている。製品型番は T29F4011 (交換用回転ブラシ)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t29f4",
+        "title": "交換用回転ブラシ Eufy Clean X8 Pro | 掃除機アクセサリーの製品情報 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-x8-pro-t29f3011",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "X8 Pro",
+        "name": "Eufy Clean X8 Proシリーズ"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T29F3011",
+        "name": "交換用サイドブラシ"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページの製品仕様「対応機種」欄に「Eufy Clean X8 Proシリーズ」と記載されている。製品型番は T29F3011 (交換用サイドブラシ)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t29f3",
+        "title": "交換用サイドブラシ Eufy Clean X8 Pro | 掃除機アクセサリーの製品情報 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-x8-pro-t29f10a1",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "X8 Pro",
+        "name": "Eufy Clean X8 Proシリーズ"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T29F10A1",
+        "name": "交換用モッピングクロス"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページの製品仕様「対応機種」欄に「Eufy Clean X8 Proシリーズ」と記載されている。製品型番は T29F10A1 (交換用モッピングクロス)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t29f1",
+        "title": "交換用モッピングクロス Eufy Clean X8 Pro | 掃除機アクセサリーの製品情報 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-x8-pro-t29f70a2",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "X8 Pro",
+        "name": "Eufy Clean X8 Proシリーズ"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T29F70A2",
+        "name": "交換用ダストバッグ"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページの製品仕様「対応機種」欄に「Eufy Clean X8 Pro with Self-Empty Station / X10 Pro Omni」と記載されている。本体は公式ページの対応機種表記「Eufy Clean X8 Pro with Self-Empty Station」として記載。製品型番は T29F70A2(交換用ダストバッグ)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t29f7",
+        "title": "交換用ダストバッグ Eufy (X8 Pro / X10 Pro Omni 対応) | 掃除機アクセサリーの製品情報 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-omni-c20-t290a110",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "Omni C20",
+        "name": "Eufy Robot Vacuum Omni C20"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T290A110",
+        "name": "交換用ダストバッグ"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページに「純正の Eufy Robot Vacuum Omni C20 用の交換アクセサリです。」と記載されている。製品型番は T290A110 (交換用ダストバッグ)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t290a",
+        "title": "交換用ダストバッグ | Eufy Robot Vacuum Omni C20 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-omni-c20-t290b120",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "Omni C20",
+        "name": "Eufy Robot Vacuum Omni C20"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T290B120",
+        "name": "交換用フィルター"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページに「純正の Eufy Robot Vacuum Omni C20 用の交換アクセサリです。」と記載されている。製品型番は T290B120 (交換用フィルター)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t290b",
+        "title": "交換用フィルター | Eufy Robot Vacuum Omni C20 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-omni-c20-t290e1g0",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "Omni C20",
+        "name": "Eufy Robot Vacuum Omni C20"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T290E1G0",
+        "name": "交換用モップパッド"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページに「純正の Eufy Robot Vacuum Omni C20 用の交換アクセサリです。」と記載されている。製品型番は T290E1G0 (交換用モップパッド)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t290e",
+        "title": "交換用モップパッド | Eufy Robot Vacuum Omni C20 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-omni-c20-t29d11a1",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "Omni C20",
+        "name": "Eufy Robot Vacuum Omni C20"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T29D11A1",
+        "name": "交換用サイドブラシ"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページに「純正の Eufy Robot Vacuum Omni C20 用の交換アクセサリです。」と記載されている。製品型番は T29D11A1 (交換用サイドブラシ)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t29d1",
+        "title": "交換用サイドブラシ | Eufy Robot Vacuum Omni C20 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-omni-c20-t291a1f1",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "Omni C20",
+        "name": "Eufy Robot Vacuum Omni C20"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T291A1F1",
+        "name": "交換用回転ブラシ/ ブラシガードセット"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページに「純正の Eufy Robot Vacuum Omni C20 用の交換アクセサリです。」と記載されている。製品型番は T291A1F1 (交換用回転ブラシ/ ブラシガードセット)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t291a",
+        "title": "交換用回転ブラシ/ ブラシガードセット | Eufy Robot Vacuum Omni C20 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-g30-t2905031",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "G30",
+        "name": "Eufy RoboVac G30"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T2905031",
+        "name": "サイドブラシ"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページの製品仕様「対応機種」欄に「RoboVac 11S / 11S Max / 15C / 15C Max / 30C / 30C Max / G10 Hybrid / G20 / G20 Hybrid / G30 / G30 Edge / G30 Hybrid / 15T」と記載されている。製品型番は T2905031 (サイドブラシ)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t2905",
+        "title": "交換用サイドブラシ Eufy RoboVac (11S / 11S Max / 15C / 15C Max / 15T / 30C / 30C Max / G10 Hybrid / G20 / G20 Hybrid / G30 / G30 Edge / G30 Hybrid / G40 / G40+ / G40 Hybrid / G40 Hybrid+ 対応) | 掃除機アクセサリーの製品情報 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-g30-t2907031",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "G30",
+        "name": "Eufy RoboVac G30"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T2907031",
+        "name": "回転ブラシ"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページの製品仕様「対応機種」欄に「RoboVac 11S / 11S Max / 15C / 15C Max / G20 / G20 Hybrid / 30C / 30C Max / 15T / G30 / G30 Edge / G30 Hybrid / G40 / G40+ / G40 Hybrid / G40 Hybrid+」と記載されている。製品型番は T2907031 (回転ブラシ)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t2907",
+        "title": "交換用回転ブラシ Eufy RoboVac (11S / 11S Max / 15C / 15C Max / 30C / 30C Max / 15T / G20 / G20 Hybrid / G30 / G30 Edge / G30 Hybrid / G40 / G40+ / G40 Hybrid / G40 Hybrid+対応) | 掃除機アクセサリーの製品情報 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-g30-t2904031",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "G30",
+        "name": "Eufy RoboVac G30"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T2904031",
+        "name": "ブラシガード"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページの製品仕様「対応機種」欄に「RoboVac 11S / 11S Max / 15C / 15C Max / G20 / G20 Hybrid / 30C / 30C Max / G30 / G30 Edge / G30 Hybrid / 15T」と記載されている。製品型番は T2904031 (ブラシガード)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t2904",
+        "title": "交換用ブラシガード Eufy RoboVac (11S / 11S Max / 15C / 15C Max / 30C / 30C Max / G20 / G20 Hybrid / G30 / G30 Edge / G30 Hybrid / 15T 対応) | 掃除機アクセサリーの製品情報 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-g30-t29160n1",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "G30",
+        "name": "Eufy RoboVac G30"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T29160N1",
+        "name": "交換用パーツキット"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページの製品仕様「対応機種」欄に「Eufy RoboVac 11S Max / 15C Max /  30C Max / G20 / G20 Hybrid / G30 / G30 Edge / G30 Hybrid」と記載されている。製品型番は T29160N1 (交換用パーツキット)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t2916",
+        "title": "交換用パーツキット Eufy RoboVac (11S Max / 15C Max / 30C Max / G20 / G20 Hybrid / G30 / G30 Edge / G30 Hybrid 対応) | 掃除機アクセサリーの製品情報 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-g30-t29150n1",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "G30",
+        "name": "Eufy RoboVac G30"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T29150N1",
+        "name": "フィルターセット"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページの製品名「Eufy RoboVac 交換用フィルターセット (G10 Hybrid / 11S Max / 15C Max / 30C Max / G20 / G20 Hybrid / G30 / G30 Edge / G30 Hybrid 対応)」に、本体「G30」が対応機種として記載されている。製品型番は T29150N1 (フィルターセット)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t2915",
+        "title": "交換用フィルターセット Eufy RoboVac (G10 Hybrid / 11S Max / 15C Max / 30C Max / G20 / G20 Hybrid / G30 / G30 Edge / G30 Hybrid 対応) | 掃除機アクセサリーの製品情報 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-x9-pro-t29a2011",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "X9 Pro",
+        "name": "Eufy Clean X9 Pro"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T29A2011",
+        "name": "交換用フィルター"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページの製品仕様「対応機種」欄に「Eufy Clean X9 Pro」と記載されている。製品型番は T29A2011 (交換用フィルター)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t29a2",
+        "title": "交換用フィルター Eufy Clean X9 Pro | 掃除機アクセサリーの製品情報 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-x9-pro-t29a50a1",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "X9 Pro",
+        "name": "Eufy Clean X9 Pro"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T29A50A1",
+        "name": "交換用モップパッド"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページの製品仕様「対応機種」欄に「Eufy Clean X9 Pro」と記載されている。製品型番は T29A50A1 (交換用モップパッド)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t29a5",
+        "title": "交換用モップパッド Eufy Clean X9 Pro | 掃除機アクセサリーの製品情報 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "eufy-x9-pro-t29a1031",
+      "appliance": {
+        "maker": "Anker（Eufy）",
+        "model": "X9 Pro",
+        "name": "Eufy Clean X9 Pro"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "Anker（Eufy）",
+        "partNumber": "T29A1031",
+        "name": "交換用サイドブラシ"
+      },
+      "fit": "compatible",
+      "notes": "Anker Japan公式オンラインストアの製品ページの製品仕様「対応機種」欄に「Eufy Clean X9 Pro / X10 Pro Omni」と記載されている。製品型番は T29A1031 (交換用サイドブラシ)。",
+      "source": {
+        "url": "https://www.ankerjapan.com/products/t29a1",
+        "title": "交換用サイドブラシ 2個入り Eufy (X9 Pro / X10 Pro Omni 対応) | 掃除機アクセサリーの製品情報 | Anker Japan 公式オンラインストア",
+        "verifiedOn": "2026-12-24"
+      }
+    }
+  ]
+}

@@ -13,15 +13,16 @@ function readJson(file) {
 }
 
 test('公開データセットはスキーマを通る', () => {
-  const slugs = ['air-purifier-filter', 'water-purifier-cartridge', 'toothbrush-head', 'vacuum-bag', 'humidifier-filter'];
+  const slugs = ['air-purifier-filter', 'water-purifier-cartridge', 'toothbrush-head', 'vacuum-bag', 'humidifier-filter', 'robot-vacuum-parts'];
   const datasets = loadAllDatasets(path.join(ROOT, 'content/data'), slugs);
-  assert.equal(datasets.length, 5);
+  assert.equal(datasets.length, 6);
   const byCategory = Object.fromEntries(datasets.map((ds) => [ds.category, ds]));
   assert.equal(byCategory['water-purifier-cartridge'].records.length, 94);
   assert.equal(byCategory['air-purifier-filter'].records.length, 81);
   assert.equal(byCategory['vacuum-bag'].records.length, 89);
   assert.equal(byCategory['toothbrush-head'].records.length, 85);
   assert.equal(byCategory['humidifier-filter'].records.length, 86);
+  assert.equal(byCategory['robot-vacuum-parts'].records.length, 76);
   const discontinued = byCategory['water-purifier-cartridge'].records.filter((rec) =>
     (rec.notes || '').includes('生産終了品'),
   );
