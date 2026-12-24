@@ -1,0 +1,1577 @@
+{
+  "schemaVersion": 1,
+  "category": "shaver-blade",
+  "updated": "2026-12-24",
+  "records": [
+    {
+      "id": "panasonic-es-l650d-es9610",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-L650D"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9610",
+        "name": "ラムダッシュ 6枚刃 一体型セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9610 ラムダッシュ 6枚刃 一体型セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-L650D が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9610.html",
+        "title": "ES9610 概要 - ラムダッシュ 6枚刃 一体型セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-l670u-es9610",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-L670U"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9610",
+        "name": "ラムダッシュ 6枚刃 一体型セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9610 ラムダッシュ 6枚刃 一体型セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-L670U が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9610.html",
+        "title": "ES9610 概要 - ラムダッシュ 6枚刃 一体型セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-l690u-es9610",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-L690U"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9610",
+        "name": "ラムダッシュ 6枚刃 一体型セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9610 ラムダッシュ 6枚刃 一体型セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-L690U が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9610.html",
+        "title": "ES9610 概要 - ラムダッシュ 6枚刃 一体型セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-ls9ax-es9600",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-LS9AX"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9600",
+        "name": "ラムダッシュ 6枚刃 一体型セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9600 ラムダッシュ 6枚刃 一体型セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-LS9AX が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9600.html",
+        "title": "ES9600 概要 - ラムダッシュ 6枚刃 一体型セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-ls9cx-es9600",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-LS9CX"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9600",
+        "name": "ラムダッシュ 6枚刃 一体型セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9600 ラムダッシュ 6枚刃 一体型セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-LS9CX が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9600.html",
+        "title": "ES9600 概要 - ラムダッシュ 6枚刃 一体型セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-ls9n-es9600",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-LS9N"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9600",
+        "name": "ラムダッシュ 6枚刃 一体型セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9600 ラムダッシュ 6枚刃 一体型セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-LS9N が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9600.html",
+        "title": "ES9600 概要 - ラムダッシュ 6枚刃 一体型セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-ls9p-es9600",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-LS9P"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9600",
+        "name": "ラムダッシュ 6枚刃 一体型セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9600 ラムダッシュ 6枚刃 一体型セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-LS9P が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9600.html",
+        "title": "ES9600 概要 - ラムダッシュ 6枚刃 一体型セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-ls5b-es9600",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-LS5B"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9600",
+        "name": "ラムダッシュ 6枚刃 一体型セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9600 ラムダッシュ 6枚刃 一体型セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-LS5B が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9600.html",
+        "title": "ES9600 概要 - ラムダッシュ 6枚刃 一体型セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-cls9n-es9600",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-CLS9N"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9600",
+        "name": "ラムダッシュ 6枚刃 一体型セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9600 ラムダッシュ 6枚刃 一体型セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-CLS9N が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9600.html",
+        "title": "ES9600 概要 - ラムダッシュ 6枚刃 一体型セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-cls5a-es9600",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-CLS5A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9600",
+        "name": "ラムダッシュ 6枚刃 一体型セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9600 ラムダッシュ 6枚刃 一体型セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-CLS5A が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9600.html",
+        "title": "ES9600 概要 - ラムダッシュ 6枚刃 一体型セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-l550d-es9510",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-L550D"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9510",
+        "name": "ラムダッシュ 5枚刃 一体型セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9510 ラムダッシュ 5枚刃 一体型セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-L550D が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9510.html",
+        "title": "ES9510 概要 - ラムダッシュ 5枚刃 一体型セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-l550u-es9510",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-L550U"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9510",
+        "name": "ラムダッシュ 5枚刃 一体型セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9510 ラムダッシュ 5枚刃 一体型セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-L550U が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9510.html",
+        "title": "ES9510 概要 - ラムダッシュ 5枚刃 一体型セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-l570d-es9510",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-L570D"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9510",
+        "name": "ラムダッシュ 5枚刃 一体型セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9510 ラムダッシュ 5枚刃 一体型セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-L570D が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9510.html",
+        "title": "ES9510 概要 - ラムダッシュ 5枚刃 一体型セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-l580u-es9510",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-L580U"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9510",
+        "name": "ラムダッシュ 5枚刃 一体型セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9510 ラムダッシュ 5枚刃 一体型セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-L580U が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9510.html",
+        "title": "ES9510 概要 - ラムダッシュ 5枚刃 一体型セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-l551u-es9510",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-L551U"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9510",
+        "name": "ラムダッシュ 5枚刃 一体型セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9510 ラムダッシュ 5枚刃 一体型セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-L551U が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9510.html",
+        "title": "ES9510 概要 - ラムダッシュ 5枚刃 一体型セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-pv3a-es9040",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-PV3A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9040",
+        "name": "ラムダッシュ 5枚刃 セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9040 ラムダッシュ 5枚刃 セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-PV3A が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9040.html",
+        "title": "ES9040 概要 - ラムダッシュ 5枚刃 セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-pv6a-es9040",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-PV6A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9040",
+        "name": "ラムダッシュ 5枚刃 セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9040 ラムダッシュ 5枚刃 セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-PV6A が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9040.html",
+        "title": "ES9040 概要 - ラムダッシュ 5枚刃 セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-pv70-es9040",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-PV70"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9040",
+        "name": "ラムダッシュ 5枚刃 セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9040 ラムダッシュ 5枚刃 セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-PV70 が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9040.html",
+        "title": "ES9040 概要 - ラムダッシュ 5枚刃 セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-pvhf-es9040",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-PVHF"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9040",
+        "name": "ラムダッシュ 5枚刃 セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9040 ラムダッシュ 5枚刃 セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-PVHF が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9040.html",
+        "title": "ES9040 概要 - ラムダッシュ 5枚刃 セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-lv9w-es9040",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-LV9W"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9040",
+        "name": "ラムダッシュ 5枚刃 セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9040 ラムダッシュ 5枚刃 セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-LV9W が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9040.html",
+        "title": "ES9040 概要 - ラムダッシュ 5枚刃 セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-lv5w-es9040",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-LV5W"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9040",
+        "name": "ラムダッシュ 5枚刃 セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9040 ラムダッシュ 5枚刃 セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-LV5W が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9040.html",
+        "title": "ES9040 概要 - ラムダッシュ 5枚刃 セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-p550u-es9040",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-P550U"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9040",
+        "name": "ラムダッシュ 5枚刃 セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9040 ラムダッシュ 5枚刃 セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-P550U が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9040.html",
+        "title": "ES9040 概要 - ラムダッシュ 5枚刃 セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-lt8b-es9015",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-LT8B"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9015",
+        "name": "セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9015 セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-LT8B が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9015.html",
+        "title": "ES9015 概要 - セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-lt6b-es9015",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-LT6B"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9015",
+        "name": "セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9015 セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-LT6B が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9015.html",
+        "title": "ES9015 概要 - セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-l360d-es9015",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-L360D"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9015",
+        "name": "セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9015 セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-L360D が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9015.html",
+        "title": "ES9015 概要 - セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-lt4b-es9013",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-LT4B"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9013",
+        "name": "セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9013 セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-LT4B が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9013.html",
+        "title": "ES9013 概要 - セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-st8s-es9013",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-ST8S"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9013",
+        "name": "セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9013 セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-ST8S が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9013.html",
+        "title": "ES9013 概要 - セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "panasonic-es-cst8s-es9013",
+      "appliance": {
+        "maker": "パナソニック",
+        "model": "ES-CST8S"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "パナソニック",
+        "partNumber": "ES9013",
+        "name": "セット替刃"
+      },
+      "fit": "compatible",
+      "notes": "パナソニック公式の消耗品・別売品ページ（ES9013 セット替刃）にある「この消耗品・別売品に対する本体商品」の一覧に、本体型番 ES-CST8S が記載されている。同ページの注記：品番末尾に「-K」や「-W」がある場合は、色柄コードです。",
+      "source": {
+        "url": "https://panasonic.jp/consumables/products/ES9013.html",
+        "title": "ES9013 概要 - セット替刃 | 消耗品・別売品 | Panasonic",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-nevo15010c-nevo-b",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "NEVO15010C"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "NEVO-B"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「NEVO ネボ」欄に本体型番 NEVO15010C が掲載され、対応する替刃として NEVO-B（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-nevo15115c-nevo-b",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "NEVO15115C"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "NEVO-B"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「NEVO ネボ」欄に本体型番 NEVO15115C が掲載され、対応する替刃として NEVO-B（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-nevo11010c-nevo-b",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "NEVO11010C"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "NEVO-B"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「NEVO ネボ」欄に本体型番 NEVO11010C が掲載され、対応する替刃として NEVO-B（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-nevo15000c-nevo-s",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "NEVO15000C"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "NEVO-S"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「NEVO ネボ」欄に本体型番 NEVO15000C が掲載され、対応する替刃として NEVO-S（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-nevo15105c-nevo-s",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "NEVO15105C"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "NEVO-S"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「NEVO ネボ」欄に本体型番 NEVO15105C が掲載され、対応する替刃として NEVO-S（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-nevo11000c-nevo-s",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "NEVO11000C"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "NEVO-S"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「NEVO ネボ」欄に本体型番 NEVO11000C が掲載され、対応する替刃として NEVO-S（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-9687cc-f-c-96m",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "9687cc"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 96M"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 9 Pro＋ シリーズ9 Pro＋」欄に本体型番 9687cc が掲載され、対応する替刃として F/C 96M（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-9677cc-f-c-96m",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "9677cc"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 96M"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 9 Pro＋ シリーズ9 Pro＋」欄に本体型番 9677cc が掲載され、対応する替刃として F/C 96M（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-9667cc-f-c-96m",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "9667cc"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 96M"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 9 Pro＋ シリーズ9 Pro＋」欄に本体型番 9667cc が掲載され、対応する替刃として F/C 96M（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-9657cc-f-c-96m",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "9657cc"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 96M"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 9 Pro＋ シリーズ9 Pro＋」欄に本体型番 9657cc が掲載され、対応する替刃として F/C 96M（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-9617s-f-c-96m",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "9617s"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 96M"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 9 Pro＋ シリーズ9 Pro＋」欄に本体型番 9617s が掲載され、対応する替刃として F/C 96M（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-9577cc-kg-f-c-96m",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "9577cc-KG"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 96M"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 9 Pro＋ シリーズ9 Pro＋」欄に本体型番 9577cc-KG が掲載され、対応する替刃として F/C 96M（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-9365cc-f-c-96m",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "9365cc"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 96M"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 9 Pro＋ シリーズ9 Pro＋」欄に本体型番 9365cc が掲載され、対応する替刃として F/C 96M（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-8667cc-f-c-83m",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "8667cc"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 83M"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 8 シリーズ8」欄に本体型番 8667cc が掲載され、対応する替刃として F/C 83M（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-8617s-f-c-83m",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "8617s"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 83M"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 8 シリーズ8」欄に本体型番 8617s が掲載され、対応する替刃として F/C 83M（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-8603se-f-c-83m",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "8603se"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 83M"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 8 シリーズ8」欄に本体型番 8603se が掲載され、対応する替刃として F/C 83M（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-73-n85010cc-f-c-75s",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "73-N85010cc"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 75S"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 7 シリーズ7」欄に本体型番 73-N85010cc が掲載され、対応する替刃として F/C 75S（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-73-s85010s-f-c-75s",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "73-S85010s"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 75S"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 7 シリーズ7」欄に本体型番 73-S85010s が掲載され、対応する替刃として F/C 75S（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-62-b7200cc-f-c-64b",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "62-B7200cc"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 64B"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 6 シリーズ6」欄に本体型番 62-B7200cc が掲載され、対応する替刃として F/C 64B（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-62-s7650cc-f-c-64b",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "62-S7650cc"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 64B"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 6 シリーズ6」欄に本体型番 62-S7650cc が掲載され、対応する替刃として F/C 64B（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-62-s1200s-f-c-64b",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "62-S1200s"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 64B"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 6 シリーズ6」欄に本体型番 62-S1200s が掲載され、対応する替刃として F/C 64B（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-52-g02000s-f-c-64b",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "52-G02000s"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 64B"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 6 シリーズ6」欄に本体型番 52-G02000s が掲載され、対応する替刃として F/C 64B（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-53-a72000cc-f-c-55b",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "53-A72000cc"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 55B"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 5 シリーズ5」欄に本体型番 53-A72000cc が掲載され、対応する替刃として F/C 55B（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-53-n72000cc-f-c-55b",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "53-N72000cc"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 55B"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 5 シリーズ5」欄に本体型番 53-N72000cc が掲載され、対応する替刃として F/C 55B（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-52-a1200s-f-c-55b",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "52-A1200s"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 55B"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 5 シリーズ5」欄に本体型番 52-A1200s が掲載され、対応する替刃として F/C 55B（外刃・内刃同時替刃）が記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-3020s-b-f-c-32b-6",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "3020s-B"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 32B-6"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 3 シリーズ3」欄に本体型番 3020s-B が掲載され、対応する替刃として F/C 32B-6が記載されている。同表の裏面では、Series 3 の 3020s-B（各種）・3010s-BT・3000s（各種）も F/C 32B-6 の交換用替刃型番の欄に掲載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-3010s-bt-f-c-32b-6",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "3010s-BT"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 32B-6"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 3 シリーズ3」欄に本体型番 3010s-BT が掲載され、対応する替刃として F/C 32B-6が記載されている。同表の裏面では、Series 3 の 3020s-B（各種）・3010s-BT・3000s（各種）も F/C 32B-6 の交換用替刃型番の欄に掲載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-3000s-f-c-32b-6",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "3000s"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 32B-6"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 3 シリーズ3」欄に本体型番 3000s が掲載され、対応する替刃として F/C 32B-6が記載されている。同表の裏面では、Series 3 の 3020s-B（各種）・3010s-BT・3000s（各種）も F/C 32B-6 の交換用替刃型番の欄に掲載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-300s-b-f-c-21b",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "300s-B"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 21B"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 3 シリーズ3」欄に本体型番 300s-B が掲載され、対応する替刃として F/C 21Bが記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "braun-310s-f-c-21b",
+      "appliance": {
+        "maker": "ブラウン",
+        "model": "310s"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラウン",
+        "partNumber": "F/C 21B"
+      },
+      "fit": "compatible",
+      "notes": "ブラウン公式「替刃互換表 2026年 秋・冬版」（表面の対応替刃早見表）の「Series 3 シリーズ3」欄に本体型番 310s が掲載され、対応する替刃として F/C 21Bが記載されている。",
+      "source": {
+        "url": "https://assets.ctfassets.net/5coifxs3udm1/5eIysrAjyhyl4KakQSUzwy/15cfca65e3502712ed73f1c4b721d3f5/2026_BBMG26F-0003.pdf",
+        "title": "ブラウン替刃互換表 2026年 秋・冬版（この替刃互換表は2026年6月時点の情報を掲載したものです。）",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-s9987-30-sh91-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "S9987/30",
+        "name": "Philips shaver 9000 Series ウェット＆ドライ電動シェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH91/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH91/51）の「対応製品」一覧に、本体型番 S9987/30（Philips shaver 9000 Series）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH91_51/shaver-series-9000-and-sp9000-replacement-shaving-heads",
+        "title": "Shaver series 9000 and SP9000 替刃 SH91/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-s9986-30-sh91-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "S9986/30",
+        "name": "Philips shaver 9000 Series ウェット＆ドライ電動シェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH91/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH91/51）の「対応製品」一覧に、本体型番 S9986/30（Philips shaver 9000 Series）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH91_51/shaver-series-9000-and-sp9000-replacement-shaving-heads",
+        "title": "Shaver series 9000 and SP9000 替刃 SH91/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-s9985-30-sh91-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "S9985/30",
+        "name": "Philips shaver 9000 Series ウェット＆ドライ電動シェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH91/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH91/51）の「対応製品」一覧に、本体型番 S9985/30（Philips shaver 9000 Series）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH91_51/shaver-series-9000-and-sp9000-replacement-shaving-heads",
+        "title": "Shaver series 9000 and SP9000 替刃 SH91/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-s9697-50-sh91-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "S9697/50",
+        "name": "Shaver 9000 series ウェット＆ドライ電動シェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH91/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH91/51）の「対応製品」一覧に、本体型番 S9697/50（Shaver 9000 series）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH91_51/shaver-series-9000-and-sp9000-replacement-shaving-heads",
+        "title": "Shaver series 9000 and SP9000 替刃 SH91/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-sp9840-32-sh91-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "SP9840/32",
+        "name": "Philips shaver S9000 Prestige ウェット＆ドライ電動シェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH91/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH91/51）の「対応製品」一覧に、本体型番 SP9840/32（Philips shaver S9000 Prestige）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH91_51/shaver-series-9000-and-sp9000-replacement-shaving-heads",
+        "title": "Shaver series 9000 and SP9000 替刃 SH91/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-sp9883-36-sh91-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "SP9883/36",
+        "name": "Philips shaver S9000 Prestige ウェット＆ドライ電動シェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH91/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH91/51）の「対応製品」一覧に、本体型番 SP9883/36（Philips shaver S9000 Prestige）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH91_51/shaver-series-9000-and-sp9000-replacement-shaving-heads",
+        "title": "Shaver series 9000 and SP9000 替刃 SH91/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-xp9402-11-sh92-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "XP9402/11",
+        "name": "i9000 Prestige Ultra ウェット＆ドライ電動シェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH92/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH92/51）の「対応製品」一覧に、本体型番 XP9402/11（i9000 Prestige Ultra）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH92_51/sh92-replacement-shaving-heads",
+        "title": "SH92 替刃 SH92/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-xp9404-11-sh92-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "XP9404/11",
+        "name": "i9000 Prestige Ultra ウェット＆ドライ電動シェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH92/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH92/51）の「対応製品」一覧に、本体型番 XP9404/11（i9000 Prestige Ultra）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH92_51/sh92-replacement-shaving-heads",
+        "title": "SH92 替刃 SH92/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-xp9201-05-sh92-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "XP9201/05",
+        "name": "i9000 Prestige ウェット＆ドライ電動シェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH92/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH92/51）の「対応製品」一覧に、本体型番 XP9201/05（i9000 Prestige）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH92_51/sh92-replacement-shaving-heads",
+        "title": "SH92 替刃 SH92/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-s791-06-sh92-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "S791/06",
+        "name": "Philips Shaver 700 Series コンパクトシェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH92/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH92/51）の「対応製品」一覧に、本体型番 S791/06（Philips Shaver 700 Series）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH92_51/sh92-replacement-shaving-heads",
+        "title": "SH92 替刃 SH92/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-s801-05-sh92-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "S801/05",
+        "name": "Compact Shaver 800 Series コンパクトシェーバー 800シリーズ"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH92/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH92/51）の「対応製品」一覧に、本体型番 S801/05（Compact Shaver 800 Series）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH92_51/sh92-replacement-shaving-heads",
+        "title": "SH92 替刃 SH92/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-s7887-10-sh71-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "S7887/10",
+        "name": "Philips shaver 7000 Series ウェット＆ドライ電動シェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH71/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH71/51）の「対応製品」一覧に、本体型番 S7887/10（Philips shaver 7000 Series）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH71_51/shaver-series-7000-5000-replacement-shaving-heads",
+        "title": "Shaver series 7000, 5000 替刃 SH71/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-s7885-10-sh71-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "S7885/10",
+        "name": "Philips shaver 7000 Series ウェット＆ドライ電動シェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH71/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH71/51）の「対応製品」一覧に、本体型番 S7885/10（Philips shaver 7000 Series）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH71_51/shaver-series-7000-5000-replacement-shaving-heads",
+        "title": "Shaver series 7000, 5000 替刃 SH71/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-s5889-10-sh71-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "S5889/10",
+        "name": "Philips shaver 5000 Series ウェット＆ドライ電動シェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH71/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH71/51）の「対応製品」一覧に、本体型番 S5889/10（Philips shaver 5000 Series）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH71_51/shaver-series-7000-5000-replacement-shaving-heads",
+        "title": "Shaver series 7000, 5000 替刃 SH71/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-s5880-10-sh71-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "S5880/10",
+        "name": "Philips shaver 5000 Series ウェット＆ドライ電動シェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH71/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH71/51）の「対応製品」一覧に、本体型番 S5880/10（Philips shaver 5000 Series）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH71_51/shaver-series-7000-5000-replacement-shaving-heads",
+        "title": "Shaver series 7000, 5000 替刃 SH71/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-s592-05-sh71-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "S592/05",
+        "name": "Philips Shaver 500 Series コンパクトシェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH71/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH71/51）の「対応製品」一覧に、本体型番 S592/05（Philips Shaver 500 Series）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH71_51/shaver-series-7000-5000-replacement-shaving-heads",
+        "title": "Shaver series 7000, 5000 替刃 SH71/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-s3882-00-sh30-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "S3882/00",
+        "name": "Shaver 3000 Series ウェット＆ドライ電動シェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH30/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH30/51）の「対応製品」一覧に、本体型番 S3882/00（Shaver 3000 Series）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH30_51/sh30-replacement-shaving-heads",
+        "title": "SH30 替刃 SH30/51 SH30/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-x3001-00-sh30-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "X3001/00",
+        "name": "Shaver 3000X Series ウェット＆ドライ電動シェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH30/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH30/51）の「対応製品」一覧に、本体型番 X3001/00（Shaver 3000X Series）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH30_51/sh30-replacement-shaving-heads",
+        "title": "SH30 替刃 SH30/51 SH30/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-s2881-00-sh30-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "S2881/00",
+        "name": "Shaver 2000 Series ウェット＆ドライ電動シェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH30/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH30/51）の「対応製品」一覧に、本体型番 S2881/00（Shaver 2000 Series）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH30_51/sh30-replacement-shaving-heads",
+        "title": "SH30 替刃 SH30/51 SH30/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-s1880-00-sh30-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "S1880/00",
+        "name": "Shaver 1000 Series ウェット＆ドライ電動シェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH30/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH30/51）の「対応製品」一覧に、本体型番 S1880/00（Shaver 1000 Series）が掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH30_51/sh30-replacement-shaving-heads",
+        "title": "SH30 替刃 SH30/51 SH30/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-s5445-03-sh50-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "S5445/03",
+        "name": "Shaver series 5000 ウェット＆ドライ電動シェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH50/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH50/51）の「対応製品」一覧に、本体型番 S5445/03（Shaver series 5000）が掲載されている。同じ本体型番は、SH30 替刃 SH30/51 の公式製品ページの「対応製品」一覧にも掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH50_51/sh50-replacement-shaving-heads",
+        "title": "SH50 替刃　SH50/51 SH50/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "philips-s5444-03-sh50-51",
+      "appliance": {
+        "maker": "フィリップス",
+        "model": "S5444/03",
+        "name": "Shaver series 5000 ウェット＆ドライ電動シェーバー"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "フィリップス",
+        "partNumber": "SH50/51"
+      },
+      "fit": "compatible",
+      "notes": "フィリップス公式の替刃製品ページ（SH50/51）の「対応製品」一覧に、本体型番 S5444/03（Shaver series 5000）が掲載されている。同じ本体型番は、SH30 替刃 SH30/51 の公式製品ページの「対応製品」一覧にも掲載されている。",
+      "source": {
+        "url": "https://www.philips.co.jp/c-p/SH50_51/sh50-replacement-shaving-heads",
+        "title": "SH50 替刃　SH50/51 SH50/51 | Philips",
+        "verifiedOn": "2026-12-24"
+      }
+    }
+  ]
+}

@@ -60,6 +60,9 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
   assert.match(sitemap, /printer-ink\//);
   assert.match(sitemap, /printer-ink\/printer-ink-epson-canon-lookup\//);
   assert.match(sitemap, /printer-ink\/printer-ink-brother-lookup\//);
+  assert.match(sitemap, /shaver-blade\//);
+  assert.match(sitemap, /shaver-blade\/shaver-blade-panasonic-lookup\//);
+  assert.match(sitemap, /shaver-blade\/shaver-blade-braun-philips-lookup\//);
 
   const cat = fs.readFileSync(path.join(DIST, 'air-purifier-filter/index.html'), 'utf8');
   assert.doesNotMatch(cat, /noindex/);
@@ -120,10 +123,22 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
   assert.match(printer, /DCP-J929N-W\/B/);
   assert.match(printer, /LC511BK/);
 
+  const shaver = fs.readFileSync(path.join(DIST, 'shaver-blade/index.html'), 'utf8');
+  assert.doesNotMatch(shaver, /noindex/);
+  assert.match(shaver, /data-lookup-count>80</);
+  assert.match(shaver, /ES-L650D/);
+  assert.match(shaver, /ES9610/);
+  assert.match(shaver, /NEVO15010C/);
+  assert.match(shaver, /F\/C 96M/);
+  assert.match(shaver, /S9987\/30/);
+  assert.match(shaver, /SH91\/51/);
+  assert.match(shaver, /S5445\/03/);
+  assert.match(shaver, /SH50\/51/);
+
   const lookup = JSON.parse(fs.readFileSync(path.join(DIST, 'data/lookup.json'), 'utf8'));
-  assert.equal(lookup.records.length, 598);
+  assert.equal(lookup.records.length, 678);
   const partsIndex = JSON.parse(fs.readFileSync(path.join(DIST, 'parts-index.json'), 'utf8'));
-  assert.equal(partsIndex.records.length, 598);
+  assert.equal(partsIndex.records.length, 678);
   assert.ok(partsIndex.records.some((r) => r.model === 'KI-TX100'));
   assert.ok(partsIndex.records.some((r) => r.model === 'MK206SMX'));
   assert.ok(partsIndex.records.some((r) => r.model === 'MC-PJ25A'));
@@ -135,6 +150,9 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
   assert.ok(partsIndex.records.some((r) => r.model === 'EP-988A3'));
   assert.ok(partsIndex.records.some((r) => r.model === 'TS8930'));
   assert.ok(partsIndex.records.some((r) => r.model === 'DCP-J929N-W/B'));
+  assert.ok(partsIndex.records.some((r) => r.model === 'ES-L650D'));
+  assert.ok(partsIndex.records.some((r) => r.model === 'NEVO15010C'));
+  assert.ok(partsIndex.records.some((r) => r.model === 'S5445/03'));
 
   const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/site.json'), 'utf8'));
   assert.equal(site.associateTag, 'nexeedparts-22');
@@ -154,10 +172,12 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
     'humidifier-filter/index.html',
     'robot-vacuum-parts/index.html',
     'printer-ink/index.html',
+    'shaver-blade/index.html',
     'water-purifier-cartridge/torayvino-cartridge-lookup/index.html',
     'humidifier-filter/humidifier-filter-dainichi-lookup/index.html',
     'robot-vacuum-parts/robot-vacuum-parts-roomba-lookup/index.html',
     'printer-ink/printer-ink-epson-canon-lookup/index.html',
+    'shaver-blade/shaver-blade-panasonic-lookup/index.html',
   ];
   for (const rel of pagesWithAmazon) {
     const html = fs.readFileSync(path.join(DIST, rel), 'utf8');
@@ -180,6 +200,9 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
     'printer-ink/index.html',
     'printer-ink/printer-ink-epson-canon-lookup/index.html',
     'printer-ink/printer-ink-brother-lookup/index.html',
+    'shaver-blade/index.html',
+    'shaver-blade/shaver-blade-panasonic-lookup/index.html',
+    'shaver-blade/shaver-blade-braun-philips-lookup/index.html',
   ]) {
     const html = fs.readFileSync(path.join(DIST, rel), 'utf8');
     assert.match(html, /tag=nexeedparts-22/, `${rel} に nexeedparts-22 の Amazon リンクがない`);
@@ -201,7 +224,7 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
   const topHtml = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
   const topIds = [...topHtml.matchAll(/data-lookup-id="/g)];
   assert.ok(topIds.length >= 8 && topIds.length <= 12, `トップの初期表示件数 ${topIds.length}`);
-  assert.ok(topIds.length < 598, 'トップに全598件の生テーブルを出してはいけない');
+  assert.ok(topIds.length < 678, 'トップに全678件の生テーブルを出してはいけない');
   assert.match(topHtml, /data-dash/);
   assert.match(topHtml, /data-index="\/parts-index.json"/);
   assert.match(topHtml, /適合パーツを調べる/);
@@ -211,8 +234,8 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
   assert.match(topHtml, /data-quick-model="EW-DT88"/);
   assert.match(topHtml, /data-quick-model="MC-PJ25A"/);
   assert.match(topHtml, /id="model-guide"/);
-  assert.match(topHtml, /全598件収録/);
-  assert.match(topHtml, /7カテゴリ・主要メーカー対応/);
+  assert.match(topHtml, /全678件収録/);
+  assert.match(topHtml, /8カテゴリ・主要メーカー対応/);
   assert.match(topHtml, /94件/);
   assert.match(topHtml, /81件/);
   assert.match(topHtml, /89件/);
@@ -220,12 +243,15 @@ test('build が必須ファイルを出し、薄いカテゴリを sitemap か�
   assert.match(topHtml, /86件/);
   assert.match(topHtml, /76件/);
   assert.match(topHtml, /87件/);
+  assert.match(topHtml, /80件/);
   assert.match(topHtml, /加湿器フィルター/);
   assert.match(topHtml, /href="\/humidifier-filter\/"/);
   assert.match(topHtml, /ロボット掃除機消耗品/);
   assert.match(topHtml, /href="\/robot-vacuum-parts\/"/);
   assert.match(topHtml, /プリンターインク/);
   assert.match(topHtml, /href="\/printer-ink\/"/);
+  assert.match(topHtml, /電気シェーバー替刃/);
+  assert.match(topHtml, /href="\/shaver-blade\/"/);
   assert.match(topHtml, /品番指定で買い間違い防止/);
   assert.doesNotMatch(topHtml, /最大10%/);
   assert.match(topHtml, /&copy; 2026 型番パーツ帳/);
