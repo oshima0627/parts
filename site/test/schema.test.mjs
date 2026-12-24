@@ -13,9 +13,9 @@ function readJson(file) {
 }
 
 test('公開データセットはスキーマを通る', () => {
-  const slugs = ['air-purifier-filter', 'water-purifier-cartridge', 'toothbrush-head', 'vacuum-bag', 'humidifier-filter', 'robot-vacuum-parts'];
+  const slugs = ['air-purifier-filter', 'water-purifier-cartridge', 'toothbrush-head', 'vacuum-bag', 'humidifier-filter', 'robot-vacuum-parts', 'printer-ink'];
   const datasets = loadAllDatasets(path.join(ROOT, 'content/data'), slugs);
-  assert.equal(datasets.length, 6);
+  assert.equal(datasets.length, 7);
   const byCategory = Object.fromEntries(datasets.map((ds) => [ds.category, ds]));
   assert.equal(byCategory['water-purifier-cartridge'].records.length, 94);
   assert.equal(byCategory['air-purifier-filter'].records.length, 81);
@@ -23,6 +23,17 @@ test('公開データセットはスキーマを通る', () => {
   assert.equal(byCategory['toothbrush-head'].records.length, 85);
   assert.equal(byCategory['humidifier-filter'].records.length, 86);
   assert.equal(byCategory['robot-vacuum-parts'].records.length, 76);
+  assert.equal(byCategory['printer-ink'].records.length, 87);
+  const printer = byCategory['printer-ink'].records;
+  assert.equal(printer.filter((rec) => rec.appliance.maker === 'エプソン').length, 30);
+  assert.equal(printer.filter((rec) => rec.appliance.maker === 'キヤノン').length, 30);
+  assert.equal(printer.filter((rec) => rec.appliance.maker === 'ブラザー').length, 27);
+  assert.equal(new Set(printer.map((rec) => rec.source.url)).size, 51);
+  for (const rec of printer) {
+    assert.equal(rec.source.verifiedOn, '2026-12-24');
+    assert.equal(rec.fit, 'compatible');
+    assert.equal(rec.consumable.kind, 'genuine');
+  }
   const discontinued = byCategory['water-purifier-cartridge'].records.filter((rec) =>
     (rec.notes || '').includes('生産終了品'),
   );

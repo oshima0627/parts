@@ -1,0 +1,1834 @@
+{
+  "schemaVersion": 1,
+  "category": "printer-ink",
+  "updated": "2026-12-24",
+  "records": [
+    {
+      "id": "epson-ep-988a3-kzr-6cl",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EP-988A3",
+        "name": "カラリオプリンター EP-988A3"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "KZR-6CL",
+        "name": "KZR-6CL（6色パック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「消耗品・オプション」のインク一覧に型番 KZR-6CL（6色パック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/colorio/ep988a3/supply.htm",
+        "title": "カラリオプリンター EP-988A3 消耗品・オプション｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ep-988a3-kzr-bk",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EP-988A3",
+        "name": "カラリオプリンター EP-988A3"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "KZR-BK",
+        "name": "KZR-BK（ブラック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「消耗品・オプション」のインク一覧に型番 KZR-BK（ブラック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/colorio/ep988a3/supply.htm",
+        "title": "カラリオプリンター EP-988A3 消耗品・オプション｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ep-889aw-ab-ap-kni-6cl",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EP-889AW/AB/AP",
+        "name": "カラリオプリンター EP-889AW/AB/AP"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "KNI-6CL",
+        "name": "KNI-6CL（6色パック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「消耗品・オプション」のインク一覧に型番 KNI-6CL（6色パック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/colorio/ep889a/supply.htm",
+        "title": "カラリオプリンター EP-889AW/AB/AP 消耗品・オプション｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ep-889aw-ab-ap-kni-bk",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EP-889AW/AB/AP",
+        "name": "カラリオプリンター EP-889AW/AB/AP"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "KNI-BK",
+        "name": "KNI-BK（ブラック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「消耗品・オプション」のインク一覧に型番 KNI-BK（ブラック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/colorio/ep889a/supply.htm",
+        "title": "カラリオプリンター EP-889AW/AB/AP 消耗品・オプション｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ep-819a-kak-6cl",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EP-819A",
+        "name": "カラリオプリンター EP-819A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "KAK-6CL",
+        "name": "KAK-6CL（6色パック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「消耗品・オプション」のインク一覧に型番 KAK-6CL（6色パック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/colorio/ep819a/supply.htm",
+        "title": "カラリオプリンター EP-819A 消耗品・オプション｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ep-819a-kak-bk",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EP-819A",
+        "name": "カラリオプリンター EP-819A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "KAK-BK",
+        "name": "KAK-BK（ブラック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「消耗品・オプション」のインク一覧に型番 KAK-BK（ブラック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/colorio/ep819a/supply.htm",
+        "title": "カラリオプリンター EP-819A 消耗品・オプション｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ep-719a-kak-6cl",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EP-719A",
+        "name": "カラリオプリンター EP-719A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "KAK-6CL",
+        "name": "KAK-6CL（6色パック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「消耗品・オプション」のインク一覧に型番 KAK-6CL（6色パック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/colorio/ep719a/supply.htm",
+        "title": "カラリオプリンター EP-719A 消耗品・オプション｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ew-559a-ib17cl4a",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EW-559A",
+        "name": "カラリオプリンター EW-559A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "IB17CL4A",
+        "name": "IB17CL4A（4色パック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「オプション・消耗品」のインク一覧に型番 IB17CL4A（4色パック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/colorio/ew559a/supply.htm",
+        "title": "カラリオプリンター EW-559A オプション・消耗品｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ew-456a-med-4cl",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EW-456A",
+        "name": "カラリオプリンター EW-456A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "MED-4CL",
+        "name": "MED-4CL（4色パック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「オプション・消耗品」のインク一覧に型番 MED-4CL（4色パック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/colorio/ew456a/supply.htm",
+        "title": "カラリオプリンター EW-456A オプション・消耗品｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ew-456a-med-bk",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EW-456A",
+        "name": "カラリオプリンター EW-456A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "MED-BK",
+        "name": "MED-BK（ブラック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「オプション・消耗品」のインク一覧に型番 MED-BK（ブラック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/colorio/ew456a/supply.htm",
+        "title": "カラリオプリンター EW-456A オプション・消耗品｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ew-056a-med-4cl",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EW-056A",
+        "name": "カラリオプリンター EW-056A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "MED-4CL",
+        "name": "MED-4CL（4色パック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「オプション・消耗品」のインク一覧に型番 MED-4CL（4色パック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/colorio/ew056a/supply.htm",
+        "title": "カラリオプリンター EW-056A オプション・消耗品｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ep-50v-sor-6cl",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EP-50V",
+        "name": "カラリオプリンター EP-50V"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "SOR-6CL",
+        "name": "SOR-6CL（6色パック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「消耗品・オプション」のインク一覧に型番 SOR-6CL（6色パック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/colorio/ep50v/supply.htm",
+        "title": "カラリオプリンター EP-50V 消耗品・オプション｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ep-315-ic6cl70",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EP-315",
+        "name": "カラリオプリンター EP-315"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "IC6CL70",
+        "name": "IC6CL70（6色パック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「オプション・消耗品」のインク一覧に型番 IC6CL70（6色パック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/colorio/ep315/supply.htm",
+        "title": "カラリオプリンター EP-315 オプション・消耗品｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ep-982a3-ic6cl80",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EP-982A3",
+        "name": "カラリオプリンター EP-982A3"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "IC6CL80",
+        "name": "IC6CL80（6色パック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「インク・用紙」のインクカートリッジ一覧に型番 IC6CL80（6色パック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/colorio/ep982a3/supply.htm",
+        "title": "カラリオプリンター EP-982A3 インク・用紙｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-pf-71-iccl81",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "PF-71",
+        "name": "カラリオプリンター PF-71"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "ICCL81",
+        "name": "ICCL81（4色一体タイプ）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「消耗品・オプション」のインク一覧に型番 ICCL81（4色一体タイプ）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/colorio/pf71/supply.htm",
+        "title": "カラリオプリンター PF-71 消耗品・オプション｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ew-m638t-yad-bk",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EW-M638T",
+        "name": "エコタンク搭載モデル EW-M638T"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "YAD-BK",
+        "name": "YAD-BK（ヤドカリ ブラック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「消耗品・オプション」のインク一覧に型番 YAD-BK（ヤドカリ ブラック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/ecotank/ewm638t/supply.htm",
+        "title": "エコタンク搭載モデル EW-M638T 消耗品・オプション｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ew-m638t-har-c",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EW-M638T",
+        "name": "エコタンク搭載モデル EW-M638T"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "HAR-C",
+        "name": "HAR-C（ハリネズミ シアン）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「消耗品・オプション」のインク一覧に型番 HAR-C（ハリネズミ シアン）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/ecotank/ewm638t/supply.htm",
+        "title": "エコタンク搭載モデル EW-M638T 消耗品・オプション｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ep-m476t-oha-bk",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EP-M476T",
+        "name": "エコタンク搭載モデル EP-M476T"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "OHA-BK",
+        "name": "OHA-BK（オハジキ ブラック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「オプション・消耗品」のインク一覧に型番 OHA-BK（オハジキ ブラック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/ecotank/epm476t/supply.htm",
+        "title": "エコタンク搭載モデル EP-M476T オプション・消耗品｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ew-m973a3t-tob-pb",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EW-M973A3T",
+        "name": "エコタンク搭載モデル EW-M973A3T"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "TOB-PB",
+        "name": "TOB-PB（トビバコ フォトブラック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「オプション・消耗品」のインク一覧に型番 TOB-PB（トビバコ フォトブラック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/ecotank/ewm973a3t/supply.htm",
+        "title": "エコタンク搭載モデル EW-M973A3T オプション・消耗品｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ew-m757tw-tb-tp-keta-5cl",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EW-M757TW/TB/TP",
+        "name": "エコタンク搭載モデル EW-M757TW/TB/TP"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "KETA-5CL",
+        "name": "KETA-5CL（ケンダマ・タケトンボ 5色パック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式製品ページ「消耗品・オプション」のインク一覧に型番 KETA-5CL（ケンダマ・タケトンボ 5色パック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/products/ecotank/ewm757t/supply.htm",
+        "title": "エコタンク搭載モデル EW-M757TW/TB/TP 消耗品・オプション｜製品情報｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ep-979a3-ic6cl80",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EP-979A3",
+        "name": "カラリオプリンター EP-979A3"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "IC6CL80",
+        "name": "IC6CL80（６色パック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式サポート「消耗品情報・オプション情報」の消耗品一覧（インクカートリッジ）に型番 IC6CL80（６色パック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/support/portal/shoumouhin/ep-979a3.htm",
+        "title": "カラリオプリンター EP-979A3 消耗品情報・オプション情報｜サポート＆ダウンロード｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ep-881aw-kam-6cl",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EP-881AW",
+        "name": "カラリオプリンター EP-881AW"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "KAM-6CL",
+        "name": "KAM-6CL（カメ ６色パック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式サポート「消耗品情報・オプション情報」の消耗品一覧（インクカートリッジ）に型番 KAM-6CL（カメ ６色パック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/support/portal/shoumouhin/ep-881aw.htm",
+        "title": "カラリオプリンター EP-881AW 消耗品情報・オプション情報｜サポート＆ダウンロード｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ep-881aw-kam-bk",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EP-881AW",
+        "name": "カラリオプリンター EP-881AW"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "KAM-BK",
+        "name": "KAM-BK（カメ ブラック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式サポート「消耗品情報・オプション情報」の消耗品一覧（インクカートリッジ）に型番 KAM-BK（カメ ブラック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/support/portal/shoumouhin/ep-881aw.htm",
+        "title": "カラリオプリンター EP-881AW 消耗品情報・オプション情報｜サポート＆ダウンロード｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ep-879aw-kui-6cl",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EP-879AW",
+        "name": "カラリオプリンター EP-879AW"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "KUI-6CL",
+        "name": "KUI-6CL（クマノミ ６色パック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式サポート「消耗品情報・オプション情報」の消耗品一覧（インクカートリッジ）に型番 KUI-6CL（クマノミ ６色パック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/support/portal/shoumouhin/ep-879aw.htm",
+        "title": "カラリオプリンター EP-879AW 消耗品情報・オプション情報｜サポート＆ダウンロード｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ew-452a-mug-4cl",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EW-452A",
+        "name": "カラリオプリンター EW-452A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "MUG-4CL",
+        "name": "MUG-4CL（マグカップ 4色パック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式サポート「消耗品情報・オプション情報」の消耗品一覧（インクカートリッジ）に型番 MUG-4CL（マグカップ 4色パック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/support/portal/shoumouhin/ew-452a.htm",
+        "title": "カラリオプリンター EW-452A 消耗品情報・オプション情報｜サポート＆ダウンロード｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ew-452a-mug-bk",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EW-452A",
+        "name": "カラリオプリンター EW-452A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "MUG-BK",
+        "name": "MUG-BK（マグカップ ブラック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式サポート「消耗品情報・オプション情報」の消耗品一覧（インクカートリッジ）に型番 MUG-BK（マグカップ ブラック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/support/portal/shoumouhin/ew-452a.htm",
+        "title": "カラリオプリンター EW-452A 消耗品情報・オプション情報｜サポート＆ダウンロード｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ew-052a-mug-4cl",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EW-052A",
+        "name": "カラリオプリンター EW-052A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "MUG-4CL",
+        "name": "MUG-4CL（マグカップ 4色パック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式サポート「消耗品情報・オプション情報」の消耗品一覧（インクカートリッジ）に型番 MUG-4CL（マグカップ 4色パック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/support/portal/shoumouhin/ew-052a.htm",
+        "title": "カラリオプリンター EW-052A 消耗品情報・オプション情報｜サポート＆ダウンロード｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ep-816a-sat-6cl",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EP-816A",
+        "name": "カラリオプリンター EP-816A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "SAT-6CL",
+        "name": "SAT-6CL（サツマイモ ６色パック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式サポート「消耗品情報・オプション情報」の消耗品一覧（インクカートリッジ）に型番 SAT-6CL（サツマイモ ６色パック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/support/portal/shoumouhin/ep-816a.htm",
+        "title": "カラリオプリンター EP-816A 消耗品情報・オプション情報｜サポート＆ダウンロード｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-ep-810aw-ith-6cl",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "EP-810AW",
+        "name": "カラリオプリンター EP-810AW"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "ITH-6CL",
+        "name": "ITH-6CL（イチョウ ６色セット）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式サポート「消耗品情報・オプション情報」の消耗品一覧（インクカートリッジ）に型番 ITH-6CL（イチョウ ６色セット）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/support/portal/shoumouhin/ep-810aw.htm",
+        "title": "カラリオプリンター EP-810AW 消耗品情報・オプション情報｜サポート＆ダウンロード｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "epson-px-049a-rdh-4cl",
+      "appliance": {
+        "maker": "エプソン",
+        "model": "PX-049A",
+        "name": "カラリオプリンター PX-049A"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "エプソン",
+        "partNumber": "RDH-4CL",
+        "name": "RDH-4CL（リコーダー ４色パック）"
+      },
+      "fit": "compatible",
+      "notes": "エプソン公式サポート「消耗品情報・オプション情報」の消耗品一覧（インクカートリッジ）に型番 RDH-4CL（リコーダー ４色パック）として掲載。",
+      "source": {
+        "url": "https://www.epson.jp/support/portal/shoumouhin/px-049a.htm",
+        "title": "カラリオプリンター PX-049A 消耗品情報・オプション情報｜サポート＆ダウンロード｜エプソン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts8930-bci-331-bk-c-m-y-gy-bci-330",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS8930",
+        "name": "PIXUS TS8930"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BCI-331（BK/C/M/Y/GY）+BCI-330 マルチパック",
+        "name": "インクタンク BCI-331（BK/C/M/Y/GY）+BCI-330 マルチパック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS8930 のページに「インクタンク BCI-331（BK/C/M/Y/GY）+BCI-330 マルチパック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts8930",
+        "title": "PIXUS TS8930 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts8930-bci-330pgbk",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS8930",
+        "name": "PIXUS TS8930"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BCI-330PGBK",
+        "name": "インクタンク BCI-330PGBK ブラック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS8930 のページに「インクタンク BCI-330PGBK ブラック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts8930",
+        "title": "PIXUS TS8930 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts8830-bci-331-bk-c-m-y-gy-bci-330",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS8830",
+        "name": "PIXUS TS8830"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BCI-331（BK/C/M/Y/GY）+BCI-330 マルチパック",
+        "name": "インクタンク BCI-331（BK/C/M/Y/GY）+BCI-330 マルチパック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS8830 のページに「インクタンク BCI-331（BK/C/M/Y/GY）+BCI-330 マルチパック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts8830",
+        "title": "PIXUS TS8830 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts8730-bci-331-bk-c-m-y-gy-bci-330",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS8730",
+        "name": "PIXUS TS8730"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BCI-331（BK/C/M/Y/GY）+BCI-330 マルチパック",
+        "name": "インクタンク BCI-331（BK/C/M/Y/GY）+BCI-330 マルチパック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS8730 のページに「インクタンク BCI-331（BK/C/M/Y/GY）+BCI-330 マルチパック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts8730",
+        "title": "PIXUS TS8730 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts8630-bci-331-bk-c-m-y-gy-bci-330",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS8630",
+        "name": "PIXUS TS8630"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BCI-331（BK/C/M/Y/GY）+BCI-330 マルチパック",
+        "name": "インクタンク BCI-331（BK/C/M/Y/GY）+BCI-330 マルチパック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS8630 のページに「インクタンク BCI-331（BK/C/M/Y/GY）+BCI-330 マルチパック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts8630",
+        "title": "PIXUS TS8630 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts8530-bci-331-bk-c-m-y-gy-bci-330",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS8530",
+        "name": "PIXUS TS8530"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BCI-331（BK/C/M/Y/GY）+BCI-330 マルチパック",
+        "name": "インクタンク BCI-331（BK/C/M/Y/GY）+BCI-330 マルチパック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS8530 のページに「インクタンク BCI-331（BK/C/M/Y/GY）+BCI-330 マルチパック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts8530",
+        "title": "PIXUS TS8530 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts7630-bci-331-bk-c-m-y-bci-330",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS7630",
+        "name": "PIXUS TS7630"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BCI-331（BK/C/M/Y）+BCI-330 マルチパック",
+        "name": "インクタンク BCI-331（BK/C/M/Y）+BCI-330 マルチパック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS7630 のページに「インクタンク BCI-331（BK/C/M/Y）+BCI-330 マルチパック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts7630",
+        "title": "PIXUS TS7630 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts7630-bci-330pgbk",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS7630",
+        "name": "PIXUS TS7630"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BCI-330PGBK",
+        "name": "インクタンク BCI-330PGBK ブラック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS7630 のページに「インクタンク BCI-330PGBK ブラック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts7630",
+        "title": "PIXUS TS7630 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts7530-bci-301-bk-c-m-y-bci-300",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS7530",
+        "name": "PIXUS TS7530"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BCI-301（BK/C/M/Y）+BCI-300 マルチパック",
+        "name": "インクタンク BCI-301（BK/C/M/Y）+BCI-300 マルチパック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS7530 のページに「インクタンク BCI-301（BK/C/M/Y）+BCI-300 マルチパック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts7530",
+        "title": "PIXUS TS7530 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts7430-bci-381-bk-c-m-y-bci-380",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS7430",
+        "name": "PIXUS TS7430"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BCI-381（BK/C/M/Y）+BCI-380 マルチパック",
+        "name": "インクタンク BCI-381（BK/C/M/Y）+BCI-380 マルチパック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS7430 のページに「インクタンク BCI-381（BK/C/M/Y）+BCI-380 マルチパック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts7430",
+        "title": "PIXUS TS7430 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts6330-bci-381-bk-c-m-y-bci-380",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS6330",
+        "name": "PIXUS TS6330"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BCI-381（BK/C/M/Y）+BCI-380 マルチパック",
+        "name": "インクタンク BCI-381（BK/C/M/Y）+BCI-380 マルチパック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS6330 のページに「インクタンク BCI-381（BK/C/M/Y）+BCI-380 マルチパック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts6330",
+        "title": "PIXUS TS6330 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts6130-bci-381-bk-c-m-y-bci-380",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS6130",
+        "name": "PIXUS TS6130"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BCI-381（BK/C/M/Y）+BCI-380 マルチパック",
+        "name": "インクタンク BCI-381（BK/C/M/Y）+BCI-380 マルチパック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS6130 のページに「インクタンク BCI-381（BK/C/M/Y）+BCI-380 マルチパック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts6130",
+        "title": "PIXUS TS6130 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts8130-bci-381-bk-c-m-y-gy-bci-380",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS8130",
+        "name": "PIXUS TS8130"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BCI-381（BK/C/M/Y/GY）+BCI-380 マルチパック",
+        "name": "インクタンク BCI-381（BK/C/M/Y/GY）+BCI-380 マルチパック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS8130 のページに「インクタンク BCI-381（BK/C/M/Y/GY）+BCI-380 マルチパック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts8130",
+        "title": "PIXUS TS8130 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-tr9530-bci-381-bk-c-m-y-bci-380",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TR9530",
+        "name": "TR9530"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BCI-381（BK/C/M/Y）+BCI-380 マルチパック",
+        "name": "インクタンク BCI-381（BK/C/M/Y）+BCI-380 マルチパック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TR9530 のページに「インクタンク BCI-381（BK/C/M/Y）+BCI-380 マルチパック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/tr9530",
+        "title": "TR9530 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-tr8630-bci-381-bk-c-m-y-bci-380",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TR8630",
+        "name": "TR8630"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BCI-381（BK/C/M/Y）+BCI-380 マルチパック",
+        "name": "インクタンク BCI-381（BK/C/M/Y）+BCI-380 マルチパック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TR8630 のページに「インクタンク BCI-381（BK/C/M/Y）+BCI-380 マルチパック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/tr8630",
+        "title": "TR8630 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-tr7530-bci-381-bk-c-m-y-bci-380",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TR7530",
+        "name": "PIXUS TR7530"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BCI-381（BK/C/M/Y）+BCI-380 マルチパック",
+        "name": "インクタンク BCI-381（BK/C/M/Y）+BCI-380 マルチパック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TR7530 のページに「インクタンク BCI-381（BK/C/M/Y）+BCI-380 マルチパック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/tr7530",
+        "title": "PIXUS TR7530 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts5030-bci-371-bk-c-m-y-bci-370",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS5030",
+        "name": "PIXUS TS5030"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BCI-371（BK/C/M/Y）+BCI-370 マルチパック（標準）",
+        "name": "インクタンク BCI-371（BK/C/M/Y）+BCI-370 マルチパック（標準）"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS5030 のページに「インクタンク BCI-371（BK/C/M/Y）+BCI-370 マルチパック（標準）」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts5030",
+        "title": "PIXUS TS5030 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts3730-bc-365",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS3730",
+        "name": "PIXUS TS3730"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BC-365",
+        "name": "FINEカートリッジ BC-365 ブラック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS3730 のページに「FINEカートリッジ BC-365 ブラック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts3730",
+        "title": "PIXUS TS3730 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts3730-bc-366",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS3730",
+        "name": "PIXUS TS3730"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BC-366",
+        "name": "FINEカートリッジ BC-366 3色カラー"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS3730 のページに「FINEカートリッジ BC-366 3色カラー」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts3730",
+        "title": "PIXUS TS3730 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts3530-bc-365",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS3530",
+        "name": "PIXUS TS3530"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BC-365",
+        "name": "FINEカートリッジ BC-365 ブラック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS3530 のページに「FINEカートリッジ BC-365 ブラック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts3530",
+        "title": "PIXUS TS3530 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts6730-bc-385",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS6730",
+        "name": "PIXUS TS6730"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BC-385",
+        "name": "FINEカートリッジ BC-385 ブラック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS6730 のページに「FINEカートリッジ BC-385 ブラック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts6730",
+        "title": "PIXUS TS6730 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts6630-bc-385",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS6630",
+        "name": "PIXUS TS6630"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BC-385",
+        "name": "FINEカートリッジ BC-385 ブラック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS6630 のページに「FINEカートリッジ BC-385 ブラック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts6630",
+        "title": "PIXUS TS6630 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts5530-bc-395",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS5530",
+        "name": "PIXUS TS5530"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BC-395",
+        "name": "FINEカートリッジ BC-395 ブラック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS5530 のページに「FINEカートリッジ BC-395 ブラック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts5530",
+        "title": "PIXUS TS5530 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts5430-bc-360",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS5430",
+        "name": "PIXUS TS5430"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BC-360",
+        "name": "FINEカートリッジ BC-360 ブラック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS5430 のページに「FINEカートリッジ BC-360 ブラック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts5430",
+        "title": "PIXUS TS5430 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-ts3330-bc-345",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TS3330",
+        "name": "PIXUS TS3330"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BC-345",
+        "name": "FINEカートリッジ BC-345 ブラック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TS3330 のページに「FINEカートリッジ BC-345 ブラック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/ts3330",
+        "title": "PIXUS TS3330 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-tr4530-bc-345",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "TR4530",
+        "name": "TR4530"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "BC-345",
+        "name": "FINEカートリッジ BC-345 ブラック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の TR4530 のページに「FINEカートリッジ BC-345 ブラック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/tr4530",
+        "title": "TR4530 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-xk140-xki-n21-bk-c-m-y-xki-n20",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "XK140",
+        "name": "PIXUS XK140"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "XKI-N21（BK/C/M/Y）+XKI-N20 マルチパック",
+        "name": "インクタンク XKI-N21（BK/C/M/Y）+XKI-N20 マルチパック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の XK140 のページに「インクタンク XKI-N21（BK/C/M/Y）+XKI-N20 マルチパック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/xk140",
+        "title": "PIXUS XK140 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-xk500-xki-n21-bk-c-m-y-pb-xki-n20",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "XK500",
+        "name": "PIXUS XK500"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "XKI-N21（BK/C/M/Y/PB）+XKI-N20 マルチパック",
+        "name": "インクタンク XKI-N21（BK/C/M/Y/PB）+XKI-N20 マルチパック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の XK500 のページに「インクタンク XKI-N21（BK/C/M/Y/PB）+XKI-N20 マルチパック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/xk500",
+        "title": "PIXUS XK500 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-xk90-xki-n11-bk-c-m-y-pb-xki-n10",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "XK90",
+        "name": "PIXUS XK90"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "XKI-N11（BK/C/M/Y/PB）+XKI-N10 マルチパック",
+        "name": "インクタンク XKI-N11（BK/C/M/Y/PB）+XKI-N10 マルチパック"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の XK90 のページに「インクタンク XKI-N11（BK/C/M/Y/PB）+XKI-N10 マルチパック」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/xk90",
+        "title": "PIXUS XK90 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "canon-g1330-gi-31pgbk",
+      "appliance": {
+        "maker": "キヤノン",
+        "model": "G1330",
+        "name": "G1330"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "キヤノン",
+        "partNumber": "GI-31PGBK",
+        "name": "インクボトル GI-31PGBK"
+      },
+      "fit": "compatible",
+      "notes": "キヤノン公式「機種名検索：インクジェットプリンター消耗品」の G1330 のページに「インクボトル GI-31PGBK」として掲載。",
+      "source": {
+        "url": "https://personal.canon.jp/product/supply/models/g1330",
+        "title": "G1330 消耗品インクジェットプリンター消耗品｜個人｜キヤノン",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-dcp-j929n-w-b-lc511bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "DCP-J929N-W/B",
+        "name": "ブラザー インクジェットプリンター・複合機 DCP-J929N-W/B"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC511BK",
+        "name": "インクカートリッジ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J529N、DCP-J916N、DCP-J929N-W/B、MFC-J908N、MFC-J742DN/DWN、MFC-J943DN/DWN）のインク一覧に、インクカートリッジ（黒） 型番 LC511BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-dcp-j916n-lc511bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "DCP-J916N",
+        "name": "ブラザー インクジェットプリンター・複合機 DCP-J916N"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC511BK",
+        "name": "インクカートリッジ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J529N、DCP-J916N、DCP-J929N-W/B、MFC-J908N、MFC-J742DN/DWN、MFC-J943DN/DWN）のインク一覧に、インクカートリッジ（黒） 型番 LC511BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-mfc-j943dn-dwn-lc511bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "MFC-J943DN/DWN",
+        "name": "ブラザー インクジェットプリンター・複合機 MFC-J943DN/DWN"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC511BK",
+        "name": "インクカートリッジ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J529N、DCP-J916N、DCP-J929N-W/B、MFC-J908N、MFC-J742DN/DWN、MFC-J943DN/DWN）のインク一覧に、インクカートリッジ（黒） 型番 LC511BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-dcp-j529n-lc511-4pk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "DCP-J529N",
+        "name": "ブラザー インクジェットプリンター・複合機 DCP-J529N"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC511-4PK",
+        "name": "インクカートリッジ（お徳用4色パック）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J529N、DCP-J916N、DCP-J929N-W/B、MFC-J908N、MFC-J742DN/DWN、MFC-J943DN/DWN）のインク一覧に、インクカートリッジ（お徳用4色パック） 型番 LC511-4PK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-dcp-j1270n-lc514bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "DCP-J1270N",
+        "name": "ブラザー インクジェットプリンター・複合機 DCP-J1270N"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC514BK",
+        "name": "インクカートリッジ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J1270N）のインク一覧に、インクカートリッジ（黒） 型番 LC514BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-dcp-j928n-w-b-lc411bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "DCP-J928N-W/B",
+        "name": "ブラザー インクジェットプリンター・複合機 DCP-J928N-W/B"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC411BK",
+        "name": "インクカートリッジ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J928N-W/B、DCP-J528N、MFC-J905N、DCP-J915N、DCP-J1800N、DCP-J926N-W/B、DCP-J526N、MFC-J904N、MFC-J739DN/DWN、MFC-J939DN/DWN、DCP-J914N）のインク一覧に、インクカートリッジ（黒） 型番 LC411BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-dcp-j926n-w-b-lc411bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "DCP-J926N-W/B",
+        "name": "ブラザー インクジェットプリンター・複合機 DCP-J926N-W/B"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC411BK",
+        "name": "インクカートリッジ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J928N-W/B、DCP-J528N、MFC-J905N、DCP-J915N、DCP-J1800N、DCP-J926N-W/B、DCP-J526N、MFC-J904N、MFC-J739DN/DWN、MFC-J939DN/DWN、DCP-J914N）のインク一覧に、インクカートリッジ（黒） 型番 LC411BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-dcp-j528n-lc411bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "DCP-J528N",
+        "name": "ブラザー インクジェットプリンター・複合機 DCP-J528N"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC411BK",
+        "name": "インクカートリッジ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J928N-W/B、DCP-J528N、MFC-J905N、DCP-J915N、DCP-J1800N、DCP-J926N-W/B、DCP-J526N、MFC-J904N、MFC-J739DN/DWN、MFC-J939DN/DWN、DCP-J914N）のインク一覧に、インクカートリッジ（黒） 型番 LC411BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-mfc-j905n-lc411bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "MFC-J905N",
+        "name": "ブラザー インクジェットプリンター・複合機 MFC-J905N"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC411BK",
+        "name": "インクカートリッジ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J928N-W/B、DCP-J528N、MFC-J905N、DCP-J915N、DCP-J1800N、DCP-J926N-W/B、DCP-J526N、MFC-J904N、MFC-J739DN/DWN、MFC-J939DN/DWN、DCP-J914N）のインク一覧に、インクカートリッジ（黒） 型番 LC411BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-dcp-j915n-lc411-4pk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "DCP-J915N",
+        "name": "ブラザー インクジェットプリンター・複合機 DCP-J915N"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC411-4PK",
+        "name": "インクカートリッジ（お徳用4色パック）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J928N-W/B、DCP-J528N、MFC-J905N、DCP-J915N、DCP-J1800N、DCP-J926N-W/B、DCP-J526N、MFC-J904N、MFC-J739DN/DWN、MFC-J939DN/DWN、DCP-J914N）のインク一覧に、インクカートリッジ（お徳用4色パック） 型番 LC411-4PK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-dcp-j1800n-lc411bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "DCP-J1800N",
+        "name": "ブラザー インクジェットプリンター・複合機 DCP-J1800N"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC411BK",
+        "name": "インクカートリッジ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J928N-W/B、DCP-J528N、MFC-J905N、DCP-J915N、DCP-J1800N、DCP-J926N-W/B、DCP-J526N、MFC-J904N、MFC-J739DN/DWN、MFC-J939DN/DWN、DCP-J914N）のインク一覧に、インクカートリッジ（黒） 型番 LC411BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-dcp-j4140n-lc416bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "DCP-J4140N",
+        "name": "ブラザー インクジェットプリンター・複合機 DCP-J4140N"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC416BK",
+        "name": "インクカートリッジ 標準タイプ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J4143N、MFC-J4443N、MFC-J4543N、DCP-J4140N、MFC-J4440N、MFC-J4540N、MFC-J4940DN）のインク一覧に、インクカートリッジ 標準タイプ（黒） 型番 LC416BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-mfc-j4440n-lc416bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "MFC-J4440N",
+        "name": "ブラザー インクジェットプリンター・複合機 MFC-J4440N"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC416BK",
+        "name": "インクカートリッジ 標準タイプ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J4143N、MFC-J4443N、MFC-J4543N、DCP-J4140N、MFC-J4440N、MFC-J4540N、MFC-J4940DN）のインク一覧に、インクカートリッジ 標準タイプ（黒） 型番 LC416BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-mfc-j4940dn-lc416xlbk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "MFC-J4940DN",
+        "name": "ブラザー インクジェットプリンター・複合機 MFC-J4940DN"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC416XLBK",
+        "name": "インクカートリッジ 大容量タイプ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J4143N、MFC-J4443N、MFC-J4543N、DCP-J4140N、MFC-J4440N、MFC-J4540N、MFC-J4940DN）のインク一覧に、インクカートリッジ 大容量タイプ（黒） 型番 LC416XLBK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-dcp-j4143n-lc416bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "DCP-J4143N",
+        "name": "ブラザー インクジェットプリンター・複合機 DCP-J4143N"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC416BK",
+        "name": "インクカートリッジ 標準タイプ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J4143N、MFC-J4443N、MFC-J4543N、DCP-J4140N、MFC-J4440N、MFC-J4540N、MFC-J4940DN）のインク一覧に、インクカートリッジ 標準タイプ（黒） 型番 LC416BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-dcp-j1200n-lc414bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "DCP-J1200N",
+        "name": "ブラザー インクジェットプリンター・複合機 DCP-J1200N"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC414BK",
+        "name": "インクカートリッジ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J1203N、DCP-J1200N）のインク一覧に、インクカートリッジ（黒） 型番 LC414BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-dcp-j981n-lc3111bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "DCP-J981N",
+        "name": "ブラザー インクジェットプリンター・複合機 DCP-J981N"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC3111BK",
+        "name": "インクカートリッジ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J987N、DCP-J587N、DCP-J982N-B/W、DCP-J981N、DCP-J978N-B/W、DCP-J973N、DCP-J972N、DCP-J582N、DCP-J577N、DCP-J572N、MFC-J903N、MFC-J898N、MFC-J893N、MFC-J998DN/DWN、MFC-J738DN/DWN）のインク一覧に、インクカートリッジ（黒） 型番 LC3111BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-mfc-j998dn-dwn-lc3111bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "MFC-J998DN/DWN",
+        "name": "ブラザー インクジェットプリンター・複合機 MFC-J998DN/DWN"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC3111BK",
+        "name": "インクカートリッジ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J987N、DCP-J587N、DCP-J982N-B/W、DCP-J981N、DCP-J978N-B/W、DCP-J973N、DCP-J972N、DCP-J582N、DCP-J577N、DCP-J572N、MFC-J903N、MFC-J898N、MFC-J893N、MFC-J998DN/DWN、MFC-J738DN/DWN）のインク一覧に、インクカートリッジ（黒） 型番 LC3111BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-mfc-j7300cdw-lc412bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "MFC-J7300CDW",
+        "name": "ブラザー インクジェットプリンター・複合機 MFC-J7300CDW"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC412BK",
+        "name": "インクカートリッジ（ブラック）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（MFC-J7300CDW、MFC-J7100CDW）のインク一覧に、インクカートリッジ（ブラック） 型番 LC412BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-mfc-j7100cdw-lc412xlbk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "MFC-J7100CDW",
+        "name": "ブラザー インクジェットプリンター・複合機 MFC-J7100CDW"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC412XLBK",
+        "name": "インクカートリッジ 大容量タイプ（ブラック）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（MFC-J7300CDW、MFC-J7100CDW）のインク一覧に、インクカートリッジ 大容量タイプ（ブラック） 型番 LC412XLBK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-mfc-j7610cdw-lc517xlbk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "MFC-J7610CDW",
+        "name": "ブラザー インクジェットプリンター・複合機 MFC-J7610CDW"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC517XLBK",
+        "name": "インクカートリッジ 大容量タイプ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（MFC-J7610CDW、MFC-J7510CDW）のインク一覧に、インクカートリッジ 大容量タイプ（黒） 型番 LC517XLBK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-mfc-j7310cdw-lc512bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "MFC-J7310CDW",
+        "name": "ブラザー インクジェットプリンター・複合機 MFC-J7310CDW"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC512BK",
+        "name": "インクカートリッジ 標準容量タイプ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（MFC-J7310CDW、MFC-J7210CDW、MFC-J7110CDW、DCP-J7205CDW）のインク一覧に、インクカートリッジ 標準容量タイプ（黒） 型番 LC512BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-dcp-j4250n-lc516bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "DCP-J4250N",
+        "name": "ブラザー インクジェットプリンター・複合機 DCP-J4250N"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC516BK",
+        "name": "インクカートリッジ 標準タイプ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J4250N、MFC-J4450N、MFC-J4950DN、HL-J5113N、MFC-J5010N、MFC-J5115N）のインク一覧に、インクカートリッジ 標準タイプ（黒） 型番 LC516BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-mfc-j4450n-lc516bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "MFC-J4450N",
+        "name": "ブラザー インクジェットプリンター・複合機 MFC-J4450N"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC516BK",
+        "name": "インクカートリッジ 標準タイプ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J4250N、MFC-J4450N、MFC-J4950DN、HL-J5113N、MFC-J5010N、MFC-J5115N）のインク一覧に、インクカートリッジ 標準タイプ（黒） 型番 LC516BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-mfc-j7700cdw-lc417xlbk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "MFC-J7700CDW",
+        "name": "ブラザー インクジェットプリンター・複合機 MFC-J7700CDW"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC417XLBK",
+        "name": "インクカートリッジ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（MFC-J7700CDW、MFC-J7600CDW、MFC-J7500CDW、MFC-J5800CDW、HL-J7010CDW）のインク一覧に、インクカートリッジ（黒） 型番 LC417XLBK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-dcp-j988n-lc3133bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "DCP-J988N",
+        "name": "ブラザー インクジェットプリンター・複合機 DCP-J988N"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC3133BK",
+        "name": "インクカートリッジ 大容量タイプ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J988N、MFC-J1500N、MFC-J1605DN）のインク一覧に、インクカートリッジ 大容量タイプ（黒） 型番 LC3133BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    },
+    {
+      "id": "brother-dcp-j968n-lc211bk",
+      "appliance": {
+        "maker": "ブラザー",
+        "model": "DCP-J968N",
+        "name": "ブラザー インクジェットプリンター・複合機 DCP-J968N"
+      },
+      "consumable": {
+        "kind": "genuine",
+        "maker": "ブラザー",
+        "partNumber": "LC211BK",
+        "name": "インクカートリッジ（黒）"
+      },
+      "fit": "compatible",
+      "notes": "ブラザー公式「消耗品・オプション一覧 | インクジェットプリンター・複合機」の「対応機種」欄（DCP-J968N、DCP-J963N、DCP-J962N、DCP-J767N、DCP-J762N、DCP-J567N、DCP-J562N、MFC-J887N、MFC-J880N、MFC-J990DN/DWN、MFC-J997DN/DWN、MFC-J900DN/DWN、MFC-J907DN/DWN、MFC-J830DN/DWN、MFC-J837DN/DWN、MFC-J730DN/DWN、MFC-J737DN/DWN）のインク一覧に、インクカートリッジ（黒） 型番 LC211BK として掲載。",
+      "source": {
+        "url": "https://www.brother.co.jp/product/printer/inkjet/supply/index.aspx",
+        "title": "消耗品・オプション一覧 | インクジェットプリンター・複合機 | ブラザー",
+        "verifiedOn": "2026-12-24"
+      }
+    }
+  ]
+}
