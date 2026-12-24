@@ -13,9 +13,9 @@ function readJson(file) {
 }
 
 test('公開データセットはスキーマを通る', () => {
-  const slugs = ['air-purifier-filter', 'water-purifier-cartridge', 'toothbrush-head', 'vacuum-bag', 'humidifier-filter', 'robot-vacuum-parts', 'printer-ink'];
+  const slugs = ['air-purifier-filter', 'water-purifier-cartridge', 'toothbrush-head', 'vacuum-bag', 'humidifier-filter', 'robot-vacuum-parts', 'printer-ink', 'shaver-blade'];
   const datasets = loadAllDatasets(path.join(ROOT, 'content/data'), slugs);
-  assert.equal(datasets.length, 7);
+  assert.equal(datasets.length, 8);
   const byCategory = Object.fromEntries(datasets.map((ds) => [ds.category, ds]));
   assert.equal(byCategory['water-purifier-cartridge'].records.length, 94);
   assert.equal(byCategory['air-purifier-filter'].records.length, 81);
@@ -24,6 +24,7 @@ test('公開データセットはスキーマを通る', () => {
   assert.equal(byCategory['humidifier-filter'].records.length, 86);
   assert.equal(byCategory['robot-vacuum-parts'].records.length, 76);
   assert.equal(byCategory['printer-ink'].records.length, 87);
+  assert.equal(byCategory['shaver-blade'].records.length, 80);
   const printer = byCategory['printer-ink'].records;
   assert.equal(printer.filter((rec) => rec.appliance.maker === 'エプソン').length, 30);
   assert.equal(printer.filter((rec) => rec.appliance.maker === 'キヤノン').length, 30);
@@ -33,6 +34,22 @@ test('公開データセットはスキーマを通る', () => {
     assert.equal(rec.source.verifiedOn, '2026-12-24');
     assert.equal(rec.fit, 'compatible');
     assert.equal(rec.consumable.kind, 'genuine');
+  }
+  const shaver = byCategory['shaver-blade'].records;
+  assert.equal(shaver.filter((rec) => rec.appliance.maker === 'パナソニック').length, 28);
+  assert.equal(shaver.filter((rec) => rec.appliance.maker === 'ブラウン').length, 30);
+  assert.equal(shaver.filter((rec) => rec.appliance.maker === 'フィリップス').length, 22);
+  assert.equal(new Set(shaver.map((rec) => rec.source.url)).size, 12);
+  for (const rec of shaver) {
+    assert.equal(rec.source.verifiedOn, '2026-12-24');
+    assert.equal(rec.fit, 'compatible');
+    assert.equal(rec.consumable.kind, 'genuine');
+  }
+  const philipsDual = shaver.filter((rec) => rec.appliance.model === 'S5445/03' || rec.appliance.model === 'S5444/03');
+  assert.equal(philipsDual.length, 2);
+  for (const rec of philipsDual) {
+    assert.equal(rec.consumable.partNumber, 'SH50/51');
+    assert.match(rec.notes, /SH30\/51/);
   }
   const discontinued = byCategory['water-purifier-cartridge'].records.filter((rec) =>
     (rec.notes || '').includes('生産終了品'),
